@@ -6,6 +6,7 @@ import { inspectImage } from "../../supabase/functions/_shared/image-validator.m
 const keyPattern = /^[a-z0-9]+(-[a-z0-9]+)*$/
 const uuidPattern = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i
 const photoFields = ["key", "path", "alt", "author", "source_url", "license", "license_url", "source_date", "sha256", "width", "height"]
+export const menuPriceStatuses = ["fixed", "additional_charge", "unclear", "varies", "mrp", "market_rate", "offer"]
 const sha256 = value => createHash("sha256").update(value).digest("hex")
 export const sqlLiteral = value => value === null ? "null" : `E'${String(value).replaceAll("\\", "\\\\").replaceAll("'", "''")}'`
 const normalized = value => (value || "").normalize("NFKC").replace(/\s+/g, " ").trim().toLowerCase()
@@ -15,7 +16,7 @@ export function validateMenuPhotos(photos) {
   const photoKeys = new Set(photos.map(photo => photo.key))
   assert.equal(photoKeys.size, photos.length, "Duplicate photo keys")
   for (const photo of photos) {
-    assert.ok(keyPattern.test(photo.key) && photo.path === `/images/menu/${photo.key}.webp`, "Only curated local WebP paths are allowed")
+    assert.ok(keyPattern.test(photo.key) && /^\/images\/(menu|[a-z0-9]+(-[a-z0-9]+)*)\/[a-z0-9]+(-[a-z0-9]+)*\.webp$/.test(photo.path), "Only curated local WebP paths are allowed")
     assert.match(photo.sha256, /^[a-f0-9]{64}$/)
     assert.ok(bounded(photo.alt, 240) && bounded(photo.author, 1000) && bounded(photo.license, 80) && bounded(photo.source_date, 200))
     assert.ok([photo.source_url, photo.license_url].every(value => new URL(value).protocol === "https:"), "Photo source and licence URLs must be HTTPS")
@@ -38,7 +39,7 @@ export function validateCafeMenu(menu, photos) {
   } else assert.match(menu.source.photo_sha256, /^[a-f0-9]{64}$/)
   assert.match(menu.source.received_on, /^\d{4}-\d{2}-\d{2}$/)
   assert.ok(menu.source.observed_on === null || /^\d{4}-\d{2}-\d{2}$/.test(menu.source.observed_on), "Use null when the source date is unknown")
-  assert.ok(Array.isArray(menu.sections) && menu.sections.length > 0 && menu.sections.length <= 20)
+  assert.ok(Array.isArray(menu.sections) && menu.sections.length > 0 && menu.sections.length <= 60)
   const items = menu.sections.flatMap(section => {
     assert.ok(bounded(section.name, 80) && section.items.length > 0)
     return section.items
@@ -46,20 +47,29 @@ export function validateCafeMenu(menu, photos) {
   assert.ok(items.length > 0 && items.length <= 1000)
   assert.equal(new Set(menu.sections.map(section => normalized(section.name))).size, menu.sections.length, "Duplicate menu sections")
   const photoKeys = validateMenuPhotos(photos)
-  assert.ok(photoKeys.has(menu.cover_photo_key), "Missing café cover photograph")
+  assert.ok(menu.cover_photo_key === null || photoKeys.has(menu.cover_photo_key), "Missing café cover photograph")
   for (const item of items) {
+    const status = item.price_status || "fixed"
     assert.ok(bounded(item.name, 120))
     assert.ok(item.variant === undefined || typeof item.variant === "string" && item.variant.length <= 80, "Invalid item size/variant")
-    assert.ok(typeof item.price === "number" && Number.isFinite(item.price) && /^[0-9]{1,8}(\.[0-9]{1,2})?$/.test(String(item.price)), `Invalid INR price: ${item.name}`)
-    assert.ok(photoKeys.has(item.photo_key), `Missing food photograph: ${item.name}`)
+    assert.ok(menuPriceStatuses.includes(status), `Invalid menu price status: ${item.name}`)
+    if (status === "fixed") {
+      assert.ok(typeof item.price === "number" && Number.isFinite(item.price) && item.price >= 0 && /^[0-9]{1,8}(\.[0-9]{1,2})?$/.test(String(item.price)), `Invalid INR price: ${item.name}`)
+    } else {
+      assert.ok(item.price === undefined || item.price === null, `Non-fixed listing must not invent a numeric price: ${item.name}`)
+      assert.ok(bounded(item.price_display, 120), `Add price display text for non-fixed listing: ${item.name}`)
+    }
+    assert.ok(item.price_display === undefined || typeof item.price_display === "string" && item.price_display.length <= 120, "Invalid price display text")
+    assert.ok(item.needs_verification === undefined || typeof item.needs_verification === "boolean", "Invalid verification flag")
+    assert.ok(item.public_note === undefined || typeof item.public_note === "string" && item.public_note.length <= 300, "Invalid public note")
+    assert.ok(item.photo_key === undefined || item.photo_key === null || photoKeys.has(item.photo_key), `Missing food photograph: ${item.name}`)
   }
-  assert.equal(new Set(items.map(item => JSON.stringify([normalized(item.name), normalized(item.variant)]))).size, items.length, "Duplicate menu item sizes/variants")
   return items.length
 }
 
 export async function loadMenuPhotos(keys) {
   const allPhotos = JSON.parse(await readFile(new URL("../data/menu-photos.json", import.meta.url), "utf8"))
-  const used = new Set(keys)
+  const used = new Set(keys.filter(key => key !== null && key !== undefined))
   const photos = allPhotos.filter(photo => used.has(photo.key)).map(photo => Object.fromEntries(photoFields.map(field => [field, photo[field]])))
   assert.equal(photos.length, used.size, "Missing curated photo metadata")
   validateMenuPhotos(photos)
@@ -76,7 +86,7 @@ export async function loadCafeMenu(key = "nescafe-iust") {
   assert.match(key, keyPattern)
   const menu = JSON.parse(await readFile(new URL(`../data/cafes/${key}.json`, import.meta.url), "utf8"))
   assert.equal(menu.key, key)
-  const photos = await loadMenuPhotos([menu.cover_photo_key, ...menu.sections.flatMap(section => section.items.map(item => item.photo_key))])
+  const photos = await loadMenuPhotos([menu.cover_photo_key, ...menu.sections.flatMap(section => section.items.map(item => item.photo_key))].filter(key => key !== null && key !== undefined))
   validateCafeMenu(menu, photos)
   if (menu.source.kind === "text") {
     const text = await readFile(new URL(`../data/cafes/sources/${menu.source.text_file}`, import.meta.url), "utf8")
@@ -102,6 +112,7 @@ declare
   receipt private.admin_audit_log;
   cafe_id uuid; category_id uuid; item_id uuid; offering_id uuid; price_id uuid;
   section jsonb; dish jsonb; photo jsonb; category_order integer := 0; item_order integer := 0;
+  dish_status text; dish_event text;
 begin
   perform private.assert(exists(select 1 from private.instance_config where singleton and instance_id=expected_instance),
     'The database does not match the explicitly selected menu-import instance');
@@ -145,11 +156,16 @@ begin
       end if;
       insert into public.canteen_offerings(canteen_id,menu_item_id,canteen_item_label)
         values(cafe_id,item_id,dish->>'name') returning id into offering_id;
+      dish_status := coalesce(dish->>'price_status','fixed');
+      dish_event := case when dish_status='fixed' then 'set' else 'unpriced' end;
       insert into private.price_records(offering_id,event_kind,amount,recorded_by_operator,source_note,request_id)
-        values(offering_id,'set',(dish->>'price')::numeric,operator_label,menu->'source'->>'note',gen_random_uuid()) returning id into price_id;
-      insert into private.canteen_menu_entries(offering_id,price_record_id,source_label,source_observed_on,source_kind,photo_key,display_order,is_published,section_category_id,section_order)
+        values(offering_id,dish_event,case when dish_event='set' then (dish->>'price')::numeric else null end,
+          operator_label,menu->'source'->>'note',gen_random_uuid()) returning id into price_id;
+      insert into private.canteen_menu_entries(offering_id,price_record_id,source_label,source_observed_on,source_kind,photo_key,display_order,is_published,section_category_id,section_order,
+          price_status,price_display,needs_verification,public_note)
         values(offering_id,price_id,menu->'source'->>'label',(menu->'source'->>'observed_on')::date,coalesce(menu->'source'->>'kind','photograph'),
-          dish->>'photo_key',item_order,true,category_id,category_order-1);
+          nullif(dish->>'photo_key',''),item_order,true,category_id,category_order-1,
+          dish_status,coalesce(dish->>'price_display',''),coalesce((dish->>'needs_verification')::boolean,false),coalesce(dish->>'public_note',''));
     end loop;
   end loop;
   insert into private.admin_audit_log(request_id,actor_kind,actor_label,action,target_table,target_key,reason,details)

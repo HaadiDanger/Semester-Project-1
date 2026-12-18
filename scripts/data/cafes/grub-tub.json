@@ -1,0 +1,476 @@
+{
+  "key": "grub-tub",
+  "name": "GRUB TUB",
+  "subtitle": "Burgers, pasta, fries, biryani, kebabs & desserts",
+  "location": "Near IUST, Awantipora, Kashmir",
+  "description": "Grub Tub brings together smash burgers, pasta, fries, biryani, Chinese dishes, momos, kebabs, coffee, shakes, waffles and desserts.",
+  "cover_photo_key": "chicken-burger",
+  "currency": "INR",
+  "source": {
+    "kind": "text",
+    "label": "User-supplied Master Café & Restaurant Menu Database · GRUB TUB",
+    "received_on": "2026-12-18",
+    "observed_on": null,
+    "text_file": "grub-tub-menu.md",
+    "text_sha256": "695bbca9832c37afa30e3812c74b306bc885a332d2488391666d931570545960",
+    "note": "Transcribed from the user-supplied Master Café & Restaurant Menu Database section for GRUB TUB. Names, portions, prices, offers and unclear entries are preserved as supplied; uncertain items are flagged for administrator verification. The menu’s effective date, opening hours and current availability were not supplied."
+  },
+  "sections": [
+    {
+      "name": "BURGERS",
+      "items": [
+        {
+          "name": "Beef Smash Burger",
+          "price": 209,
+          "photo_key": "beef-burger"
+        },
+        {
+          "name": "Double Beef Smash Burger",
+          "price": 229,
+          "photo_key": "double-burger"
+        },
+        {
+          "name": "Smoked Beef Burger",
+          "price": 219,
+          "photo_key": "beef-burger"
+        },
+        {
+          "name": "Chicken Smash Burger",
+          "price": 179,
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Double Chicken Smash Burger",
+          "price": 279,
+          "photo_key": "double-burger"
+        },
+        {
+          "name": "Smoked Chicken Smash Burger",
+          "price": 189,
+          "photo_key": "chicken-burger"
+        }
+      ]
+    },
+    {
+      "name": "PASTA",
+      "items": [
+        {
+          "name": "Alfredo White Sauce Pasta (Veg)",
+          "price": 320,
+          "photo_key": "alfredo-pasta"
+        },
+        {
+          "name": "Alfredo White Sauce Pasta (Chicken)",
+          "price": 349,
+          "photo_key": "alfredo-pasta"
+        },
+        {
+          "name": "Chef Special Alfredo Pasta",
+          "price": 375,
+          "photo_key": "alfredo-pasta"
+        }
+      ]
+    },
+    {
+      "name": "FRIES",
+      "items": [
+        {
+          "name": "Simple Fries",
+          "price": 99,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in FRIES without portion labels (99, 149); all listings are kept for verification.",
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "Simple Fries",
+          "price": 149,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in FRIES without portion labels (99, 149); all listings are kept for verification.",
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "Peri Peri Fries",
+          "price": 139,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in FRIES without portion labels (139, 159); all listings are kept for verification.",
+          "photo_key": "piri-piri-fries"
+        },
+        {
+          "name": "Peri Peri Fries",
+          "price": 159,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in FRIES without portion labels (139, 159); all listings are kept for verification.",
+          "photo_key": "piri-piri-fries"
+        },
+        {
+          "name": "Loaded Fries",
+          "price": 229,
+          "photo_key": "loaded-fries"
+        }
+      ]
+    },
+    {
+      "name": "BIRYANI & CURRIES",
+      "items": [
+        {
+          "name": "Hyderabadi Dum Biryani",
+          "variant": "Half",
+          "price": 140,
+          "photo_key": "chicken-biryani"
+        },
+        {
+          "name": "Hyderabadi Dum Biryani",
+          "variant": "Full",
+          "price": 240,
+          "photo_key": "chicken-biryani"
+        },
+        {
+          "name": "Butter Chicken",
+          "price_status": "unclear",
+          "price_display": "Price unclear; verify",
+          "needs_verification": true,
+          "public_note": "The supplied menu marks this price as unclear; verify with the restaurant.",
+          "photo_key": "butter-chicken"
+        }
+      ]
+    },
+    {
+      "name": "CHINESE",
+      "items": [
+        {
+          "name": "Chicken Fried Rice",
+          "price": 130,
+          "photo_key": "chicken-fried-rice"
+        },
+        {
+          "name": "Schezwan Fried Rice",
+          "price": 140,
+          "photo_key": "schezwan-rice"
+        },
+        {
+          "name": "Chicken Hakka Noodles",
+          "price": 120,
+          "photo_key": "chicken-chowmein"
+        },
+        {
+          "name": "Veg Hakka Noodles",
+          "price": 99,
+          "photo_key": "veg-chowmein"
+        }
+      ]
+    },
+    {
+      "name": "MOMOS",
+      "items": [
+        {
+          "name": "Steam Momos",
+          "variant": "Half",
+          "price": 119,
+          "photo_key": "momos-platter"
+        },
+        {
+          "name": "Steam Momos",
+          "variant": "Full",
+          "price": 239,
+          "photo_key": "momos-platter"
+        },
+        {
+          "name": "Afghani Momos",
+          "variant": "Half",
+          "price": 139,
+          "photo_key": "afghani-momos"
+        },
+        {
+          "name": "Afghani Momos",
+          "variant": "Full",
+          "price": 279,
+          "photo_key": "afghani-momos"
+        },
+        {
+          "name": "Pan Fried Momos",
+          "variant": "Half",
+          "price": 129,
+          "photo_key": "pan-fried-momos"
+        },
+        {
+          "name": "Pan Fried Momos",
+          "variant": "Full",
+          "price": 259,
+          "photo_key": "pan-fried-momos"
+        },
+        {
+          "name": "Cheesy Momos",
+          "variant": "Half",
+          "price": 149,
+          "photo_key": "cheesy-momos"
+        },
+        {
+          "name": "Cheesy Momos",
+          "variant": "Full",
+          "price": 299,
+          "photo_key": "cheesy-momos"
+        }
+      ]
+    },
+    {
+      "name": "SANDWICH",
+      "items": [
+        {
+          "name": "Grilled Sandwich",
+          "price": 120,
+          "photo_key": "grilled-cheese-sandwich"
+        }
+      ]
+    },
+    {
+      "name": "TANDOORI & BBQ",
+      "items": [
+        {
+          "name": "Tandoori Chicken",
+          "variant": "Half",
+          "price": 299,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Tandoori Chicken",
+          "variant": "Full",
+          "price": 589,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Special Tandoori Chicken",
+          "variant": "Half",
+          "price": 349,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Special Tandoori Chicken",
+          "variant": "Full",
+          "price": 699,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Chicken Salad",
+          "price": 299,
+          "photo_key": "chicken-salad"
+        }
+      ]
+    },
+    {
+      "name": "KEBABS & TIKKA",
+      "items": [
+        {
+          "name": "Chicken Tikka",
+          "variant": "Half",
+          "price": 349,
+          "photo_key": "chicken-tikka"
+        },
+        {
+          "name": "Chicken Tikka",
+          "variant": "Full",
+          "price": 699,
+          "photo_key": "chicken-tikka"
+        },
+        {
+          "name": "Malai Tikka",
+          "variant": "Half",
+          "price": 349,
+          "photo_key": "malai-tikka"
+        },
+        {
+          "name": "Malai Tikka",
+          "variant": "Full",
+          "price": 699,
+          "photo_key": "malai-tikka"
+        },
+        {
+          "name": "Afghani Chicken",
+          "price": 350,
+          "needs_verification": true,
+          "public_note": "The supplied menu marks this price format as unclear; the numeric amount is retained for verification.",
+          "photo_key": "afghani-chicken"
+        }
+      ]
+    },
+    {
+      "name": "COFFEE",
+      "items": [
+        {
+          "name": "Espresso",
+          "price": 79,
+          "photo_key": "espresso"
+        },
+        {
+          "name": "Americano",
+          "price": 89,
+          "photo_key": "americano"
+        },
+        {
+          "name": "Cappuccino",
+          "price": 89,
+          "photo_key": "cappuccino"
+        },
+        {
+          "name": "Latte",
+          "price": 99,
+          "photo_key": "cafe-latte"
+        },
+        {
+          "name": "Classic Cold Coffee",
+          "price": 109,
+          "photo_key": "cold-coffee"
+        }
+      ]
+    },
+    {
+      "name": "SHAKES",
+      "items": [
+        {
+          "name": "Strawberry Shake",
+          "price": 139,
+          "photo_key": "strawberry-shake"
+        },
+        {
+          "name": "Mango Shake",
+          "price": 139,
+          "photo_key": "mango-shake"
+        },
+        {
+          "name": "Oreo Shake",
+          "price": 149,
+          "photo_key": "oreo-shake"
+        },
+        {
+          "name": "Banana Blue Shake",
+          "price": 159,
+          "photo_key": "banana-shake"
+        },
+        {
+          "name": "Choco Shake",
+          "price": 139,
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Apple Shake",
+          "price": 179,
+          "photo_key": null
+        },
+        {
+          "name": "Blueberry Shake",
+          "price": 189,
+          "photo_key": "blueberry-shake"
+        }
+      ]
+    },
+    {
+      "name": "MOJITOS & ICED TEA",
+      "items": [
+        {
+          "name": "Virgin Mojito",
+          "price": 99,
+          "photo_key": "virgin-mojito"
+        },
+        {
+          "name": "Green Apple Mojito",
+          "price": 109,
+          "photo_key": "green-apple-mojito"
+        },
+        {
+          "name": "Watermelon Mojito",
+          "price": 109,
+          "photo_key": "watermelon-mojito"
+        },
+        {
+          "name": "Peach Iced Tea",
+          "price": 109,
+          "photo_key": "peach-iced-tea"
+        },
+        {
+          "name": "Blackberry Mojito",
+          "price": 159,
+          "photo_key": "blackberry-mojito"
+        },
+        {
+          "name": "Bubble Gum Mojito",
+          "price": 129,
+          "photo_key": "bubblegum-mojito"
+        }
+      ]
+    },
+    {
+      "name": "WAFFLES",
+      "items": [
+        {
+          "name": "Crispy Waffle",
+          "price": 119,
+          "photo_key": "waffle"
+        },
+        {
+          "name": "Brownie Waffle",
+          "price": 149,
+          "photo_key": "chocolate-waffle"
+        },
+        {
+          "name": "Hazelnut Waffle",
+          "price": 129,
+          "photo_key": "chocolate-waffle"
+        },
+        {
+          "name": "Cookie & Cream Waffle",
+          "price": 129,
+          "photo_key": "chocolate-waffle"
+        },
+        {
+          "name": "Red Velvet Waffle",
+          "price": 149,
+          "photo_key": "red-velvet-waffle"
+        },
+        {
+          "name": "Nutella Waffle",
+          "price": 149,
+          "photo_key": "chocolate-waffle"
+        },
+        {
+          "name": "Biscoff Waffle",
+          "price": 149,
+          "photo_key": "waffle"
+        },
+        {
+          "name": "Add Ice Cream",
+          "price": 20,
+          "photo_key": "vanilla-ice-cream"
+        }
+      ]
+    },
+    {
+      "name": "DESSERTS",
+      "items": [
+        {
+          "name": "Red Velvet",
+          "price": 150,
+          "photo_key": "red-velvet-cake"
+        },
+        {
+          "name": "Chocolate Mousse",
+          "price": 150,
+          "photo_key": "chocolate-mousse"
+        },
+        {
+          "name": "Lotus Biscoff",
+          "price": 200,
+          "photo_key": "lotus-biscoff"
+        },
+        {
+          "name": "Tiramisu",
+          "price": 270,
+          "photo_key": "tiramisu"
+        },
+        {
+          "name": "Blueberry Cheesecake",
+          "price": 225,
+          "photo_key": "blueberry-cheesecake"
+        }
+      ]
+    }
+  ]
+}

@@ -15,6 +15,7 @@ export const priceStatuses = {
   stale: { label: "Verification out of date", detail: "A fresh source check is required before this price can be compared." },
   availability_stale: { label: "Availability needs checking", detail: "The latest availability check is outside the freshness window." },
   withdrawn: { label: "Price withdrawn", detail: "The latest price was withdrawn. Earlier prices are not used as a fallback." },
+  unpriced: { label: "No fixed price", detail: "This listing is deliberately recorded without a numeric amount (additional charge, unclear, MRP, market rate or offer)." },
   revoked: { label: "Verification revoked", detail: "The latest verification was revoked. This price is excluded from comparisons." },
   unavailable: { label: "Currently unavailable", detail: "This offering is marked unavailable and is excluded from comparisons." },
   incomparable: { label: "Portion not comparable", detail: "An exact, equivalent portion is needed before this offering can be compared." },

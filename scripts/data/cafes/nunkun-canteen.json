@@ -1,0 +1,308 @@
+{
+  "key": "nunkun-canteen",
+  "name": "NUNKUN CANTEEN",
+  "subtitle": "Thali, rice, parathas, snacks & beverages",
+  "location": "Near IUST, Awantipora, Kashmir",
+  "description": "Nunkun Canteen offers everyday thalis, biryani, kanti, parathas, egg dishes, snacks, tea and juices.",
+  "cover_photo_key": "non-veg-thali",
+  "currency": "INR",
+  "source": {
+    "kind": "text",
+    "label": "User-supplied Master Café & Restaurant Menu Database · NUNKUN CANTEEN",
+    "received_on": "2026-12-18",
+    "observed_on": null,
+    "text_file": "nunkun-canteen-menu.md",
+    "text_sha256": "41cb3ea92f8fbb4b8c55b1fc632eb26c80778e4b71b12f583155f482b45ac811",
+    "note": "Transcribed from the user-supplied Master Café & Restaurant Menu Database section for NUNKUN CANTEEN. Names, portions, prices, offers and unclear entries are preserved as supplied; uncertain items are flagged for administrator verification. The menu’s effective date, opening hours and current availability were not supplied."
+  },
+  "sections": [
+    {
+      "name": "THALI AND MEALS",
+      "items": [
+        {
+          "name": "Non-Veg Thali – Mutton 1 pc of 70g or Chicken 100g + Rice 200g + Dahi + Salad / Pickle / Chutney",
+          "price": 130,
+          "photo_key": "non-veg-thali"
+        },
+        {
+          "name": "Veg Thali – Vegetable 75g + Dal 75g + Rice 200g + Dahi + Salad / Pickle / Chutney",
+          "price": 90,
+          "photo_key": "veg-thali"
+        },
+        {
+          "name": "Vegetable Biryani (200g cooked mutton)",
+          "price": 60,
+          "needs_verification": true,
+          "public_note": "Supplied menu note: description unclear; verify.",
+          "photo_key": "veg-biryani"
+        },
+        {
+          "name": "Mutton Kanti (200g cooked mutton)",
+          "price": 180,
+          "photo_key": null
+        },
+        {
+          "name": "Chicken Biryani (250g with one piece of chicken)",
+          "price": 90,
+          "photo_key": "chicken-biryani"
+        },
+        {
+          "name": "Chicken Kanti (200g chicken)",
+          "price": 120,
+          "photo_key": null
+        },
+        {
+          "name": "Dal Rice / Rajma Rice (200g)",
+          "price": 60,
+          "photo_key": "dal-rice"
+        },
+        {
+          "name": "Tandoori Chicken",
+          "variant": "Full",
+          "price": 450,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Tandoori Chicken",
+          "variant": "Half",
+          "price": 250,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Chola Bature (2 Bature) with pickle",
+          "price": 50,
+          "photo_key": "chole-bhature"
+        },
+        {
+          "name": "Seekh Kabab (150g mutton)",
+          "price": 130,
+          "photo_key": "seekh-kebab"
+        },
+        {
+          "name": "Chicken Roll (75g)",
+          "price": 80,
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Paratha with Chutni and Dahi",
+          "price": 35,
+          "photo_key": "paratha"
+        },
+        {
+          "name": "Stuffed / Aloo Paratha with Chutni or Dahi",
+          "price": 40,
+          "photo_key": "aloo-paratha"
+        },
+        {
+          "name": "Omelet (1 egg) with 2 slices",
+          "price": 20,
+          "photo_key": "omelette"
+        },
+        {
+          "name": "Omelet (2 eggs) with 2 slices",
+          "price": 30,
+          "photo_key": "omelette"
+        },
+        {
+          "name": "Slice Plain (3 pc)",
+          "price": 10,
+          "photo_key": "cake-slices"
+        },
+        {
+          "name": "Egg Curry (2 eggs), 200g",
+          "price": 35,
+          "photo_key": "egg-curry"
+        },
+        {
+          "name": "Breakfast (Bread 4 pieces + Omelet 2 eggs + Tea/Coffee)",
+          "price": 45,
+          "photo_key": "breakfast-platter"
+        },
+        {
+          "name": "Boiled Eggs (2)",
+          "price": 20,
+          "photo_key": "boiled-eggs"
+        },
+        {
+          "name": "Fruit / Plain Cake per Cake (5 pieces)",
+          "price": 15,
+          "photo_key": "cake-slices"
+        },
+        {
+          "name": "Naan Plain",
+          "price": 20,
+          "photo_key": "plain-naan"
+        },
+        {
+          "name": "Butter Naan",
+          "price": 40,
+          "photo_key": "butter-naan"
+        },
+        {
+          "name": "Chicken Pattie",
+          "price": 60,
+          "photo_key": "chicken-pattie"
+        },
+        {
+          "name": "Paneer Pakoda (150g)",
+          "price": 60,
+          "photo_key": "paneer-pakora"
+        },
+        {
+          "name": "Butter Toast with Butter, 10g (2 slices)",
+          "price": 20,
+          "photo_key": "butter-toast"
+        },
+        {
+          "name": "Burger Veg",
+          "price": 60,
+          "photo_key": "veg-burger"
+        },
+        {
+          "name": "Chapati (75g)",
+          "price": 10,
+          "photo_key": "roti"
+        },
+        {
+          "name": "Samosa / Mathi",
+          "price": 10,
+          "photo_key": "samosa"
+        },
+        {
+          "name": "Bread Pakoda (1 pc)",
+          "price": 15,
+          "photo_key": "bread-pakora"
+        },
+        {
+          "name": "Kashmiri Roti",
+          "price": 5,
+          "photo_key": "roti"
+        },
+        {
+          "name": "French Fries (150g)",
+          "price": 60,
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "Curd (200g)",
+          "price": 20,
+          "photo_key": "curd"
+        },
+        {
+          "name": "Sweet Corn (250g)",
+          "price": 45,
+          "photo_key": "sweet-corn"
+        },
+        {
+          "name": "Vegetable Salad (200g)",
+          "price": 30,
+          "photo_key": "green-salad"
+        },
+        {
+          "name": "Maggi Plain (Rs. 10 packet)",
+          "price": 30,
+          "photo_key": "plain-maggi"
+        },
+        {
+          "name": "Chicken Sandwich",
+          "price": 70,
+          "photo_key": "chicken-sandwich"
+        },
+        {
+          "name": "Pasta",
+          "price": 40,
+          "photo_key": "masala-pasta"
+        },
+        {
+          "name": "Veg Sandwich",
+          "price": 45,
+          "photo_key": "veg-sandwich"
+        },
+        {
+          "name": "Lipton Tea (150ml)",
+          "price": 15,
+          "photo_key": "takeaway-tea"
+        },
+        {
+          "name": "Namkeen Tea",
+          "price": 10,
+          "photo_key": "tea"
+        },
+        {
+          "name": "Coffee (125ml)",
+          "price": 30,
+          "photo_key": "takeaway-coffee"
+        },
+        {
+          "name": "Green Tea (125ml)",
+          "price": 20,
+          "photo_key": "green-tea"
+        },
+        {
+          "name": "Iced Tea (250ml)",
+          "price": 35,
+          "photo_key": "iced-tea-lemon"
+        },
+        {
+          "name": "Kehwa (125ml) with Sheermal",
+          "price": 25,
+          "photo_key": "kahwa"
+        },
+        {
+          "name": "Cold Coffee (250ml)",
+          "price": 50,
+          "photo_key": "cold-coffee"
+        },
+        {
+          "name": "Banana / Mango Shake (250ml) / Chocolate",
+          "price": 50,
+          "photo_key": "banana-shake"
+        },
+        {
+          "name": "Fresh Juices: Orange / Mosambi / Mixed (250ml)",
+          "price": 35,
+          "photo_key": "orange-juice"
+        },
+        {
+          "name": "Fresh Lemon Juice (250ml), sugar / salted",
+          "price": 20,
+          "photo_key": "fresh-lime-soda"
+        },
+        {
+          "name": "Sweet / Salt Lassi (250ml)",
+          "price": 20,
+          "photo_key": "lassi"
+        },
+        {
+          "name": "Lemon Soda (200ml)",
+          "price": 20,
+          "photo_key": "lemon-soda"
+        },
+        {
+          "name": "Lemon Tea (125ml)",
+          "price": 20,
+          "photo_key": "takeaway-lemon-tea"
+        },
+        {
+          "name": "Packed items: Packed biscuit, ice-cream, cake, Dal, branded bread (Full)",
+          "price_status": "mrp",
+          "price_display": "As per MRP",
+          "public_note": "The supplied menu states “As per MRP”; no fixed amount was given.",
+          "photo_key": null
+        },
+        {
+          "name": "Fresh Fruits",
+          "price_status": "market_rate",
+          "price_display": "As per market rate",
+          "public_note": "The supplied menu states “As per market rate”; no fixed amount was given.",
+          "photo_key": "fruit-platter"
+        },
+        {
+          "name": "Fruit Salad (250g)",
+          "price": 50,
+          "photo_key": "fruit-salad"
+        }
+      ]
+    }
+  ]
+}

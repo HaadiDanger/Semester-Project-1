@@ -1,0 +1,243 @@
+{
+  "key": "tasty-delights",
+  "name": "TASTY DELIGHTS",
+  "subtitle": "Ice cream, shakes, coffee, brownies & snacks",
+  "location": "Near IUST, Awantipora, Kashmir",
+  "description": "Tasty Delights is a dessert and snack stop for ice cream, shakes, coffee, tea, brownies, waffles, patties and momos.",
+  "cover_photo_key": "ice-cream-sundae",
+  "currency": "INR",
+  "source": {
+    "kind": "text",
+    "label": "User-supplied Master Café & Restaurant Menu Database · TASTY DELIGHTS",
+    "received_on": "2026-12-18",
+    "observed_on": null,
+    "text_file": "tasty-delights-menu.md",
+    "text_sha256": "8405b5ab9f6f7f066df917c572ff9e8692784b38c56949a5fa03fd483299960a",
+    "note": "Transcribed from the user-supplied Master Café & Restaurant Menu Database section for TASTY DELIGHTS. Names, portions, prices, offers and unclear entries are preserved as supplied; uncertain items are flagged for administrator verification. The menu’s effective date, opening hours and current availability were not supplied."
+  },
+  "sections": [
+    {
+      "name": "ICE CREAM",
+      "items": [
+        {
+          "name": "Softy Cone",
+          "price": 50,
+          "photo_key": "soft-serve-cone"
+        },
+        {
+          "name": "Softy Cup",
+          "price": 60,
+          "photo_key": "ice-cream-cup"
+        },
+        {
+          "name": "Scoop Cone",
+          "price": 50,
+          "photo_key": "ice-cream-cone"
+        },
+        {
+          "name": "Scoop Cup",
+          "price": 60,
+          "photo_key": "ice-cream-cup"
+        }
+      ]
+    },
+    {
+      "name": "SHAKES",
+      "items": [
+        {
+          "name": "Vanilla Shake",
+          "price": 100,
+          "photo_key": "vanilla-shake"
+        },
+        {
+          "name": "Mango Shake",
+          "price": 110,
+          "photo_key": "mango-shake"
+        },
+        {
+          "name": "Black Current Shake",
+          "price": 120,
+          "photo_key": null
+        },
+        {
+          "name": "Strawberry Shake",
+          "price": 110,
+          "photo_key": "strawberry-shake"
+        },
+        {
+          "name": "Chocolate Shake",
+          "price": 110,
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Oreo Shake",
+          "price": 110,
+          "photo_key": "oreo-shake"
+        },
+        {
+          "name": "Kit Kat Shake",
+          "price": 130,
+          "photo_key": "kitkat-shake"
+        },
+        {
+          "name": "Banana Shake",
+          "price": 100,
+          "photo_key": "banana-shake"
+        },
+        {
+          "name": "Cold Coffee",
+          "price": 110,
+          "photo_key": "cold-coffee"
+        },
+        {
+          "name": "Cold Choco Shake",
+          "price": 60,
+          "photo_key": "cold-chocolate"
+        },
+        {
+          "name": "Dry Fruit Shake",
+          "price": 170,
+          "photo_key": "dry-fruit-shake"
+        }
+      ]
+    },
+    {
+      "name": "COFFEE & TEA",
+      "items": [
+        {
+          "name": "Coffee",
+          "variant": "Large",
+          "price": 70,
+          "photo_key": "takeaway-coffee"
+        },
+        {
+          "name": "Coffee",
+          "variant": "Small",
+          "price": 20,
+          "photo_key": "takeaway-coffee"
+        },
+        {
+          "name": "Chai",
+          "price": 15,
+          "photo_key": "tea"
+        },
+        {
+          "name": "Lemon Tea",
+          "price": 20,
+          "photo_key": "takeaway-lemon-tea"
+        },
+        {
+          "name": "Hot Chocolate",
+          "price": 60,
+          "photo_key": "hot-chocolate"
+        }
+      ]
+    },
+    {
+      "name": "BROWNIES & WAFFLES",
+      "items": [
+        {
+          "name": "Brownie with Ice Cream",
+          "price": 100,
+          "photo_key": "brownie-ice-cream"
+        },
+        {
+          "name": "Brownie",
+          "price": 70,
+          "photo_key": "brownie"
+        },
+        {
+          "name": "Hazelnut with Ice Cream",
+          "price": 120,
+          "photo_key": "brownie-ice-cream"
+        },
+        {
+          "name": "Hazelnut",
+          "price": 70,
+          "photo_key": "hazelnut-dessert"
+        },
+        {
+          "name": "Oreo with Ice Cream",
+          "price": 110,
+          "photo_key": "brownie-ice-cream"
+        },
+        {
+          "name": "Oreo",
+          "price": 60,
+          "photo_key": "oreo-dessert"
+        },
+        {
+          "name": "Biscoff with Ice Cream",
+          "price": 150,
+          "photo_key": "lotus-biscoff"
+        },
+        {
+          "name": "Biscoff",
+          "price": 90,
+          "photo_key": "lotus-biscoff"
+        },
+        {
+          "name": "Red Velvet with Ice Cream",
+          "price": 115,
+          "photo_key": "red-velvet-cake"
+        },
+        {
+          "name": "Red Velvet",
+          "price": 70,
+          "photo_key": "red-velvet-cake"
+        }
+      ]
+    },
+    {
+      "name": "PATTIES & SNACKS",
+      "items": [
+        {
+          "name": "Chicken Sandwich",
+          "price": 80,
+          "photo_key": "chicken-sandwich"
+        },
+        {
+          "name": "Spring Roll",
+          "price": 90,
+          "photo_key": "spring-roll"
+        },
+        {
+          "name": "Samosa",
+          "price": 20,
+          "photo_key": "samosa"
+        }
+      ]
+    },
+    {
+      "name": "MOMOS",
+      "items": [
+        {
+          "name": "Veg Momos",
+          "price_status": "unclear",
+          "price_display": "Price unclear",
+          "needs_verification": true,
+          "public_note": "The supplied menu marks this price as unclear; verify with the restaurant.",
+          "photo_key": "veg-momos"
+        },
+        {
+          "name": "Non-Veg Momos (10 pieces)",
+          "price": 120,
+          "photo_key": "chicken-momos"
+        }
+      ]
+    },
+    {
+      "name": "CAKE LAVA",
+      "items": [
+        {
+          "name": "Cake Lava",
+          "price_status": "unclear",
+          "price_display": "Price not visible; verify with restaurant",
+          "needs_verification": true,
+          "public_note": "The supplied menu states that the price is not visible; verify with the restaurant.",
+          "photo_key": "choco-lava-cake"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Campus café menus
 
-**BREW AND BRINK** and **NESCAFÉ IUST** are available at `/canteen-prices`, with a **Choose café** selector. Their names, menu identities, prices, source labels, photo metadata and publication state are stored in Supabase. The frontend reads them through `get_canteen_menu`; manifests are import sources rather than browser-side menu arrays.
+Eight campus café and restaurant menus are stored in Supabase and surfaced through `/canteen-prices`, `/cafes` and `/cafes/:slug`: **NESCAFÉ IUST**, **BREW AND BRINK**, **KOOKS PIZZERIA**, **AMBROSIA**, **NUNKUN CANTEEN**, **TASTY DELIGHTS**, **FOOD LOUNGE** and **GRUB TUB**. Their names, menu identities, prices, portions/variants, source labels, verification notes, photo metadata and publication state are stored in Supabase. The frontend reads them through `get_canteen_menu`; manifests under `scripts/data/cafes/` are import sources rather than browser-side menu arrays.
 
 ## NESCAFÉ source and inventory
 
@@ -38,9 +38,36 @@ The initial NESCAFÉ import created **1 genuine café, 4 food categories, 30 men
 
 Imported into the inspected local instance on **10 November 2026**, bringing the total to **2 cafés and 59 published listings**. Cold Coffee, Cheese Fries and Chicken Popcorn reuse compatible catalogue identities while retaining each café's own section and price. Brew and Brink uses **26 distinct credited photographs**, including 20 additional files; repeated size variants and the cover reuse their matching image.
 
+## Supplied restaurant menus (18 December 2026)
+
+Six further menus were transcribed from the user-supplied **Master Café & Restaurant Menu Database** received **18 December 2026**. Each restaurant has its own manifest and exact source transcript under `scripts/data/cafes/sources/`; the loader validates each source text SHA-256 and every referenced photo hash/dimension before SQL is generated. Source capture/effective dates were not supplied (`source.observed_on: null`), so the application states that the menu date was not supplied. Every supplied listing is preserved, including duplicate names/sizes at different prices, unclear entries and offer conditions.
+
+| Restaurant | Manifest / source text | Sections | Listings | Fixed INR | Non-fixed | Flagged for verification | Photo placeholders |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **KOOKS PIZZERIA** | [`kooks-pizzeria.json`](../scripts/data/cafes/kooks-pizzeria.json) · [`kooks-pizzeria-menu.md`](../scripts/data/cafes/sources/kooks-pizzeria-menu.md) | 28 | 160 | 153 | 7 | 16 | 0 |
+| **AMBROSIA** | [`ambrosia.json`](../scripts/data/cafes/ambrosia.json) · [`ambrosia-menu.md`](../scripts/data/cafes/sources/ambrosia-menu.md) | 7 | 91 | 91 | 0 | 0 | 3 |
+| **NUNKUN CANTEEN** | [`nunkun-canteen.json`](../scripts/data/cafes/nunkun-canteen.json) · [`nunkun-canteen-menu.md`](../scripts/data/cafes/sources/nunkun-canteen-menu.md) | 1 | 55 | 53 | 2 | 1 | 3 |
+| **TASTY DELIGHTS** | [`tasty-delights.json`](../scripts/data/cafes/tasty-delights.json) · [`tasty-delights-menu.md`](../scripts/data/cafes/sources/tasty-delights-menu.md) | 7 | 36 | 34 | 2 | 2 | 1 |
+| **FOOD LOUNGE** | [`food-lounge.json`](../scripts/data/cafes/food-lounge.json) · [`food-lounge-menu.md`](../scripts/data/cafes/sources/food-lounge-menu.md) | 16 | 88 | 87 | 1 | 0 | 2 |
+| **GRUB TUB** | [`grub-tub.json`](../scripts/data/cafes/grub-tub.json) · [`grub-tub-menu.md`](../scripts/data/cafes/sources/grub-tub-menu.md) | 14 | 71 | 70 | 1 | 6 | 1 |
+| **Total** | | **73** | **501** | **488** | **13** | **25** | **10** |
+
+The 13 non-fixed listings are stored with `price_status`, exact `price_display` wording and no invented numeric amount: **2 additional-charge** lines (Kooks extra cheese/toppings – “Additional charge”), **7 unclear** lines (Kooks, Tasty Delights and Grub Tub entries whose amount was not legible/listed), **1 varies**, **1 mrp** (“As per MRP”), **1 market_rate** (“As per market rate”) and **1 offer** (Food Lounge’s free peri-peri fries listing retains only the supplied “On orders above ₹1000.” condition). In the database these import as `unpriced` price records with non-fixed status; they remain visible on the menus but are excluded from automatic numeric comparisons.
+
+Duplicate supplied listings are preserved as separate `canteen_offerings` rows rather than merged or dropped. Kooks Pizzeria keeps **Double Cheese** in BURGERS (₹180) and CLASSIC BURGERS (₹160), and each **Veggie Town** size (Regular ₹200/₹270, Medium ₹300/₹370, Large ₹400/₹470) as two separate listings. Grub Tub keeps **Simple Fries** (₹99 and ₹149) and **Peri Peri Fries** (₹139 and ₹159) as separate rows. The 25 flagged listings show a public **Needs verification** badge and explanatory note; listed duplicates also carry a public note explaining that both supplied amounts are retained for counter verification.
+
+Photographs use local paths under `public/images/<restaurant>/` (or the shared `public/images/menu/` folder for reused/common dishes). The six menus add **135 newly downloaded, credited Wikimedia Commons photographs** (89 in the six restaurant folders and 46 shared) to the existing library, for **190 locked local photo records** in [`scripts/data/menu-photos.json`](../scripts/data/menu-photos.json). All are real photos, converted to WebP (longest side ≤2048px), served locally with lazy loading and source/licence credits — never hotlinked. **Ten listings** have no accurate licensed photo and render a clearly marked **“Accurate photo pending”** placeholder (`photo_key: null`): Ambrosia’s Kabab Kanti, Chicken Kanti Half and Full; Nunkun Canteen’s Mutton Kanti, Chicken Kanti and packaged-items line; Tasty Delights’ Black Current Shake; Food Lounge’s Chicken Kanti Half and Full; and Grub Tub’s Apple Shake. Full credits and the placeholder table are in [asset notes](../ASSET-NOTES.md#additional-café-and-restaurant-photographs-18-december-2026).
+
+### All-café search and restaurant profiles
+
+- `/cafes` searches across every published café/restaurant listing in one place, with restaurant, food-category, text and maximum-budget filters, sorting and pagination. Each menu keeps its own restaurant identity, categories, prices, notes and photo placeholders; suppliers are never merged.
+- `/cafes/:slug` opens a restaurant’s own menu page/profile (for example `/cafes/kooks-pizzeria`, `/cafes/nescafe-iust`). The RPC resolves the stable manifest key recorded on import as well as the normalized canteen key.
+- `/canteen-prices` retains its original default single-café selector and compare view; `/canteen-prices?scope=all` is the equivalent all-café RPC mode. The [migration](../supabase/migrations/202612180001_expand_cafe_menus.sql) adds `scope: "all"` and `cafe_key` filters, searches dish names, variants, categories, café names and public verification notes, and returns all published café summaries.
+- Automatic comparisons remain between exactly two selected cafés and exclude any non-fixed/unpriced listing and any item that has more than one published listing in either selected café, because such duplicates do not identify a single comparable price.
+
 ## Import into local Supabase
 
-Complete [local setup](setup.md#2-start-and-inspect-local-supabase), including all ten migrations and database inspection. The menu import is independent of the optional sample-profile seed. The supplied WebP files are ready to use; no photo download is needed for a normal checkout.
+Complete [local setup](setup.md#2-start-and-inspect-local-supabase), including all **eleven** migrations (the new `202612180001_expand_cafe_menus.sql` must be applied before importing the six added restaurants), and database inspection. The menu import is independent of the optional sample-profile seed. The supplied WebP files are ready to use; no photo download is needed for a normal checkout.
 
 ```sh
 npx supabase migration list
@@ -48,11 +75,17 @@ npx supabase db query --read-only --file supabase/operator/inspect.sql
 npm run menu:import -- --cafe nescafe-iust --instance YOUR_INSPECTED_INSTANCE_UUID
 npm run menu:import -- --cafe brew-and-brink --instance YOUR_INSPECTED_INSTANCE_UUID
 npm run menu:import -- --photo-update nescafe-hot-drink-cups --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe kooks-pizzeria --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe ambrosia --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe nunkun-canteen --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe tasty-delights --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe food-lounge --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe grub-tub --instance YOUR_INSPECTED_INSTANCE_UUID
 ```
 
-Replace the placeholder with the inspected database UUID. Each command checks the configured local API and database container, validates every used photo’s hash/dimensions, and performs a single transaction. For the already configured checkout, the instance is `43bbe85a-f1a8-403a-8776-ee2a5a57d87f`; both imports and the four-drink photo update have completed.
+Replace the placeholder with the inspected database UUID. Each command checks the configured local API and database container, validates every used photo’s hash/dimensions, and performs a single transaction. For the already configured checkout, the instance is `43bbe85a-f1a8-403a-8776-ee2a5a57d87f`; the original two imports, the four-drink photo update, the eleventh migration `202612180001_expand_cafe_menus.sql` and all six new restaurant imports completed on 18 December. The local database now holds **190 menu photos** and returns all **560 listings across eight cafés**.
 
-Open **http://localhost:5173/canteen-prices**. Category, text, budget and sorting controls query the database and retain their state in the URL. The default page holds 36 items, with a bounded 1–48-item RPC page size. Whole-rupee prices omit `.00`; fractional prices retain up to two decimal places.
+Open **http://localhost:5173/canteen-prices**, **http://localhost:5173/cafes** or an individual `/cafes/<slug>` profile. Category, text, restaurant, budget and sorting controls query the database and retain their state in the URL. The default page holds 36 items, with a bounded 1–48-item RPC page size. Whole-rupee prices omit `.00`; fractional prices retain up to two decimal places.
 
 ### Attribution and repeat imports
 
@@ -75,12 +108,13 @@ The output file is created exclusively and must not already exist. Execute the r
 
 Sign in as a genuine content administrator, then open `/admin` → **Canteen prices** → **Manage price**. The current local `sample-admin` belongs to the development fixture batch and cannot maintain genuine café data; use [first-administrator setup](setup.md#appoint-the-first-administrator) for the owner’s nominated account.
 
-1. Append a new INR price and source/change reason in the price-history form when an amount changes.
+1. Append a new INR price with `set`, or choose **Record no fixed price** for an unclear/additional-charge/offer/MRP/market-rate listing, and give a source/change reason in the price-history form when an amount changes. A non-fixed record is stored as an `unpriced` history event with no invented amount.
 2. In **Café menu publication**, review the current amount, enter the **Public source label**, and select **Menu source type**. Leave **Menu source date (if known)** blank when unknown.
-3. Choose a curated **Illustrative food photograph**, set **Menu display order** (0–1000), check **Publish the current menu price**, and provide a **Publication change reason**.
-4. Choose **Save menu listing**, then verify the public page. To hide a listing, clear publication and save with a reason.
+3. Choose a curated **Illustrative food photograph** (or **No photograph** for an honestly marked placeholder), set **Menu display order** (0–1000), and provide a **Publication change reason**.
+4. For non-fixed listings choose the supplied **Menu price status** (`additional_charge`, `unclear`, `varies`, `mrp`, `market_rate` or `offer`) and enter the exact **Public price display** wording. A numeric set-price record must stay `fixed`; an unpriced record cannot be published as `fixed`. Optionally add a **Public menu note** and check **Flag this listing for staff / counter verification**.
+5. Check **Publish the current menu price** and choose **Save menu listing**, then verify the public page. To hide a listing, clear publication and save with a reason.
 
-Publication is linked to one specific price event. Replacing it hides the prior public listing until staff explicitly publish the replacement. Withdrawal, a latest verification revocation, reference retirement or unpublication also remove the listing. Version checks prevent stale saves; reload and review the stored listing after a conflict. Historic prices remain in append-only private history.
+Publication is linked to one specific price event. Replacing it hides the prior public listing until staff explicitly publish the replacement. Withdrawal, a latest verification revocation, reference retirement or unpublication also remove the listing. Version checks prevent stale saves; reload and review the stored listing after a conflict. Historic prices remain in append-only private history. The admin overview includes `unpriced` records in **prices requiring verification**, and the price panel lists **No fixed price** alongside the other comparison states.
 
 ## Compare published menu prices
 
@@ -94,7 +128,7 @@ The current menus share three items:
 | Cheese Fries | ₹150 | ₹90 | ₹60 |
 | Chicken Popcorn | ₹130 | ₹120 | ₹10 |
 
-Search and category filters apply to matching items. A budget keeps a pair when either price meets the limit, retaining both amounts. Price ordering uses the lower price in each pair; **Largest difference** sorts by the absolute difference. Differences and totals are calculated before pagination. Filters and both café IDs persist in the URL; clearing filters retains the selected pair.
+Search and category filters apply to matching items. A budget keeps a pair when either price meets the limit, retaining both amounts. Price ordering uses the lower price in each pair; **Largest difference** sorts by the absolute difference. Differences and totals are calculated before pagination. Filters and both café IDs persist in the URL; clearing filters retains the selected pair. Non-fixed/unpriced entries, offers and items with duplicate published listings in either selected café are excluded automatically; those entries remain visible with notes on the restaurant menus.
 
 These are **listed menu prices**. Unknown serving quantities are labelled, and actual portions and availability may differ. NESCAFÉ's unspecified Tea does not automatically match Brew and Brink's Small/Large variants. Fewer than two published café menus or no shared items produces an explanatory empty state.
 
@@ -104,10 +138,10 @@ The existing `get_canteen_prices` API continues to require known equivalent port
 
 | Path | Purpose |
 | --- | --- |
-| [`scripts/data/menu-photo-sources.json`](../scripts/data/menu-photo-sources.json) | Curated Wikimedia file titles or reviewed Flickr source pages, stable keys, descriptive alt text and source metadata. |
-| [`scripts/data/menu-photos.json`](../scripts/data/menu-photos.json) | Retrieved metadata, original/download URLs and hashes, author, licence, source/retrieval dates, transformations and final WebP dimensions/hash/size. |
-| [`public/images/menu/`](../public/images/menu/) | Locally served WebP photographs; selected files are hash- and dimension-checked during import. |
-| [`scripts/prepare-menu-photos.mjs`](../scripts/prepare-menu-photos.mjs) | Operator-only licensed-photo download and raster normalization tool. |
+| [`scripts/data/menu-photo-sources.json`](../scripts/data/menu-photo-sources.json) | Curated Wikimedia file titles or reviewed Flickr source pages, stable keys, descriptive alt text, optional per-restaurant `path`/crop/author overrides and source metadata (190 records). |
+| [`scripts/data/menu-photos.json`](../scripts/data/menu-photos.json) | Retrieved metadata, original/download URLs and hashes, author, licence, source/retrieval dates, transformations and final WebP path/dimensions/hash/size (190 locked records). |
+| [`public/images/<restaurant>/`](../public/images/) and [`public/images/menu/`](../public/images/menu/) | Locally served WebP photographs; per-restaurant folders for new menus plus the shared/legacy menu folder. Referenced files are hash- and dimension-checked during import. |
+| [`scripts/prepare-menu-photos.mjs`](../scripts/prepare-menu-photos.mjs) | Operator-only licensed-photo download and raster normalization tool. Supports per-restaurant relative `path`, batched Commons metadata, retry on rate limiting/server errors, host normalization and explicit public-domain `license_url` overrides. |
 
 For new source selections, edit the source list and run `npm run menu:photos`, or select specific keys with `npm run menu:photos -- PHOTO_KEY`. Matching existing files are hash-checked and reused. The tool requires complete attribution and accepts the recorded CC BY, CC BY-SA, CC0 or public-domain licences from Wikimedia. A Flickr source records its exact `source_url` and reviewed taken `source_date`; the tool checks the live source identity, author, CC BY/CC BY-SA licence and display-image identity before downloading. It auto-orients, strips metadata and converts photographs to WebP through the real image decoder; the UI crops them to fit. No external photograph requests are made by the application.
 
@@ -137,6 +171,6 @@ Create the ignored output directory first and use a new filename. Execute the re
 
 ## Add the next café
 
-Add one café at a time from its supplied source. Create a new `scripts/data/cafes/<key>.json` using either existing manifest, preserving exact names, amounts and any size variants. For a text source, set `source.kind` to `text` and retain the Markdown and its hash as Brew and Brink does. Record only known dates/location details. Choose credited real photographs, add their source records, prepare/review them and update the attribution document. Import with `--cafe <key>` and the inspected instance UUID. Compatible genuine categories/items can be reused; café-specific sections are stored on the listing rather than changing shared catalogue categories.
+Add one café at a time from its supplied source. Create a new `scripts/data/cafes/<key>.json` using an existing manifest as the pattern, preserving exact names, INR amounts and any supplied size/variant or portion labels. For a text source, set `source.kind` to `text`, preserve the verbatim Markdown at `scripts/data/cafes/sources/<source-file>.md` and retain its SHA-256 hash as the supplied menus do. Record only known dates/location details (`observed_on: null` when unknown). For entries without a fixed numeric price, omit `price` and set `price_status` plus exact `price_display`; add `needs_verification`/`public_note` when ambiguity or duplicate listings require review. Duplicate supplied listings may share a name/variant and are preserved as separate rows. Choose credited real photographs, add their source records with an optional per-restaurant `path`, prepare/review them and update the attribution document; use `photo_key: null` when no accurate licensed photograph exists and report the placeholder. Import with `--cafe <key>` and the inspected instance UUID. Compatible genuine categories/items can be reused; café-specific sections are stored on the listing rather than changing shared catalogue categories.
 
-The café chooser appears when more than one café has published listings. Run the relevant SQL/import/browser checks and verify that café’s names, prices, credits, filters and layout against the real local service before handoff. Current executed results are recorded in [the implementation report](implementation-report.md#café-comparison-fix-10-november-2026).
+The café chooser and all-café directory appear when more than one café has published listings. Run the relevant SQL/import/browser checks and verify that café’s names, prices, non-fixed notes, credits/placeholders, filters and layout against the real local service before handoff. Current executed results are recorded in [the implementation report](implementation-report.md#café-comparison-fix-10-november-2026). The six supplied menus added on 18 December 2026 are covered by [`tests/cafe-all-menus.test.mjs`](../tests/cafe-all-menus.test.mjs) (501 listings, duplicates, non-fixed/unpriced publication, all-café search, comparison exclusions, per-restaurant photos and profiles).

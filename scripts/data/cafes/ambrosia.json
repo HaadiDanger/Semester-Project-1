@@ -1,0 +1,566 @@
+{
+  "key": "ambrosia",
+  "name": "AMBROSIA",
+  "subtitle": "Pizzas, noodles, curries, rice & beverages",
+  "location": "Near IUST, Awantipora, Kashmir",
+  "description": "Ambrosia offers pizzas, sandwiches, Chinese favourites, curries, biryani, breads and beverages.",
+  "cover_photo_key": "cheese-pizza",
+  "currency": "INR",
+  "source": {
+    "kind": "text",
+    "label": "User-supplied Master Café & Restaurant Menu Database · AMBROSIA",
+    "received_on": "2026-12-18",
+    "observed_on": null,
+    "text_file": "ambrosia-menu.md",
+    "text_sha256": "8d3b784df2a4798d87e8b397904aea04ec1720abb4d68dbbd9f0cdbf592fabe1",
+    "note": "Transcribed from the user-supplied Master Café & Restaurant Menu Database section for AMBROSIA. Names, portions, prices, offers and unclear entries are preserved as supplied; uncertain items are flagged for administrator verification. The menu’s effective date, opening hours and current availability were not supplied."
+  },
+  "sections": [
+    {
+      "name": "PIZZAS",
+      "items": [
+        {
+          "name": "Chicken Blast Pizza",
+          "variant": "Small",
+          "price": 270,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Blast Pizza",
+          "variant": "Medium",
+          "price": 400,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Blast Pizza",
+          "variant": "Large",
+          "price": 600,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Roast Chicken Pizza",
+          "variant": "Small",
+          "price": 270,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Roast Chicken Pizza",
+          "variant": "Medium",
+          "price": 400,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Roast Chicken Pizza",
+          "variant": "Large",
+          "price": 600,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Butter Chicken Pizza",
+          "variant": "Small",
+          "price": 270,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Butter Chicken Pizza",
+          "variant": "Medium",
+          "price": 400,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Butter Chicken Pizza",
+          "variant": "Large",
+          "price": 600,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Plain Cheese Pizza",
+          "variant": "Small",
+          "price": 250,
+          "photo_key": "cheese-pizza"
+        },
+        {
+          "name": "Plain Cheese Pizza",
+          "variant": "Medium",
+          "price": 370,
+          "photo_key": "cheese-pizza"
+        },
+        {
+          "name": "Plain Cheese Pizza",
+          "variant": "Large",
+          "price": 550,
+          "photo_key": "cheese-pizza"
+        },
+        {
+          "name": "Mushroom Pizza",
+          "variant": "Small",
+          "price": 250,
+          "photo_key": "mushroom-pizza"
+        },
+        {
+          "name": "Mushroom Pizza",
+          "variant": "Medium",
+          "price": 370,
+          "photo_key": "mushroom-pizza"
+        },
+        {
+          "name": "Mushroom Pizza",
+          "variant": "Large",
+          "price": 550,
+          "photo_key": "mushroom-pizza"
+        },
+        {
+          "name": "Paneer Blast Pizza",
+          "variant": "Small",
+          "price": 270,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Paneer Blast Pizza",
+          "variant": "Medium",
+          "price": 380,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Paneer Blast Pizza",
+          "variant": "Large",
+          "price": 550,
+          "photo_key": "paneer-pizza"
+        }
+      ]
+    },
+    {
+      "name": "BEVERAGES & DESSERTS",
+      "items": [
+        {
+          "name": "Tea",
+          "price": 30,
+          "photo_key": "tea"
+        },
+        {
+          "name": "Masala Tea",
+          "price": 35,
+          "photo_key": "masala-chai"
+        },
+        {
+          "name": "Lemon Ginger Tea",
+          "price": 40,
+          "photo_key": "takeaway-lemon-tea"
+        },
+        {
+          "name": "Coffee",
+          "price": 50,
+          "photo_key": "takeaway-coffee"
+        },
+        {
+          "name": "Kehwa",
+          "price": 25,
+          "photo_key": "kahwa"
+        },
+        {
+          "name": "Fresh Lime Soda",
+          "price": 60,
+          "photo_key": "fresh-lime-soda"
+        },
+        {
+          "name": "Cold Coffee",
+          "price": 100,
+          "photo_key": "cold-coffee"
+        },
+        {
+          "name": "Mango Ice-Cream",
+          "price": 100,
+          "photo_key": "mango-ice-cream"
+        },
+        {
+          "name": "Vanilla Ice-Cream",
+          "price": 100,
+          "photo_key": "vanilla-ice-cream"
+        },
+        {
+          "name": "Strawberry Ice-Cream",
+          "price": 100,
+          "photo_key": "strawberry-ice-cream"
+        }
+      ]
+    },
+    {
+      "name": "NOODLES AND BREADS",
+      "items": [
+        {
+          "name": "Chicken Chowmein",
+          "variant": "Half",
+          "price": 120,
+          "photo_key": "chicken-chowmein"
+        },
+        {
+          "name": "Chicken Chowmein",
+          "variant": "Full",
+          "price": 170,
+          "photo_key": "chicken-chowmein"
+        },
+        {
+          "name": "Veg Chowmein",
+          "variant": "Half",
+          "price": 110,
+          "photo_key": "veg-chowmein"
+        },
+        {
+          "name": "Veg Chowmein",
+          "variant": "Full",
+          "price": 150,
+          "photo_key": "veg-chowmein"
+        },
+        {
+          "name": "Plain Naan",
+          "price": 50,
+          "photo_key": "plain-naan"
+        },
+        {
+          "name": "Butter Naan",
+          "price": 70,
+          "photo_key": "butter-naan"
+        },
+        {
+          "name": "Aloo Paratha",
+          "price": 60,
+          "photo_key": "aloo-paratha"
+        },
+        {
+          "name": "Tawa Roti",
+          "price": 20,
+          "photo_key": "roti"
+        }
+      ]
+    },
+    {
+      "name": "SANDWICH & LIGHT BITES",
+      "items": [
+        {
+          "name": "Chicken Sandwich",
+          "price": 100,
+          "photo_key": "chicken-sandwich"
+        },
+        {
+          "name": "Veg Sandwich",
+          "price": 70,
+          "photo_key": "veg-sandwich"
+        },
+        {
+          "name": "Mushroom Sandwich",
+          "price": 80,
+          "photo_key": "veg-sandwich"
+        },
+        {
+          "name": "Plain Omelette",
+          "price": 40,
+          "photo_key": "omelette"
+        },
+        {
+          "name": "Veg Omelette",
+          "price": 60,
+          "photo_key": "omelette"
+        }
+      ]
+    },
+    {
+      "name": "STARTERS & FAST FOOD",
+      "items": [
+        {
+          "name": "Chicken Masala",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": "chicken-curry"
+        },
+        {
+          "name": "Chicken Masala",
+          "variant": "Full",
+          "price": 700,
+          "photo_key": "chicken-curry"
+        },
+        {
+          "name": "Chilli Chicken",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": "chilli-chicken"
+        },
+        {
+          "name": "Chilli Chicken",
+          "variant": "Full",
+          "price": 650,
+          "photo_key": "chilli-chicken"
+        },
+        {
+          "name": "Kabab Kanti",
+          "price": 280,
+          "photo_key": null
+        },
+        {
+          "name": "Roast Kabab",
+          "price": 260,
+          "photo_key": "seekh-kebab"
+        },
+        {
+          "name": "Chicken Popcorn",
+          "price": 130,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Fish Fry",
+          "price": 130,
+          "photo_key": "fish-fry"
+        },
+        {
+          "name": "Chilli Fish",
+          "variant": "Half",
+          "price": 320,
+          "photo_key": "fish-fry"
+        },
+        {
+          "name": "Chilli Fish",
+          "variant": "Full",
+          "price": 600,
+          "photo_key": "fish-fry"
+        },
+        {
+          "name": "Chicken Roll",
+          "price": 120,
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Veg Pakode",
+          "price": 70,
+          "photo_key": "pakora"
+        },
+        {
+          "name": "French Fries",
+          "price": 100,
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "Peri Peri Fries",
+          "price": 130,
+          "photo_key": "piri-piri-fries"
+        },
+        {
+          "name": "Momo (Fried / Steam, 10 Pieces)",
+          "price": 130,
+          "photo_key": "momos-platter"
+        },
+        {
+          "name": "Hot & Sour Soup",
+          "variant": "Chicken",
+          "price": 120,
+          "photo_key": "hot-and-sour-soup"
+        },
+        {
+          "name": "Hot & Sour Soup",
+          "variant": "Veg",
+          "price": 100,
+          "photo_key": "hot-and-sour-soup"
+        }
+      ]
+    },
+    {
+      "name": "MAIN COURSE (CURRIES & RICE)",
+      "items": [
+        {
+          "name": "Tandoori Chicken",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Tandoori Chicken",
+          "variant": "Full",
+          "price": 650,
+          "photo_key": "tandoori-chicken"
+        },
+        {
+          "name": "Butter Chicken",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": "butter-chicken"
+        },
+        {
+          "name": "Butter Chicken",
+          "variant": "Full",
+          "price": 650,
+          "photo_key": "butter-chicken"
+        },
+        {
+          "name": "Chicken Curry",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": "chicken-curry"
+        },
+        {
+          "name": "Chicken Curry",
+          "variant": "Full",
+          "price": 650,
+          "photo_key": "chicken-curry"
+        },
+        {
+          "name": "Chicken Kanti",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": null
+        },
+        {
+          "name": "Chicken Kanti",
+          "variant": "Full",
+          "price": 650,
+          "photo_key": null
+        },
+        {
+          "name": "Chicken Shahi Korma",
+          "variant": "Half",
+          "price": 300,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Chicken Shahi Korma",
+          "variant": "Full",
+          "price": 550,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Chicken Mirchi Korma",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Chicken Mirchi Korma",
+          "variant": "Full",
+          "price": 650,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Handi Chicken",
+          "variant": "Half",
+          "price": 320,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Handi Chicken",
+          "variant": "Full",
+          "price": 640,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Kadai Chicken",
+          "variant": "Half",
+          "price": 320,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Kadai Chicken",
+          "variant": "Full",
+          "price": 640,
+          "photo_key": "chicken-korma"
+        },
+        {
+          "name": "Garlic Chicken",
+          "variant": "Half",
+          "price": 350,
+          "photo_key": "chicken-curry"
+        },
+        {
+          "name": "Garlic Chicken",
+          "variant": "Full",
+          "price": 650,
+          "photo_key": "chicken-curry"
+        },
+        {
+          "name": "Mutter Mushroom",
+          "price": 280,
+          "photo_key": "mushroom-masala"
+        },
+        {
+          "name": "Tomato Paneer",
+          "price": 350,
+          "photo_key": "tomato-paneer"
+        },
+        {
+          "name": "Mutter Paneer",
+          "price": 350,
+          "photo_key": "mutter-paneer"
+        },
+        {
+          "name": "Paneer Butter Masala",
+          "price": 300,
+          "photo_key": "paneer-butter-masala"
+        },
+        {
+          "name": "Salad",
+          "price": 50,
+          "photo_key": "green-salad"
+        }
+      ]
+    },
+    {
+      "name": "RICE AND BIRYANI",
+      "items": [
+        {
+          "name": "Biryani",
+          "variant": "Half",
+          "price": 120,
+          "photo_key": "chicken-biryani"
+        },
+        {
+          "name": "Biryani",
+          "variant": "Full",
+          "price": 200,
+          "photo_key": "chicken-biryani"
+        },
+        {
+          "name": "Veg Biryani",
+          "variant": "Half",
+          "price": 100,
+          "photo_key": "veg-biryani"
+        },
+        {
+          "name": "Veg Biryani",
+          "variant": "Full",
+          "price": 180,
+          "photo_key": "veg-biryani"
+        },
+        {
+          "name": "Chicken Fried Rice",
+          "variant": "Half",
+          "price": 120,
+          "photo_key": "chicken-fried-rice"
+        },
+        {
+          "name": "Chicken Fried Rice",
+          "variant": "Full",
+          "price": 180,
+          "photo_key": "chicken-fried-rice"
+        },
+        {
+          "name": "Veg Fried Rice",
+          "variant": "Half",
+          "price": 110,
+          "photo_key": "veg-fried-rice"
+        },
+        {
+          "name": "Veg Fried Rice",
+          "variant": "Full",
+          "price": 150,
+          "photo_key": "veg-fried-rice"
+        },
+        {
+          "name": "Basmati Rice",
+          "price": 90,
+          "photo_key": "steamed-rice"
+        },
+        {
+          "name": "Zeera Rice",
+          "price": 120,
+          "photo_key": "jeera-rice"
+        }
+      ]
+    }
+  ]
+}

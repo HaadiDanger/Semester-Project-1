@@ -709,3 +709,29 @@ body {
 .phone-performance-values { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 8px; color: var(--muted); }
 .phone-performance-values b { color: var(--green); font-size: 19px; font-weight: 550; }
 .phone-performance-panel small { display: block; margin-top: 8px; color: var(--muted); line-height: 1.5; }
+
+/* All-café search, restaurant profiles, verification notes and placeholders. */
+.cafe-all-hero { display: grid; gap: 6px; padding: clamp(24px, 3vw, 38px); margin-bottom: 24px; border: 1px solid #516852; border-radius: 3px; background: #243b31; }
+.cafe-all-hero h2 { margin-top: 12px; font-size: clamp(30px, 4vw, 46px); }
+.cafe-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 10px; margin-top: 18px; }
+.cafe-directory-card { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 13px 14px; border: 1px solid #71876d; border-radius: 3px; background: #1e3229; color: var(--ink); text-decoration: none; }
+.cafe-directory-card:hover, .cafe-directory-card:focus-visible, .cafe-directory-card.is-selected { border-color: var(--signal); background: #2b4538; }
+.cafe-directory-card strong { font-family: var(--font-serif); font-size: 17px; font-weight: 500; overflow-wrap: anywhere; }
+.cafe-directory-card span, .cafe-directory-card small { color: #c0c9b8; font-size: 11px; line-height: 1.5; }
+.cafe-directory-card small { display: flex; align-items: center; gap: 5px; }
+.cafe-profile-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; }
+.cafe-profile-links .text-link { color: var(--signal); font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.cafe-verification-summary { margin-top: 14px; color: #f5dfc4; font-size: 12px; line-height: 1.6; }
+.cafe-inline-filter { max-width: 380px; margin-top: 14px; }
+.menu-card-cafe { margin-bottom: 5px; color: var(--rust); font-size: 10px; font-weight: 500; letter-spacing: .075em; text-transform: uppercase; line-height: 1.6; }
+.menu-card-price.is-non-fixed { max-width: 56%; color: var(--signal); font-family: var(--font-sans); font-size: 14px; line-height: 1.35; text-align: right; white-space: normal; }
+.menu-card-notes { margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--line); }
+.menu-verify-badge { display: inline-flex; padding: 3px 7px; border-radius: 2px; background: #4b3b2b; color: #f5dfc4; font-size: 10px; line-height: 1.4; }
+.menu-card-note { margin-top: 7px; color: var(--muted); font-size: 11px; line-height: 1.55; overflow-wrap: anywhere; }
+.menu-photo-placeholder { border: 1px dashed #71876d; background: var(--soft); color: var(--signal); }
+@media (max-width: 760px) {
+  .cafe-all-hero { padding: 22px 18px; }
+  .cafe-directory { grid-template-columns: 1fr 1fr; }
+  .menu-card-price.is-non-fixed { font-size: 12px; }
+}
+@media (max-width: 480px) { .cafe-directory { grid-template-columns: 1fr; } }

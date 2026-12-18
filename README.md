@@ -6,7 +6,7 @@ The soft-dark campus-field-guide identity pairs charcoal green with sage, warm c
 
 ## Run the local application
 
-The local setup, checked on **12 November 2026**, has **45 publicly listed sample profiles**, **BREW AND BRINK’s 29-item menu** and **NESCAFÉ IUST’s 30-item menu**. Anas Tech has been removed from public discovery, its profile page and public photo access. Café names, menu items and prices are stored in Supabase, alongside profile/photo/portfolio data. Keep Docker Desktop running and use Node.js 24.
+The local setup, checked on **12 November 2026**, has **45 publicly listed sample profiles**, **BREW AND BRINK’s 29-item menu** and **NESCAFÉ IUST’s 30-item menu**. Six further supplied restaurant menus (**KOOKS PIZZERIA**, **AMBROSIA**, **NUNKUN CANTEEN**, **TASTY DELIGHTS**, **FOOD LOUNGE** and **GRUB TUB**, 501 listings) are imported through the same database-backed café system; see **[Browse campus cafés](#browse-campus-cafés)** for their current local-database status. Anas Tech has been removed from public discovery, its profile page and public photo access. Café names, menu items and prices are stored in Supabase, alongside profile/photo/portfolio data. Keep Docker Desktop running and use Node.js 24.
 
 For this configured checkout, restart from the repository root. In one terminal:
 
@@ -40,17 +40,41 @@ Use **Show performance meter**, or append **`/?perf=1`**, for estimated rAF FPS,
 
 ### Browse campus cafés
 
-Open **http://localhost:5173/canteen-prices** and use **Choose café**. **BREW AND BRINK** has **29 listings in five sections**, priced **₹15–₹170**, with the supplied Small/Large sizes. **NESCAFÉ IUST** has **30 listings in four sections**, priced **₹15–₹120**. Both support category/search/budget filters and price sorting. Names and amounts come from the supplied menus; food photographs are real, credited illustrations served locally.
+Open **http://localhost:5173/cafes** for search across all published restaurant menus, with restaurant, category, text and maximum-budget filters and links to each restaurant’s own profile. Individual profiles are at **`/cafes/<slug>`** (for example `/cafes/kooks-pizzeria`, `/cafes/ambrosia`, `/cafes/nescafe-iust`). **http://localhost:5173/canteen-prices** retains the **Choose café** view, defaulting to one café.
 
-Both cafés and NESCAFÉ's four-drink disposable-cup photo update are applied in this checkout's local database. Cappuccino, Cafe Latte, Cafe Mocha and Hot Chocolate use distinct, drink-appropriate photographs; prices and Brew and Brink remain unchanged. On a fresh database, apply all migrations, inspect the instance UUID and run:
+The original menus are **BREW AND BRINK** (**29 listings in five sections**, ₹15–₹170, supplied Small/Large sizes) and **NESCAFÉ IUST** (**30 listings in four sections**, ₹15–₹120). Their names and amounts come from the supplied menus; food photographs are real, credited illustrations served locally. NESCAFÉ’s four-drink disposable-cup photo update uses distinct drink-appropriate photographs; prices and Brew and Brink are unchanged.
+
+The six supplied restaurant menus add **501 listings** with every supplied price, portion/variant, duplicate and offer preserved:
+
+| Restaurant | Listings | Fixed INR | Non-fixed | Flagged for verification | Photo placeholders |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **KOOKS PIZZERIA** | 160 | 153 | 7 | 16 | 0 |
+| **AMBROSIA** | 91 | 91 | 0 | 0 | 3 |
+| **NUNKUN CANTEEN** | 55 | 53 | 2 | 1 | 3 |
+| **TASTY DELIGHTS** | 36 | 34 | 2 | 2 | 1 |
+| **FOOD LOUNGE** | 88 | 87 | 1 | 0 | 2 |
+| **GRUB TUB** | 71 | 70 | 1 | 6 | 1 |
+| **Total** | **501** | **488** | **13** | **25** | **10** |
+
+Non-fixed listings (additional charges, unclear prices, MRP, market rate, varies, offers) carry exact supplied wording, never an invented amount, and are excluded from automatic comparisons. Duplicate listings remain separate rows; flagged entries show **Needs verification**. **135 newly downloaded** Wikimedia Commons photos were added alongside reused credited files, bringing the local library to **190 WebP photos** served from `public/images/<restaurant>/` and `public/images/menu/`. Ten listings with no accurate licensed photograph show **“Accurate photo pending”** instead of a substitute. Credits and the placeholder table are in **[asset notes](ASSET-NOTES.md#additional-café-and-restaurant-photographs-18-december-2026)**.
+
+The original cafés, NESCAFÉ's four-drink photo update and the six added restaurant menus are applied in this checkout's local database. On 18 December the eleventh migration `202612180001_expand_cafe_menus.sql` and the six new imports were applied to local instance `43bbe85a-f1a8-403a-8776-ee2a5a57d87f`; `get_canteen_menu` returns **560 listings across all eight cafés** and all **190 photos** are stored in `private.menu_photos`. On a fresh database, apply all **eleven** migrations, inspect the instance UUID and run:
 
 ```sh
 npm run menu:import -- --cafe nescafe-iust --instance YOUR_INSPECTED_INSTANCE_UUID
 npm run menu:import -- --cafe brew-and-brink --instance YOUR_INSPECTED_INSTANCE_UUID
 npm run menu:import -- --photo-update nescafe-hot-drink-cups --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe kooks-pizzeria --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe ambrosia --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe nunkun-canteen --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe tasty-delights --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe food-lounge --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe grub-tub --instance YOUR_INSPECTED_INSTANCE_UUID
 ```
 
-Open **[Compare prices](http://localhost:5173/canteen-prices?view=compare)** to choose two cafés and compare matching published menu items side by side, with lower-price highlights, differences and budget filters. Size variants stay separate and unknown serving quantities are labelled. See **[Café setup and maintenance](docs/cafes.md)** for source records, repeatable imports, publication controls and the photograph workflow.
+Live verification on 18 December applied the migration and six imports atomically to the local database; the all-café RPC returned **8 cafés and 560 listings** (501 new plus 59 existing), with duplicate listings, 25 flagged entries and 10 photo placeholders preserved. The local API is the configured target; no hosted Supabase project is linked in this checkout.
+
+Open **[Compare prices](http://localhost:5173/canteen-prices?view=compare)** to choose two cafés and compare matching published menu items side by side, with lower-price highlights, differences and budget filters. Size variants stay separate and unknown serving quantities are labelled; non-fixed/unpriced entries and duplicate listings are excluded from automatic comparisons. See **[Café setup and maintenance](docs/cafes.md)** for source records, repeatable imports, publication controls and the photograph workflow.
 
 ### Send account emails with Resend
 
@@ -83,8 +107,8 @@ npm run preview
 - Separate campus-eligibility and content review, publication controls, reports and profile-deletion requests.
 - Database discovery with combined filters, counts, pagination, spotlight profiles and detail pages.
 - Administrator account review, reference editing/merges, role management, settings and audit history.
-- Database-backed campus café menus for BREW AND BRINK and NESCAFÉ IUST, source-labelled prices, real food-photo credits and administrator publication controls.
-- Side-by-side published-menu comparisons in INR, café swapping and URL-persisted filters. The exact-portion verification API, append-only price history and private source evidence support administrator checks with **30-day** freshness.
+- Database-backed campus café menus for **eight cafés/restaurants** (original BREW AND BRINK and NESCAFÉ IUST plus the six supplied restaurants), with per-restaurant profiles at `/cafes/<slug>`, all-café search at `/cafes`, source-labelled INR prices, non-fixed/offer wording, verification flags, real food-photo credits/placeholders and administrator publication controls.
+- Side-by-side published-menu comparisons in INR, café swapping and URL-persisted filters, excluding non-fixed/unpriced entries and duplicate listings from automatic matching. The exact-portion verification API, append-only price history and private source evidence support administrator checks with **30-day** freshness.
 - Private raster uploads, metadata-stripped WebP processing, permission-checked image streaming and a cleanup worker.
 - An opt-in, loopback-only seed of **45 labelled development profiles**, including Mustafa Shahzad and Hashim. It creates 46 fixture Auth accounts including a sample administrator; 45 is a dataset size, not an enrollment limit. `npm run seed:dev -- --profiles-only` creates no canteen fixtures and preserves genuine café data. Ordinary reruns preserve the manifest's saved scope; illustrative comparison cases require a separate explicit opt-in.
 

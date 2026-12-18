@@ -27,7 +27,7 @@ export default function CanteenComparisons() {
   const filtered = [filters.query, filters.category, filters.budget].some(Boolean) || filters.sort !== defaults.sort
   if (setupError) return <SetupNotice />
   return <section aria-label="Compare café menus"><div className="section-heading"><div><h2 className="serif-title text-3xl">Compare café prices.</h2><p className="section-description">Choose two cafés to see matching menu items and their price differences.</p></div><Utensils className="muted" size={30} aria-hidden="true" /></div>
-    <p className="comparison-note">Prices come from the published menus. Items are matched by name and size label; actual portions and availability may differ.</p>
+    <p className="comparison-note">Prices come from the published menus. Items are matched by shared name and size label; actual portions and availability may differ. Non-fixed prices, offers and duplicate listings are excluded from automatic comparisons.</p>
     {cafes.length > 0 && <div className="comparison-cafe-picker">
       <label className="filter-label"><span>First café</span><select className="filter-select" value={filters.canteen || first?.id || ""} disabled={result.loading} onChange={event => change({ canteen: event.target.value, compare_with: event.target.value === second?.id ? first?.id || "" : second?.id || "", category: "" })}><option value="" disabled>Choose a café</option>{cafes.map(cafe => <option key={cafe.id} value={cafe.id}>{cafe.name}</option>)}</select></label>
       <button className="icon-button comparison-swap" aria-label="Swap cafés" disabled={!first || !second || result.loading} onClick={() => change({ canteen: second.id, compare_with: first.id })}><ArrowLeftRight size={19} aria-hidden="true" /></button>

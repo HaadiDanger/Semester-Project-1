@@ -1,57 +1,1116 @@
 [
-  { "key": "chicken-burger", "title": "File:Chicken burger from Chitir Chicken, Hillegersberg, Rotterdam (2021) 01.jpg", "alt": "A breaded chicken burger in a bun", "author": "Donald Trung Quoc Don" },
-  { "key": "veg-burger", "title": "File:Veggie-Burger.JPG", "alt": "A vegetable burger with lettuce and tomato in a sesame bun" },
-  { "key": "veg-sandwich", "title": "File:Bombay Sandwich.jpg", "alt": "A toasted vegetable sandwich" },
-  { "key": "chicken-sandwich", "title": "File:Chicken sandwich.jpg", "alt": "A chicken breast sandwich" },
-  { "key": "chicken-popcorn", "title": "File:Popcorn Chicken (54442218769).jpg", "alt": "Bite-sized pieces of chicken popcorn on a plate" },
-  { "key": "chicken-nuggets", "title": "File:CHICKEN NUGGETS.jpg", "alt": "Golden breaded chicken nuggets" },
-  { "key": "veg-momos", "title": "File:Vegetable Momos in Shillong.jpg", "alt": "Steamed vegetable momos with dipping sauce" },
-  { "key": "chicken-momos", "title": "File:Chicken Momo 1.jpg", "alt": "Steamed chicken momos" },
-  { "key": "aloo-tikki", "title": "File:Aloo Tikki - Homemade - Assam - DSC 002.jpg", "alt": "Homemade aloo tikki potato patties" },
-  { "key": "piri-piri-fries", "title": "File:Peri peri fries.jpg", "alt": "French fries with peri peri seasoning" },
-  { "key": "cheese-fries", "title": "File:Shake shack cheese fries.jpg", "alt": "Crinkle-cut fries topped with cheese sauce" },
-  { "key": "garlic-bread", "title": "File:Home made garlic bread 2022.jpg", "alt": "Slices of homemade garlic bread" },
-  { "key": "kfc-style-burger", "title": "File:Crispy chicken burger.jpg", "alt": "A crispy fried chicken burger with lettuce" },
-  { "key": "walnut-brownie", "title": "File:Walnut brownie with ice-cream.jpg", "alt": "A walnut brownie photographed with ice cream" },
-  { "key": "cold-coffee", "title": "File:Cold Coffee F5.jpg", "alt": "A glass of cold coffee" },
-  { "key": "cold-chocolate", "title": "File:Iced chocolate with cream.jpg", "alt": "Iced chocolate topped with cream" },
-  { "key": "iced-tea-lemon", "title": "File:NCI iced tea.jpg", "alt": "Iced tea with lemon in a glass", "license_url": "https://commons.wikimedia.org/wiki/File:NCI_iced_tea.jpg#Licensing" },
-  { "key": "cappuccino", "title": "File:Cappuccino at Sightglass Coffee.jpg", "alt": "A cup of cappuccino with milk foam" },
-  { "key": "cafe-latte", "title": "File:Flickr - cyclonebill - Caffe latte.jpg", "alt": "A caffe latte with milk foam" },
-  { "key": "cafe-mocha", "title": "File:Caffè Mocha by Phil.jpg", "alt": "A caffe mocha with chocolate topping", "author": "Evilphil77 (attributed on Wikimedia Commons)" },
-  { "key": "hot-chocolate", "title": "File:Hot chocolate mug with whipped cream.jpg", "alt": "A mug of hot chocolate with whipped cream" },
-  { "key": "tea", "title": "File:A cup of milk tea in West Bengal, India, photographed by Yogabrata Chakraborty.jpg", "alt": "A cup of Indian milk tea", "author": "Yogabrata Chakraborty (Billjones94)" },
-  { "key": "plain-maggi", "title": "File:Maggi Bowl.jpg", "alt": "A bowl of cooked Maggi instant noodles" },
-  { "key": "korean-noodles", "title": "File:Buldak Ramen 20210114 004.jpg", "alt": "Korean-style spicy instant noodles in a white bowl" },
-  { "key": "garlic-maggi", "title": "File:Maggi with chopsticks.jpg", "alt": "Cooked Maggi noodles with chopsticks" },
-  { "key": "masala-maggi", "title": "File:Desi Maggi.jpg", "alt": "Maggi noodles cooked with spices and tomato" },
-  { "key": "mushroom-pasta", "title": "File:Creamy Mushroom Pasta.jpg", "alt": "Pasta in a creamy mushroom sauce" },
-  { "key": "tomato-pasta", "title": "File:Tomato pasta.jpg", "alt": "Pasta served with tomato sauce" },
-  { "key": "masala-pasta", "title": "File:Mixed vegetable masala pasta.jpg", "alt": "Indian-style masala pasta with vegetables" },
-  { "key": "cheese-macaroni", "title": "File:Baked macaroni and cheese close-up.jpg", "alt": "Baked macaroni with cheese" },
-  { "key": "takeaway-tea", "title": "File:Fresh Milk Tea 2.jpg", "alt": "Milk tea in a yellow disposable paper cup" },
-  { "key": "takeaway-latte", "title": "File:Latte art 2 2018-11-11.jpg", "alt": "Coffee with milk foam in a disposable paper cup with a brown sleeve" },
-  { "key": "takeaway-cappuccino", "title": "File:A takeout cappuccino in a brown cup.jpg", "alt": "A cappuccino in a brown disposable paper cup" },
-  { "key": "takeaway-mocha", "title": "mocha", "source_url": "https://www.flickr.com/photos/lara604/3684264913/", "source_date": "2009-07-01", "alt": "A cafe mocha with chocolate flakes and milk-foam art in a patterned disposable paper cup" },
-  { "key": "takeaway-hot-chocolate", "title": "File:2020-09-11 12 15 05 A just-prepared cup of hot chocolate from a Starbucks hot beverage dispenser in Chantilly, Fairfax County, Virginia.jpg", "alt": "Fresh hot chocolate with cocoa-coloured foam in a white disposable foam cup" },
-  { "key": "takeaway-coffee", "title": "File:Coffee-cup-sleeve.jpg", "alt": "Coffee in a lidded disposable paper cup with a cardboard sleeve" },
-  { "key": "takeaway-black-coffee", "title": "File:Cup of coffee and water on Finnish train.jpg", "alt": "Black coffee in a disposable paper cup beside a sealed cup of water" },
-  { "key": "takeaway-lemon-tea", "title": "File:HK Wan Chai Hennessy Road 新森林 茶餐廳 New Forest restaurant drink Lemon Tea n 奶茶 Milk Coffee 2 paper cups Feb-2012.jpg", "alt": "Tea with lemon slices in a disposable paper cup", "crop": { "x": 0.49, "y": 0.05, "width": 0.51, "height": 0.92 } },
-  { "key": "takeaway-iced-tea", "title": "File:HK CWB 銅鑼灣 Causeway Bay Great George Street 金百利商場 Island Centre (Island Beverley) 花園餐廳 Sweetheart Garden Restaurant food April 2021 SS2 iced lemon tea plastic cup 01.jpg", "alt": "Iced lemon tea with a straw in a clear disposable plastic cup" },
-  { "key": "takeaway-cold-coffee", "title": "File:Harvey's Gourmet Donut Bar - 2021.07.02 - Stierch 10.jpg", "alt": "Iced milk coffee in a clear disposable takeaway cup" },
-  { "key": "takeaway-iced-americano", "title": "File:Two cups of iced coffee at Coast Cafe, Worthing 2026-05-25.jpg", "alt": "An iced Americano in a clear disposable cup with a lid and straw", "crop": { "x": 0.48, "y": 0.33, "width": 0.5, "height": 0.65 } },
-  { "key": "virgin-mojito", "title": "File:Drinks - Virgin Mojito, Orange Juice.jpg", "alt": "A virgin mojito with mint and lemon in a glass", "crop": { "x": 0, "y": 0.15, "width": 0.57, "height": 0.85 } },
-  { "key": "blackcurrant", "title": "File:Ribena blackcurrant juice drink.jpg", "alt": "A glass of deep red blackcurrant juice" },
-  { "key": "strawberry-mojito", "title": "File:Strawberry Mojito (Unsplash).jpg", "alt": "Two strawberry mojito-style drinks with fresh mint, photographed from above" },
-  { "key": "green-apple-mojito", "title": "File:Green Apple Mojito at Bread and Roses Cafe.jpg", "alt": "A green apple mojito with mint and citrus in a tall glass" },
-  { "key": "kiwi-refresher", "title": "File:Healthy kiwi juice summer recipe.jpg", "alt": "Bright green kiwi juice with fresh kiwi fruit beside a glass and jug" },
-  { "key": "orange-refresher", "title": "File:Orange drink.jpg", "alt": "An orange mocktail with ice and a flower garnish" },
-  { "key": "watermelon-mojito", "title": "File:Watermelon Mojito-Chennai-Tamil Nadu-DED 001.jpg", "alt": "A watermelon mojito with fresh mint in a tall glass" },
-  { "key": "mango-shake", "title": "File:Mango milkshake.jpg", "alt": "A thick mango milkshake in a tall glass with a straw" },
-  { "key": "chocolate-shake", "title": "File:Chocolate milkshake, Good Stuff Eatery.jpg", "alt": "A chocolate milkshake topped with cream in a disposable takeaway cup" },
-  { "key": "french-fries", "title": "File:French Fries.JPG", "alt": "Golden French fries with salt on a wooden board" },
-  { "key": "double-burger", "title": "File:In n out double-double.jpg", "alt": "A double-patty burger with cheese, lettuce and tomato" },
-  { "key": "chicken-roll", "title": "File:Chicken-kathi-roll-recipe.jpg", "alt": "Chicken kathi rolls served with green chutney" },
-  { "key": "chicken-strips", "title": "File:Crispy Chicken Strips - FotoosVanRobin.jpg", "alt": "Crispy breaded chicken strips on a white plate" },
-  { "key": "fried-momos", "title": "File:Fried momos of Salem.jpg", "alt": "Golden fried momos on a white plate" }
+  {
+    "key": "chicken-burger",
+    "title": "File:Chicken burger from Chitir Chicken, Hillegersberg, Rotterdam (2021) 01.jpg",
+    "alt": "A breaded chicken burger in a bun",
+    "author": "Donald Trung Quoc Don"
+  },
+  {
+    "key": "veg-burger",
+    "title": "File:Veggie-Burger.JPG",
+    "alt": "A vegetable burger with lettuce and tomato in a sesame bun"
+  },
+  {
+    "key": "veg-sandwich",
+    "title": "File:Bombay Sandwich.jpg",
+    "alt": "A toasted vegetable sandwich"
+  },
+  {
+    "key": "chicken-sandwich",
+    "title": "File:Chicken sandwich.jpg",
+    "alt": "A chicken breast sandwich"
+  },
+  {
+    "key": "chicken-popcorn",
+    "title": "File:Popcorn Chicken (54442218769).jpg",
+    "alt": "Bite-sized pieces of chicken popcorn on a plate"
+  },
+  {
+    "key": "chicken-nuggets",
+    "title": "File:CHICKEN NUGGETS.jpg",
+    "alt": "Golden breaded chicken nuggets"
+  },
+  {
+    "key": "veg-momos",
+    "title": "File:Vegetable Momos in Shillong.jpg",
+    "alt": "Steamed vegetable momos with dipping sauce"
+  },
+  {
+    "key": "chicken-momos",
+    "title": "File:Chicken Momo 1.jpg",
+    "alt": "Steamed chicken momos"
+  },
+  {
+    "key": "aloo-tikki",
+    "title": "File:Aloo Tikki - Homemade - Assam - DSC 002.jpg",
+    "alt": "Homemade aloo tikki potato patties"
+  },
+  {
+    "key": "piri-piri-fries",
+    "title": "File:Peri peri fries.jpg",
+    "alt": "French fries with peri peri seasoning"
+  },
+  {
+    "key": "cheese-fries",
+    "title": "File:Shake shack cheese fries.jpg",
+    "alt": "Crinkle-cut fries topped with cheese sauce"
+  },
+  {
+    "key": "garlic-bread",
+    "title": "File:Home made garlic bread 2022.jpg",
+    "alt": "Slices of homemade garlic bread"
+  },
+  {
+    "key": "kfc-style-burger",
+    "title": "File:Crispy chicken burger.jpg",
+    "alt": "A crispy fried chicken burger with lettuce"
+  },
+  {
+    "key": "walnut-brownie",
+    "title": "File:Walnut brownie with ice-cream.jpg",
+    "alt": "A walnut brownie photographed with ice cream"
+  },
+  {
+    "key": "cold-coffee",
+    "title": "File:Cold Coffee F5.jpg",
+    "alt": "A glass of cold coffee"
+  },
+  {
+    "key": "cold-chocolate",
+    "title": "File:Iced chocolate with cream.jpg",
+    "alt": "Iced chocolate topped with cream"
+  },
+  {
+    "key": "iced-tea-lemon",
+    "title": "File:NCI iced tea.jpg",
+    "alt": "Iced tea with lemon in a glass",
+    "license_url": "https://commons.wikimedia.org/wiki/File:NCI_iced_tea.jpg#Licensing"
+  },
+  {
+    "key": "cappuccino",
+    "title": "File:Cappuccino at Sightglass Coffee.jpg",
+    "alt": "A cup of cappuccino with milk foam"
+  },
+  {
+    "key": "cafe-latte",
+    "title": "File:Flickr - cyclonebill - Caffe latte.jpg",
+    "alt": "A caffe latte with milk foam"
+  },
+  {
+    "key": "cafe-mocha",
+    "title": "File:Caffè Mocha by Phil.jpg",
+    "alt": "A caffe mocha with chocolate topping",
+    "author": "Evilphil77 (attributed on Wikimedia Commons)"
+  },
+  {
+    "key": "hot-chocolate",
+    "title": "File:Hot chocolate mug with whipped cream.jpg",
+    "alt": "A mug of hot chocolate with whipped cream"
+  },
+  {
+    "key": "tea",
+    "title": "File:A cup of milk tea in West Bengal, India, photographed by Yogabrata Chakraborty.jpg",
+    "alt": "A cup of Indian milk tea",
+    "author": "Yogabrata Chakraborty (Billjones94)"
+  },
+  {
+    "key": "plain-maggi",
+    "title": "File:Maggi Bowl.jpg",
+    "alt": "A bowl of cooked Maggi instant noodles"
+  },
+  {
+    "key": "korean-noodles",
+    "title": "File:Buldak Ramen 20210114 004.jpg",
+    "alt": "Korean-style spicy instant noodles in a white bowl"
+  },
+  {
+    "key": "garlic-maggi",
+    "title": "File:Maggi with chopsticks.jpg",
+    "alt": "Cooked Maggi noodles with chopsticks"
+  },
+  {
+    "key": "masala-maggi",
+    "title": "File:Desi Maggi.jpg",
+    "alt": "Maggi noodles cooked with spices and tomato"
+  },
+  {
+    "key": "mushroom-pasta",
+    "title": "File:Creamy Mushroom Pasta.jpg",
+    "alt": "Pasta in a creamy mushroom sauce"
+  },
+  {
+    "key": "tomato-pasta",
+    "title": "File:Tomato pasta.jpg",
+    "alt": "Pasta served with tomato sauce"
+  },
+  {
+    "key": "masala-pasta",
+    "title": "File:Mixed vegetable masala pasta.jpg",
+    "alt": "Indian-style masala pasta with vegetables"
+  },
+  {
+    "key": "cheese-macaroni",
+    "title": "File:Baked macaroni and cheese close-up.jpg",
+    "alt": "Baked macaroni with cheese"
+  },
+  {
+    "key": "takeaway-tea",
+    "title": "File:Fresh Milk Tea 2.jpg",
+    "alt": "Milk tea in a yellow disposable paper cup"
+  },
+  {
+    "key": "takeaway-latte",
+    "title": "File:Latte art 2 2018-11-11.jpg",
+    "alt": "Coffee with milk foam in a disposable paper cup with a brown sleeve"
+  },
+  {
+    "key": "takeaway-cappuccino",
+    "title": "File:A takeout cappuccino in a brown cup.jpg",
+    "alt": "A cappuccino in a brown disposable paper cup"
+  },
+  {
+    "key": "takeaway-mocha",
+    "title": "mocha",
+    "source_url": "https://www.flickr.com/photos/lara604/3684264913/",
+    "source_date": "2009-07-01",
+    "alt": "A cafe mocha with chocolate flakes and milk-foam art in a patterned disposable paper cup"
+  },
+  {
+    "key": "takeaway-hot-chocolate",
+    "title": "File:2020-09-11 12 15 05 A just-prepared cup of hot chocolate from a Starbucks hot beverage dispenser in Chantilly, Fairfax County, Virginia.jpg",
+    "alt": "Fresh hot chocolate with cocoa-coloured foam in a white disposable foam cup"
+  },
+  {
+    "key": "takeaway-coffee",
+    "title": "File:Coffee-cup-sleeve.jpg",
+    "alt": "Coffee in a lidded disposable paper cup with a cardboard sleeve"
+  },
+  {
+    "key": "takeaway-black-coffee",
+    "title": "File:Cup of coffee and water on Finnish train.jpg",
+    "alt": "Black coffee in a disposable paper cup beside a sealed cup of water"
+  },
+  {
+    "key": "takeaway-lemon-tea",
+    "title": "File:HK Wan Chai Hennessy Road 新森林 茶餐廳 New Forest restaurant drink Lemon Tea n 奶茶 Milk Coffee 2 paper cups Feb-2012.jpg",
+    "alt": "Tea with lemon slices in a disposable paper cup",
+    "crop": {
+      "x": 0.49,
+      "y": 0.05,
+      "width": 0.51,
+      "height": 0.92
+    }
+  },
+  {
+    "key": "takeaway-iced-tea",
+    "title": "File:HK CWB 銅鑼灣 Causeway Bay Great George Street 金百利商場 Island Centre (Island Beverley) 花園餐廳 Sweetheart Garden Restaurant food April 2021 SS2 iced lemon tea plastic cup 01.jpg",
+    "alt": "Iced lemon tea with a straw in a clear disposable plastic cup"
+  },
+  {
+    "key": "takeaway-cold-coffee",
+    "title": "File:Harvey's Gourmet Donut Bar - 2021.07.02 - Stierch 10.jpg",
+    "alt": "Iced milk coffee in a clear disposable takeaway cup"
+  },
+  {
+    "key": "takeaway-iced-americano",
+    "title": "File:Two cups of iced coffee at Coast Cafe, Worthing 2026-05-25.jpg",
+    "alt": "An iced Americano in a clear disposable cup with a lid and straw",
+    "crop": {
+      "x": 0.48,
+      "y": 0.33,
+      "width": 0.5,
+      "height": 0.65
+    }
+  },
+  {
+    "key": "virgin-mojito",
+    "title": "File:Drinks - Virgin Mojito, Orange Juice.jpg",
+    "alt": "A virgin mojito with mint and lemon in a glass",
+    "crop": {
+      "x": 0,
+      "y": 0.15,
+      "width": 0.57,
+      "height": 0.85
+    }
+  },
+  {
+    "key": "blackcurrant",
+    "title": "File:Ribena blackcurrant juice drink.jpg",
+    "alt": "A glass of deep red blackcurrant juice"
+  },
+  {
+    "key": "strawberry-mojito",
+    "title": "File:Strawberry Mojito (Unsplash).jpg",
+    "alt": "Two strawberry mojito-style drinks with fresh mint, photographed from above"
+  },
+  {
+    "key": "green-apple-mojito",
+    "title": "File:Green Apple Mojito at Bread and Roses Cafe.jpg",
+    "alt": "A green apple mojito with mint and citrus in a tall glass"
+  },
+  {
+    "key": "kiwi-refresher",
+    "title": "File:Healthy kiwi juice summer recipe.jpg",
+    "alt": "Bright green kiwi juice with fresh kiwi fruit beside a glass and jug"
+  },
+  {
+    "key": "orange-refresher",
+    "title": "File:Orange drink.jpg",
+    "alt": "An orange mocktail with ice and a flower garnish"
+  },
+  {
+    "key": "watermelon-mojito",
+    "title": "File:Watermelon Mojito-Chennai-Tamil Nadu-DED 001.jpg",
+    "alt": "A watermelon mojito with fresh mint in a tall glass"
+  },
+  {
+    "key": "mango-shake",
+    "title": "File:Mango milkshake.jpg",
+    "alt": "A thick mango milkshake in a tall glass with a straw"
+  },
+  {
+    "key": "chocolate-shake",
+    "title": "File:Chocolate milkshake, Good Stuff Eatery.jpg",
+    "alt": "A chocolate milkshake topped with cream in a disposable takeaway cup"
+  },
+  {
+    "key": "french-fries",
+    "title": "File:French Fries.JPG",
+    "alt": "Golden French fries with salt on a wooden board"
+  },
+  {
+    "key": "double-burger",
+    "title": "File:In n out double-double.jpg",
+    "alt": "A double-patty burger with cheese, lettuce and tomato"
+  },
+  {
+    "key": "chicken-roll",
+    "title": "File:Chicken-kathi-roll-recipe.jpg",
+    "alt": "Chicken kathi rolls served with green chutney"
+  },
+  {
+    "key": "chicken-strips",
+    "title": "File:Crispy Chicken Strips - FotoosVanRobin.jpg",
+    "alt": "Crispy breaded chicken strips on a white plate"
+  },
+  {
+    "key": "fried-momos",
+    "title": "File:Fried momos of Salem.jpg",
+    "alt": "Golden fried momos on a white plate"
+  },
+  {
+    "key": "afghani-chicken",
+    "title": "File:Chicken 2.jpg",
+    "alt": "Afghani chicken",
+    "path": "/images/menu/afghani-chicken.webp"
+  },
+  {
+    "key": "afghani-momos",
+    "title": "File:AFGHANI MOMOS.jpg",
+    "alt": "Afghani momos",
+    "path": "/images/grub-tub/afghani-momos.webp"
+  },
+  {
+    "key": "alfredo-pasta",
+    "title": "File:Fettuccine Alfredo Chicken.jpg",
+    "alt": "Alfredo pasta",
+    "path": "/images/grub-tub/alfredo-pasta.webp"
+  },
+  {
+    "key": "aloo-gobi",
+    "title": "File:Aloo Gobi Sabzi.jpg",
+    "alt": "Aloo gobi",
+    "path": "/images/food-lounge/aloo-gobi.webp"
+  },
+  {
+    "key": "aloo-paratha",
+    "title": "File:Aloo Paratha.jpg",
+    "alt": "Aloo paratha",
+    "path": "/images/menu/aloo-paratha.webp"
+  },
+  {
+    "key": "americano",
+    "title": "File:Espresso Americano.jpeg",
+    "alt": "Americano",
+    "path": "/images/grub-tub/americano.webp",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Espresso_Americano.jpeg#Licensing"
+  },
+  {
+    "key": "banana-shake",
+    "title": "File:Banana Milkshake.jpg",
+    "alt": "Banana shake",
+    "path": "/images/menu/banana-shake.webp"
+  },
+  {
+    "key": "beef-burger",
+    "title": "File:Original Beef Burger - Martin's Burger House.jpg",
+    "alt": "Beef burger",
+    "path": "/images/grub-tub/beef-burger.webp"
+  },
+  {
+    "key": "blackberry-mojito",
+    "title": "File:MayasNOLAMojitos.jpg",
+    "alt": "Two mojitos, including a blackberry mojito, garnished with mint and lime",
+    "path": "/images/grub-tub/blackberry-mojito.webp"
+  },
+  {
+    "key": "blue-mocktail",
+    "title": "File:A glass of blue lemonade.jpg",
+    "alt": "A glass of blue lemonade mocktail",
+    "path": "/images/kooks-pizzeria/blue-mocktail.webp"
+  },
+  {
+    "key": "blueberry-cheesecake",
+    "title": "File:02024 1459 Blueberry cheesecakes.jpg",
+    "alt": "Blueberry cheesecake",
+    "path": "/images/grub-tub/blueberry-cheesecake.webp"
+  },
+  {
+    "key": "blueberry-shake",
+    "title": "File:Blueberry Milkshake.jpg",
+    "alt": "Blueberry shake",
+    "path": "/images/menu/blueberry-shake.webp"
+  },
+  {
+    "key": "boiled-eggs",
+    "title": "File:Boiled Egg - Crossection.jpg",
+    "alt": "Boiled eggs",
+    "path": "/images/nunkun-canteen/boiled-eggs.webp"
+  },
+  {
+    "key": "bread-pakora",
+    "title": "File:Bread pakora 02.jpg",
+    "alt": "Bread pakora",
+    "path": "/images/nunkun-canteen/bread-pakora.webp"
+  },
+  {
+    "key": "breakfast-platter",
+    "title": "File:Breakfast Plate with Omelette and Bread.jpg",
+    "alt": "Breakfast platter",
+    "path": "/images/nunkun-canteen/breakfast-platter.webp"
+  },
+  {
+    "key": "brownie",
+    "title": "File:Brownie IMG 001.jpg",
+    "alt": "Brownie",
+    "path": "/images/tasty-delights/brownie.webp"
+  },
+  {
+    "key": "brownie-ice-cream",
+    "title": "File:KFC Brownie with Vanilla Ice cream in Bangalore.jpg",
+    "alt": "Brownie ice cream",
+    "path": "/images/tasty-delights/brownie-ice-cream.webp"
+  },
+  {
+    "key": "bubblegum-mojito",
+    "title": "File:Barr bubblegum soft drink.jpg",
+    "alt": "A tall glass of blue bubblegum-flavoured soft drink",
+    "path": "/images/grub-tub/bubblegum-mojito.webp"
+  },
+  {
+    "key": "butter-chicken",
+    "title": "File:Chicken makhani.jpg",
+    "alt": "Butter chicken",
+    "path": "/images/menu/butter-chicken.webp"
+  },
+  {
+    "key": "butter-naan",
+    "title": "File:Butter Naan 2.jpg",
+    "alt": "Butter naan",
+    "path": "/images/menu/butter-naan.webp"
+  },
+  {
+    "key": "butter-toast",
+    "title": "File:Toast with butter - Massachusetts.jpg",
+    "alt": "Butter toast",
+    "path": "/images/nunkun-canteen/butter-toast.webp"
+  },
+  {
+    "key": "cake-slices",
+    "title": "File:Sliced pound cake.jpg",
+    "alt": "Cake slices",
+    "path": "/images/nunkun-canteen/cake-slices.webp"
+  },
+  {
+    "key": "cheese-pizza",
+    "title": "File:Cheese pizza.2.jpg",
+    "alt": "Cheese pizza",
+    "path": "/images/menu/cheese-pizza.webp"
+  },
+  {
+    "key": "cheesy-momos",
+    "title": "File:MOMOs with chilly cheese chutney and soya sauce.jpg",
+    "alt": "Momos served with cheesy chutney and dipping sauces",
+    "path": "/images/grub-tub/cheesy-momos.webp"
+  },
+  {
+    "key": "chicken-biryani",
+    "title": "File:Hyderabadi Chicken Biryani.jpg",
+    "alt": "Chicken biryani",
+    "path": "/images/menu/chicken-biryani.webp"
+  },
+  {
+    "key": "chicken-chowmein",
+    "title": "File:Chowmein and Chicken Fry.jpg",
+    "alt": "Chicken chowmein",
+    "path": "/images/menu/chicken-chowmein.webp"
+  },
+  {
+    "key": "chicken-curry",
+    "title": "File:Chicken Curry 4.jpg",
+    "alt": "Chicken curry",
+    "path": "/images/menu/chicken-curry.webp"
+  },
+  {
+    "key": "chicken-fried-rice",
+    "title": "File:Chicken fried rice - Stir Fry by CK 2023-12-02.jpg",
+    "alt": "Chicken fried rice",
+    "path": "/images/menu/chicken-fried-rice.webp"
+  },
+  {
+    "key": "chicken-fries",
+    "title": "File:BK Chicken Fries (2014).jpg",
+    "alt": "Chicken fries in an open takeaway carton",
+    "path": "/images/kooks-pizzeria/chicken-fries.webp"
+  },
+  {
+    "key": "chicken-korma",
+    "title": "File:Chicken Korma.JPG",
+    "alt": "Chicken korma",
+    "path": "/images/menu/chicken-korma.webp"
+  },
+  {
+    "key": "chicken-lollipop",
+    "title": "File:Chicken lollipop in Goa.jpg",
+    "alt": "Chicken lollipops served with dip",
+    "path": "/images/food-lounge/chicken-lollipop.webp"
+  },
+  {
+    "key": "chicken-pattie",
+    "title": "File:Chicken Patty and Joynagarer Moa - Kolkata 2016-01-15 8702.JPG",
+    "alt": "A flaky chicken patty served with a sweet moa on a white plate",
+    "path": "/images/nunkun-canteen/chicken-pattie.webp"
+  },
+  {
+    "key": "chicken-pizza",
+    "title": "File:Chicken Pizza made in Uganda.jpg",
+    "alt": "Chicken pizza",
+    "path": "/images/menu/chicken-pizza.webp"
+  },
+  {
+    "key": "chicken-rice-bowl",
+    "title": "File:Butter chicken rice bowl - chaiiwala 2024-02-10.jpg",
+    "alt": "A butter chicken rice bowl",
+    "path": "/images/food-lounge/chicken-rice-bowl.webp"
+  },
+  {
+    "key": "chicken-salad",
+    "title": "File:Chicken salad with eggs.jpg",
+    "alt": "Chicken salad",
+    "path": "/images/grub-tub/chicken-salad.webp"
+  },
+  {
+    "key": "chicken-tikka",
+    "title": "File:Chicken tikka in Araku Valley, Andhra Pradesh 01.jpg",
+    "alt": "Chicken tikka",
+    "path": "/images/menu/chicken-tikka.webp"
+  },
+  {
+    "key": "chicken-wings",
+    "title": "File:Chicken Wings- It's been a while. Baton Rouge LA 2026.jpg",
+    "alt": "Chicken wings",
+    "path": "/images/menu/chicken-wings.webp"
+  },
+  {
+    "key": "chilli-chicken",
+    "title": "File:Chilli chicken Kerala.jpg",
+    "alt": "Chilli chicken",
+    "path": "/images/menu/chilli-chicken.webp"
+  },
+  {
+    "key": "chilli-potato",
+    "title": "File:Honey chilli potato 2.jpg",
+    "alt": "Chilli potato",
+    "path": "/images/food-lounge/chilli-potato.webp"
+  },
+  {
+    "key": "chizza",
+    "title": "File:Chizza in KFC Hong Kong.jpg",
+    "alt": "A KFC chizza topped with chicken and melted cheese",
+    "path": "/images/kooks-pizzeria/chizza.webp"
+  },
+  {
+    "key": "choco-lava-cake",
+    "title": "File:Chocolate lava cake.jpg",
+    "alt": "Choco lava cake",
+    "path": "/images/menu/choco-lava-cake.webp"
+  },
+  {
+    "key": "chocolate-mousse",
+    "title": "File:Chocolate mousse - stonesoup.jpg",
+    "alt": "Chocolate mousse",
+    "path": "/images/grub-tub/chocolate-mousse.webp"
+  },
+  {
+    "key": "chocolate-waffle",
+    "title": "File:Chocolate Waffle (2026).jpg",
+    "alt": "Chocolate waffle",
+    "path": "/images/grub-tub/chocolate-waffle.webp"
+  },
+  {
+    "key": "chole-bhature",
+    "title": "File:Chole Bhature 6.jpg",
+    "alt": "Chole bhature served with onions",
+    "path": "/images/nunkun-canteen/chole-bhature.webp"
+  },
+  {
+    "key": "clear-soup",
+    "title": "File:Clear chicken soup (11968429276).jpg",
+    "alt": "Clear soup",
+    "path": "/images/food-lounge/clear-soup.webp"
+  },
+  {
+    "key": "corn-pizza",
+    "title": "File:Cheesy Corn Pizza Sprinkled With Oregano And Chilli Flakes.jpg",
+    "alt": "Corn pizza",
+    "path": "/images/kooks-pizzeria/corn-pizza.webp"
+  },
+  {
+    "key": "curd",
+    "title": "File:Curd in steel bowl.jpg",
+    "alt": "Curd",
+    "path": "/images/nunkun-canteen/curd.webp"
+  },
+  {
+    "key": "dal-fry",
+    "title": "File:Dal Fry with Garlic Tadka.jpg",
+    "alt": "Dal fry",
+    "path": "/images/food-lounge/dal-fry.webp"
+  },
+  {
+    "key": "dal-makhni",
+    "title": "File:Dal Makhani..JPG",
+    "alt": "Dal makhni",
+    "path": "/images/food-lounge/dal-makhni.webp"
+  },
+  {
+    "key": "dal-rice",
+    "title": "File:Dal bhat.jpg",
+    "alt": "Dal rice",
+    "path": "/images/nunkun-canteen/dal-rice.webp"
+  },
+  {
+    "key": "dipping-sauce",
+    "title": "File:Nachos with dip.jpg",
+    "alt": "A bowl of melted cheese dip served with tortilla chips",
+    "path": "/images/kooks-pizzeria/dipping-sauce.webp"
+  },
+  {
+    "key": "dry-fruit-shake",
+    "title": "File:Dry fruit shake-Pure Milk & Snacks Center-Mumbai, Maharashtra-007.jpg",
+    "alt": "A dry fruit milkshake garnished with nuts",
+    "path": "/images/tasty-delights/dry-fruit-shake.webp"
+  },
+  {
+    "key": "egg-curry",
+    "title": "File:Spicy Anda Curry.jpg",
+    "alt": "Egg curry",
+    "path": "/images/nunkun-canteen/egg-curry.webp"
+  },
+  {
+    "key": "espresso",
+    "title": "File:Espresso BW 1.jpg",
+    "alt": "Espresso",
+    "path": "/images/grub-tub/espresso.webp",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Espresso_BW_1.jpg#Licensing"
+  },
+  {
+    "key": "falooda",
+    "title": "File:Falooda of Euro Hut, Dhaka.jpg",
+    "alt": "Tall glasses of falooda topped with ice cream and rose syrup",
+    "path": "/images/kooks-pizzeria/falooda.webp"
+  },
+  {
+    "key": "fish-fry",
+    "title": "File:Fish fry (Kerala style).jpg",
+    "alt": "Fish fry",
+    "path": "/images/ambrosia/fish-fry.webp"
+  },
+  {
+    "key": "fresh-lime-soda",
+    "title": "File:Fresh Lime.JPG",
+    "alt": "Fresh lime soda",
+    "path": "/images/menu/fresh-lime-soda.webp"
+  },
+  {
+    "key": "fried-chicken",
+    "title": "File:Fried Chicken (53556741388).jpg",
+    "alt": "Fried chicken",
+    "path": "/images/kooks-pizzeria/fried-chicken.webp"
+  },
+  {
+    "key": "fried-chicken-platter",
+    "title": "File:Fried chicken and french fries - Summer Shack - Cambridge, MA.jpg",
+    "alt": "Fried chicken platter",
+    "path": "/images/kooks-pizzeria/fried-chicken-platter.webp"
+  },
+  {
+    "key": "fruit-platter",
+    "title": "File:Liat Portal for Foodie Disorder - Mixed fruit platter.jpg",
+    "alt": "Fruit platter",
+    "path": "/images/nunkun-canteen/fruit-platter.webp"
+  },
+  {
+    "key": "fruit-salad",
+    "title": "File:Fruit Salad 4.jpg",
+    "alt": "Fruit salad",
+    "path": "/images/nunkun-canteen/fruit-salad.webp"
+  },
+  {
+    "key": "garlic-naan",
+    "title": "File:Garlic Butter Naan Food by Ms Ujwala Kasambe DSCN1136 (3).jpg",
+    "alt": "Garlic naan",
+    "path": "/images/food-lounge/garlic-naan.webp"
+  },
+  {
+    "key": "green-salad",
+    "title": "File:Vegitarian green salad from india.jpg",
+    "alt": "Green salad",
+    "path": "/images/menu/green-salad.webp"
+  },
+  {
+    "key": "green-tea",
+    "title": "File:Green Tea in Turkish Cup and Saucer 04.jpg",
+    "alt": "Green tea",
+    "path": "/images/nunkun-canteen/green-tea.webp"
+  },
+  {
+    "key": "grilled-cheese-sandwich",
+    "title": "File:Grilled cheese sandwich on white plate.jpg",
+    "alt": "Grilled cheese sandwich",
+    "path": "/images/menu/grilled-cheese-sandwich.webp"
+  },
+  {
+    "key": "grilled-trout",
+    "title": "File:Grilled trout fish.jpg",
+    "alt": "Grilled trout",
+    "path": "/images/food-lounge/grilled-trout.webp"
+  },
+  {
+    "key": "hazelnut-coffee",
+    "title": "File:Hazelnut coffee, Bengaluru (2026) 02.jpg",
+    "alt": "Hazelnut coffee",
+    "path": "/images/kooks-pizzeria/hazelnut-coffee.webp"
+  },
+  {
+    "key": "hazelnut-dessert",
+    "title": "File:Hazelnut brownie - Trading Post Coffee Roasters 2026-06-28.jpg",
+    "alt": "A hazelnut brownie dessert",
+    "path": "/images/tasty-delights/hazelnut-dessert.webp"
+  },
+  {
+    "key": "hot-and-sour-soup",
+    "title": "File:Hot & Sour Soup in Clovis Ca.jpg",
+    "alt": "Hot and sour soup",
+    "path": "/images/menu/hot-and-sour-soup.webp"
+  },
+  {
+    "key": "ice-cream-cone",
+    "title": "File:Ice cream in cones.jpg",
+    "alt": "Ice cream cone",
+    "path": "/images/tasty-delights/ice-cream-cone.webp"
+  },
+  {
+    "key": "ice-cream-cup",
+    "title": "File:Ice cream cup.jpg",
+    "alt": "Ice cream cup",
+    "path": "/images/tasty-delights/ice-cream-cup.webp"
+  },
+  {
+    "key": "ice-cream-sundae",
+    "title": "File:Ice cream sundae.jpg",
+    "alt": "Ice cream sundae",
+    "path": "/images/kooks-pizzeria/ice-cream-sundae.webp",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Ice_cream_sundae.jpg#Licensing"
+  },
+  {
+    "key": "jeera-rice",
+    "title": "File:Jeera rice.jpg",
+    "alt": "Jeera rice",
+    "path": "/images/menu/jeera-rice.webp"
+  },
+  {
+    "key": "kahwa",
+    "title": "File:Kashmiri Kahwa (66719).jpg",
+    "alt": "Kahwa",
+    "path": "/images/menu/kahwa.webp"
+  },
+  {
+    "key": "kitkat-shake",
+    "title": "File:Kitkat thick shake.jpg",
+    "alt": "Kitkat shake",
+    "path": "/images/tasty-delights/kitkat-shake.webp"
+  },
+  {
+    "key": "lassi",
+    "title": "File:Lassi with malai and barfi.jpg",
+    "alt": "Lassi",
+    "path": "/images/nunkun-canteen/lassi.webp"
+  },
+  {
+    "key": "lemon-soda",
+    "title": "File:Nimbu Soda Or Lemon Soda.jpg",
+    "alt": "Lemon soda",
+    "path": "/images/nunkun-canteen/lemon-soda.webp"
+  },
+  {
+    "key": "loaded-fries",
+    "title": "File:Cheesy Loaded Fries Platter.jpg",
+    "alt": "Cheesy loaded fries on a platter",
+    "path": "/images/grub-tub/loaded-fries.webp"
+  },
+  {
+    "key": "lotus-biscoff",
+    "title": "File:Lotus Cheesecake - Hundred.jpg",
+    "alt": "A slice of Lotus Biscoff cheesecake on a plate",
+    "path": "/images/menu/lotus-biscoff.webp"
+  },
+  {
+    "key": "malai-momos",
+    "title": "File:Malai Creamy Tandoori Momos.jpg",
+    "alt": "Malai momos",
+    "path": "/images/food-lounge/malai-momos.webp"
+  },
+  {
+    "key": "malai-tikka",
+    "title": "File:Murgh Malai Kabab (Tikka).JPG",
+    "alt": "Murgh malai tikka skewers",
+    "path": "/images/menu/malai-tikka.webp"
+  },
+  {
+    "key": "mango-ice-cream",
+    "title": "File:Mango Ice cream at Molave Milk Station.jpg",
+    "alt": "Mango ice cream",
+    "path": "/images/ambrosia/mango-ice-cream.webp"
+  },
+  {
+    "key": "masala-chai",
+    "title": "File:Masala Chai.jpg",
+    "alt": "Masala chai",
+    "path": "/images/ambrosia/masala-chai.webp"
+  },
+  {
+    "key": "mayo-dip",
+    "title": "File:With a mayo mustard dip (4942664986).jpg",
+    "alt": "A bowl of creamy mayonnaise-mustard dip served beside a sandwich",
+    "path": "/images/kooks-pizzeria/mayo-dip.webp"
+  },
+  {
+    "key": "mix-veg",
+    "title": "File:Mix veg with garlic kulcha.jpg",
+    "alt": "Mix veg",
+    "path": "/images/food-lounge/mix-veg.webp"
+  },
+  {
+    "key": "momos-platter",
+    "title": "File:A plate of momos from Assam.jpg",
+    "alt": "Momos platter",
+    "path": "/images/menu/momos-platter.webp"
+  },
+  {
+    "key": "mushroom-masala",
+    "title": "File:Mushroom Masala by Dr. Raju Kasambe IMG 20190701 (9).jpg",
+    "alt": "Mushroom masala",
+    "path": "/images/menu/mushroom-masala.webp"
+  },
+  {
+    "key": "mushroom-pizza",
+    "title": "File:Pizza with mushroom.jpg",
+    "alt": "Mushroom pizza",
+    "path": "/images/ambrosia/mushroom-pizza.webp"
+  },
+  {
+    "key": "mushroom-soup",
+    "title": "File:Mushroom soup with Madeira cream.jpg",
+    "alt": "Mushroom soup",
+    "path": "/images/food-lounge/mushroom-soup.webp"
+  },
+  {
+    "key": "mutter-paneer",
+    "title": "File:Mutter and Paneer.JPG",
+    "alt": "Mutter paneer",
+    "path": "/images/ambrosia/mutter-paneer.webp"
+  },
+  {
+    "key": "mutton-roll",
+    "title": "File:Mutton Roll.jpg",
+    "alt": "Mutton kati rolls wrapped in flaky paratha",
+    "path": "/images/kooks-pizzeria/mutton-roll.webp"
+  },
+  {
+    "key": "non-veg-thali",
+    "title": "File:Non-Veg Thali.jpg",
+    "alt": "A non-vegetarian Indian thali platter",
+    "path": "/images/menu/non-veg-thali.webp"
+  },
+  {
+    "key": "omelette",
+    "title": "File:FoodOmelete.jpg",
+    "alt": "Omelette",
+    "path": "/images/menu/omelette.webp",
+    "license_url": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg#Licensing"
+  },
+  {
+    "key": "orange-juice",
+    "title": "File:Orangejuice.jpg",
+    "alt": "Orange juice",
+    "path": "/images/nunkun-canteen/orange-juice.webp"
+  },
+  {
+    "key": "oreo-dessert",
+    "title": "File:Oreo brownie - Cafe Coho 2025-10-30.jpg",
+    "alt": "An Oreo brownie dessert",
+    "path": "/images/tasty-delights/oreo-dessert.webp"
+  },
+  {
+    "key": "oreo-shake",
+    "title": "File:Oreo milkshake - Creperie Doux Sourire 2025-05-03.jpg",
+    "alt": "Oreo shake",
+    "path": "/images/menu/oreo-shake.webp"
+  },
+  {
+    "key": "pakora",
+    "title": "File:Onion pakora - a.jpg",
+    "alt": "Pakora",
+    "path": "/images/ambrosia/pakora.webp"
+  },
+  {
+    "key": "palak-paneer",
+    "title": "File:Palakpaneer Rayagada Odisha 0009.jpg",
+    "alt": "Palak paneer",
+    "path": "/images/food-lounge/palak-paneer.webp"
+  },
+  {
+    "key": "pan-fried-momos",
+    "title": "File:Kothey momo.JPG",
+    "alt": "Pan fried momos",
+    "path": "/images/grub-tub/pan-fried-momos.webp"
+  },
+  {
+    "key": "paneer-burger",
+    "title": "File:Paneer Burger.jpg",
+    "alt": "Paneer burger",
+    "path": "/images/kooks-pizzeria/paneer-burger.webp"
+  },
+  {
+    "key": "paneer-butter-masala",
+    "title": "File:Paneer butter masala 3.jpg",
+    "alt": "Paneer butter masala",
+    "path": "/images/menu/paneer-butter-masala.webp"
+  },
+  {
+    "key": "paneer-pakora",
+    "title": "File:Paneer Pakora - Cottage Cheese Fritters.jpg",
+    "alt": "Crisp golden paneer pakora fritters",
+    "path": "/images/nunkun-canteen/paneer-pakora.webp"
+  },
+  {
+    "key": "paneer-pizza",
+    "title": "File:Paneer Pizza 2.jpg",
+    "alt": "Paneer pizza",
+    "path": "/images/menu/paneer-pizza.webp"
+  },
+  {
+    "key": "paratha",
+    "title": "File:Triangle paratha (cropped).JPG",
+    "alt": "Paratha",
+    "path": "/images/nunkun-canteen/paratha.webp"
+  },
+  {
+    "key": "peach-iced-tea",
+    "title": "File:Peach iced tea with orange slices.jpg",
+    "alt": "Peach iced tea",
+    "path": "/images/grub-tub/peach-iced-tea.webp"
+  },
+  {
+    "key": "plain-naan",
+    "title": "File:Annapurna Naan.jpg",
+    "alt": "Plain naan",
+    "path": "/images/menu/plain-naan.webp"
+  },
+  {
+    "key": "pulao",
+    "title": "File:Indian Vegetable Pulao.jpg",
+    "alt": "Pulao",
+    "path": "/images/food-lounge/pulao.webp"
+  },
+  {
+    "key": "red-velvet-cake",
+    "title": "File:Red Velvet Cake Waldorf Astoria.jpg",
+    "alt": "Red velvet cake",
+    "path": "/images/menu/red-velvet-cake.webp"
+  },
+  {
+    "key": "red-velvet-waffle",
+    "title": "File:Red velvet waffle (2026) 01.jpg",
+    "alt": "Red velvet waffle",
+    "path": "/images/grub-tub/red-velvet-waffle.webp"
+  },
+  {
+    "key": "roti",
+    "title": "File:2 Chapati warm and ready to be eaten.jpg",
+    "alt": "Roti",
+    "path": "/images/menu/roti.webp"
+  },
+  {
+    "key": "samosa",
+    "title": "File:Triangle samosa.jpg",
+    "alt": "Samosa",
+    "path": "/images/menu/samosa.webp"
+  },
+  {
+    "key": "schezwan-momos",
+    "title": "File:Schezwan Pan-Fried Momos.jpg",
+    "alt": "Pan-fried momos coated in schezwan sauce and herbs",
+    "path": "/images/food-lounge/schezwan-momos.webp"
+  },
+  {
+    "key": "schezwan-rice",
+    "title": "File:Spicy Schezwan fried rice.jpg",
+    "alt": "Schezwan rice",
+    "path": "/images/menu/schezwan-rice.webp"
+  },
+  {
+    "key": "seekh-kebab",
+    "title": "File:Mutton Seekh Kabab.JPG",
+    "alt": "Mutton seekh kebabs served with onion rings and green chutney",
+    "path": "/images/menu/seekh-kebab.webp"
+  },
+  {
+    "key": "soft-drinks",
+    "title": "File:Glass cola.jpg",
+    "alt": "Soft drinks",
+    "path": "/images/kooks-pizzeria/soft-drinks.webp",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Glass_cola.jpg#Licensing"
+  },
+  {
+    "key": "soft-serve-cone",
+    "title": "File:Soft serve ice cream cone from Mixue Ice Cream & Tea, Sihui East (20210420184605).jpg",
+    "alt": "A vanilla soft-serve ice cream cone",
+    "path": "/images/tasty-delights/soft-serve-cone.webp"
+  },
+  {
+    "key": "spring-roll",
+    "title": "File:Spring Rolls (3357696061).jpg",
+    "alt": "Spring roll",
+    "path": "/images/tasty-delights/spring-roll.webp"
+  },
+  {
+    "key": "steamed-rice",
+    "title": "File:Steamed White Rice.jpg",
+    "alt": "Steamed rice",
+    "path": "/images/menu/steamed-rice.webp"
+  },
+  {
+    "key": "strawberry-ice-cream",
+    "title": "File:Strawberry ice cream at the Buffet 101 (2024-12-17).jpg",
+    "alt": "Strawberry ice cream",
+    "path": "/images/ambrosia/strawberry-ice-cream.webp"
+  },
+  {
+    "key": "strawberry-shake",
+    "title": "File:Strawberry Milkshake Whipped Cream.jpg",
+    "alt": "Strawberry shake",
+    "path": "/images/menu/strawberry-shake.webp"
+  },
+  {
+    "key": "sweet-corn",
+    "title": "File:Sweet corn in cups.jpg",
+    "alt": "Sweet corn",
+    "path": "/images/nunkun-canteen/sweet-corn.webp"
+  },
+  {
+    "key": "tandoori-chicken",
+    "title": "File:Tandoori chicken Indian.jpg",
+    "alt": "Tandoori chicken",
+    "path": "/images/menu/tandoori-chicken.webp"
+  },
+  {
+    "key": "tiramisu",
+    "title": "File:Tiramisu - Raffaele Diomede.jpg",
+    "alt": "Tiramisu",
+    "path": "/images/grub-tub/tiramisu.webp"
+  },
+  {
+    "key": "tomato-paneer",
+    "title": "File:Butter Paneer Tomato Curry with Rice and Chapati.jpg",
+    "alt": "Tomato paneer",
+    "path": "/images/menu/tomato-paneer.webp"
+  },
+  {
+    "key": "tomato-soup",
+    "title": "File:Tomato soup, plant-based (44040252791).jpg",
+    "alt": "Tomato soup",
+    "path": "/images/food-lounge/tomato-soup.webp"
+  },
+  {
+    "key": "vanilla-ice-cream",
+    "title": "File:Day 354 - Photo365 - White (23766206842).jpg",
+    "alt": "A scoop of vanilla ice cream in a white bowl",
+    "path": "/images/menu/vanilla-ice-cream.webp"
+  },
+  {
+    "key": "vanilla-shake",
+    "title": "File:Vanilla milkshake.jpg",
+    "alt": "Vanilla shake",
+    "path": "/images/tasty-delights/vanilla-shake.webp"
+  },
+  {
+    "key": "veg-biryani",
+    "title": "File:Vegetable Biryani IMG 001.jpg",
+    "alt": "Veg biryani",
+    "path": "/images/menu/veg-biryani.webp"
+  },
+  {
+    "key": "veg-chowmein",
+    "title": "File:Chowmein.jpg",
+    "alt": "Veg chowmein",
+    "path": "/images/menu/veg-chowmein.webp"
+  },
+  {
+    "key": "veg-fried-rice",
+    "title": "File:Vegetable fried rice with green peas and carrots.jpg",
+    "alt": "Veg fried rice",
+    "path": "/images/ambrosia/veg-fried-rice.webp"
+  },
+  {
+    "key": "veg-pizza",
+    "title": "File:Vegetarian Pizza.jpg",
+    "alt": "Veg pizza",
+    "path": "/images/menu/veg-pizza.webp"
+  },
+  {
+    "key": "veg-roll",
+    "title": "File:Veg Roll.JPG",
+    "alt": "Veg roll",
+    "path": "/images/kooks-pizzeria/veg-roll.webp"
+  },
+  {
+    "key": "veg-thali",
+    "title": "File:North Indian veg thali.jpg",
+    "alt": "A North Indian vegetarian thali platter",
+    "path": "/images/nunkun-canteen/veg-thali.webp"
+  },
+  {
+    "key": "waffle",
+    "title": "File:Waffle, Baytree Waffle House, Remerton.jpg",
+    "alt": "Waffle",
+    "path": "/images/grub-tub/waffle.webp"
+  },
+  {
+    "key": "white-sauce-pasta",
+    "title": "File:White sauce pasta.jpg",
+    "alt": "White sauce pasta",
+    "path": "/images/food-lounge/white-sauce-pasta.webp"
+  }
 ]

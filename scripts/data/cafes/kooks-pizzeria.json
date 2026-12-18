@@ -1,0 +1,1098 @@
+{
+  "key": "kooks-pizzeria",
+  "name": "KOOKS PIZZERIA",
+  "subtitle": "Burgers, pizzas, rolls, broasted chicken & shakes",
+  "location": "Near IUST, Awantipora, Kashmir",
+  "description": "Kooks Pizzeria serves burgers, pizzas, chizza, wraps, broasted chicken, snacks, box deals, shakes and coffee.",
+  "cover_photo_key": "chicken-pizza",
+  "currency": "INR",
+  "source": {
+    "kind": "text",
+    "label": "User-supplied Master Café & Restaurant Menu Database · KOOKS PIZZERIA",
+    "received_on": "2026-12-18",
+    "observed_on": null,
+    "text_file": "kooks-pizzeria-menu.md",
+    "text_sha256": "d1180b90437f5af359d918b1bc3fbad62dcc2308c346929bca35909c8b98e5e7",
+    "note": "Transcribed from the user-supplied Master Café & Restaurant Menu Database section for KOOKS PIZZERIA. Names, portions, prices, offers and unclear entries are preserved as supplied; uncertain items are flagged for administrator verification. The menu’s effective date, opening hours and current availability were not supplied."
+  },
+  "sections": [
+    {
+      "name": "BURGERS",
+      "items": [
+        {
+          "name": "Chicken Burger",
+          "price": 110,
+          "needs_verification": true,
+          "public_note": "Supplied menu marks this item “verify”.",
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Mexican Burger",
+          "price": 120,
+          "needs_verification": true,
+          "public_note": "Supplied menu marks this item “verify”.",
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Peri Peri Chicken",
+          "price": 140,
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Double Cheese",
+          "price": 180,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in BURGERS and CLASSIC BURGERS without portion labels (180, 160); all listings are kept for verification.",
+          "photo_key": "double-burger"
+        },
+        {
+          "name": "Chicken Zinger",
+          "price": 160,
+          "photo_key": "kfc-style-burger"
+        },
+        {
+          "name": "Chicken Krisper",
+          "price": 140,
+          "photo_key": "kfc-style-burger"
+        },
+        {
+          "name": "Cheezy Chicken",
+          "price": 140,
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Tandoori Krisper",
+          "price": 130,
+          "photo_key": "kfc-style-burger"
+        },
+        {
+          "name": "Veg Deluxe",
+          "price": 120,
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Paneer Deluxe",
+          "price": 135,
+          "photo_key": "paneer-burger"
+        },
+        {
+          "name": "Veg Zinger",
+          "price": 130,
+          "photo_key": "kfc-style-burger"
+        },
+        {
+          "name": "Cheezy Veg",
+          "price": 120,
+          "photo_key": "veg-burger"
+        }
+      ]
+    },
+    {
+      "name": "PIZZAS",
+      "items": [
+        {
+          "name": "Mexican Chicken",
+          "variant": "Regular",
+          "price": 210,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Mexican Chicken",
+          "variant": "Medium",
+          "price": 350,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Mexican Chicken",
+          "variant": "Large",
+          "price": 450,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Tikka",
+          "variant": "Regular",
+          "price": 230,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Tikka",
+          "variant": "Medium",
+          "price": 370,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Tikka",
+          "variant": "Large",
+          "price": 490,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Blast",
+          "variant": "Regular",
+          "price": 250,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Blast",
+          "variant": "Medium",
+          "price": 390,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Blast",
+          "variant": "Large",
+          "price": 540,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Peri Peri Chicken",
+          "variant": "Regular",
+          "price": 260,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Peri Peri Chicken",
+          "variant": "Medium",
+          "price": 370,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Peri Peri Chicken",
+          "variant": "Large",
+          "price": 460,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Afghani Tikka",
+          "variant": "Regular",
+          "price": 270,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Afghani Tikka",
+          "variant": "Medium",
+          "price": 370,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Afghani Tikka",
+          "variant": "Large",
+          "price": 470,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Kebab",
+          "variant": "Regular",
+          "price": 290,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Kebab",
+          "variant": "Medium",
+          "price": 400,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Kebab",
+          "variant": "Large",
+          "price": 500,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Feast",
+          "variant": "Regular",
+          "price": 290,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Feast",
+          "variant": "Medium",
+          "price": 440,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Feast",
+          "variant": "Large",
+          "price": 510,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Dominator",
+          "variant": "Regular",
+          "price": 270,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Dominator",
+          "variant": "Medium",
+          "price": 390,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chicken Dominator",
+          "variant": "Large",
+          "price": 470,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Garlic Chicken",
+          "variant": "Regular",
+          "price": 270,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Garlic Chicken",
+          "variant": "Medium",
+          "price": 390,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Garlic Chicken",
+          "variant": "Large",
+          "price": 490,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chilly Chicken",
+          "variant": "Regular",
+          "price": 270,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chilly Chicken",
+          "variant": "Medium",
+          "price": 390,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Chilly Chicken",
+          "variant": "Large",
+          "price": 490,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Butter Chicken",
+          "variant": "Regular",
+          "price": 310,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Butter Chicken",
+          "variant": "Medium",
+          "price": 430,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Butter Chicken",
+          "variant": "Large",
+          "price": 550,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Spicy Grill Chicken",
+          "variant": "Regular",
+          "price": 300,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Spicy Grill Chicken",
+          "variant": "Medium",
+          "price": 420,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Spicy Grill Chicken",
+          "variant": "Large",
+          "price": 540,
+          "photo_key": "chicken-pizza"
+        },
+        {
+          "name": "Veggie Blast",
+          "variant": "Regular",
+          "price": 210,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Veggie Blast",
+          "variant": "Medium",
+          "price": 310,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Veggie Blast",
+          "variant": "Large",
+          "price": 410,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Cheese Corn",
+          "variant": "Regular",
+          "price": 210,
+          "photo_key": "corn-pizza"
+        },
+        {
+          "name": "Cheese Corn",
+          "variant": "Medium",
+          "price": 310,
+          "photo_key": "corn-pizza"
+        },
+        {
+          "name": "Cheese Corn",
+          "variant": "Large",
+          "price": 410,
+          "photo_key": "corn-pizza"
+        },
+        {
+          "name": "Veggie Town",
+          "variant": "Regular",
+          "price": 200,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in PIZZAS with the same portion label “Regular” (200, 270); all listings are kept for verification.",
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Veggie Town",
+          "variant": "Medium",
+          "price": 300,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in PIZZAS with the same portion label “Medium” (300, 370); all listings are kept for verification.",
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Veggie Town",
+          "variant": "Large",
+          "price": 400,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in PIZZAS with the same portion label “Large” (400, 470); all listings are kept for verification.",
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Spicy Pepper",
+          "variant": "Regular",
+          "price": 250,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Spicy Pepper",
+          "variant": "Medium",
+          "price": 350,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Spicy Pepper",
+          "variant": "Large",
+          "price": 450,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Tandoori Paneer",
+          "variant": "Regular",
+          "price": 240,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Tandoori Paneer",
+          "variant": "Medium",
+          "price": 360,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Tandoori Paneer",
+          "variant": "Large",
+          "price": 460,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Butter Paneer",
+          "variant": "Regular",
+          "price": 280,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Butter Paneer",
+          "variant": "Medium",
+          "price": 380,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Butter Paneer",
+          "variant": "Large",
+          "price": 480,
+          "photo_key": "paneer-pizza"
+        },
+        {
+          "name": "Classic Veg",
+          "variant": "Regular",
+          "price": 230,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Classic Veg",
+          "variant": "Medium",
+          "price": 350,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Classic Veg",
+          "variant": "Large",
+          "price": 450,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Indian Peri Peri",
+          "variant": "Regular",
+          "price": 260,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Indian Peri Peri",
+          "variant": "Medium",
+          "price": 370,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Indian Peri Peri",
+          "variant": "Large",
+          "price": 460,
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Veggie Town",
+          "variant": "Regular",
+          "price": 270,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in PIZZAS with the same portion label “Regular” (200, 270); all listings are kept for verification.",
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Veggie Town",
+          "variant": "Medium",
+          "price": 370,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in PIZZAS with the same portion label “Medium” (300, 370); all listings are kept for verification.",
+          "photo_key": "veg-pizza"
+        },
+        {
+          "name": "Veggie Town",
+          "variant": "Large",
+          "price": 470,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in PIZZAS with the same portion label “Large” (400, 470); all listings are kept for verification.",
+          "photo_key": "veg-pizza"
+        }
+      ]
+    },
+    {
+      "name": "CHIZZA",
+      "items": [
+        {
+          "name": "Sweet Corn",
+          "price": 249,
+          "photo_key": "chizza"
+        },
+        {
+          "name": "Peri Peri",
+          "price": 299,
+          "photo_key": "chizza"
+        },
+        {
+          "name": "Extra Toppings",
+          "price_status": "additional_charge",
+          "price_display": "Additional charge",
+          "public_note": "The supplied menu lists this as an additional charge; no amount was stated.",
+          "photo_key": "chizza"
+        },
+        {
+          "name": "Extra Cheese",
+          "price_status": "additional_charge",
+          "price_display": "Additional charge",
+          "public_note": "The supplied menu lists this as an additional charge; no amount was stated.",
+          "photo_key": "chizza"
+        }
+      ]
+    },
+    {
+      "name": "CHICKEN ROLLS",
+      "items": [
+        {
+          "name": "Chicken Roll",
+          "price": 150,
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Tandoori Roll",
+          "price": 160,
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Peri Peri Roll",
+          "price": 170,
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Hot & Spicy Roll",
+          "price": 180,
+          "photo_key": "chicken-roll"
+        }
+      ]
+    },
+    {
+      "name": "KEBAB ROLLS",
+      "items": [
+        {
+          "name": "Chicken Kebab Roll",
+          "price": 180,
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Mutton Roll",
+          "price": 230,
+          "photo_key": "mutton-roll"
+        }
+      ]
+    },
+    {
+      "name": "VEG ROLLS",
+      "items": [
+        {
+          "name": "Krispy Veg",
+          "price": 120,
+          "photo_key": "veg-roll"
+        },
+        {
+          "name": "Cheesy Crunch",
+          "price": 130,
+          "photo_key": "veg-roll"
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC BURGERS",
+      "items": [
+        {
+          "name": "Veg Hunger",
+          "price": 100,
+          "photo_key": "veg-burger"
+        },
+        {
+          "name": "Tandoori Zinger",
+          "price": 150,
+          "photo_key": "kfc-style-burger"
+        },
+        {
+          "name": "Krispy Potato",
+          "price": 90,
+          "photo_key": "veg-burger"
+        },
+        {
+          "name": "Double Cheese",
+          "price": 160,
+          "needs_verification": true,
+          "public_note": "This item is listed more than once in BURGERS and CLASSIC BURGERS without portion labels (180, 160); all listings are kept for verification.",
+          "photo_key": "double-burger"
+        },
+        {
+          "name": "Chicken Hunger",
+          "price": 100,
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Tandoori Zinger Chicken",
+          "price": 170,
+          "photo_key": "kfc-style-burger"
+        },
+        {
+          "name": "Special Chicken",
+          "price": 120,
+          "photo_key": "chicken-burger"
+        },
+        {
+          "name": "Spicy Chicken",
+          "price": 150,
+          "photo_key": "chicken-burger"
+        }
+      ]
+    },
+    {
+      "name": "RICE BOWL",
+      "items": [
+        {
+          "name": "Krunchy Chicken Biryani",
+          "price": 130,
+          "photo_key": "chicken-biryani"
+        }
+      ]
+    },
+    {
+      "name": "FRENCH FRIES",
+      "items": [
+        {
+          "name": "French Fries",
+          "variant": "Regular",
+          "price": 59,
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "French Fries",
+          "variant": "Medium",
+          "price": 79,
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "French Fries",
+          "variant": "Large",
+          "price": 99,
+          "photo_key": "french-fries"
+        }
+      ]
+    },
+    {
+      "name": "PERI PERI FRENCH FRIES",
+      "items": [
+        {
+          "name": "Peri Peri French Fries",
+          "variant": "Regular",
+          "price": 79,
+          "photo_key": "piri-piri-fries"
+        },
+        {
+          "name": "Peri Peri French Fries",
+          "variant": "Medium",
+          "price": 99,
+          "photo_key": "piri-piri-fries"
+        },
+        {
+          "name": "Peri Peri French Fries",
+          "variant": "Large",
+          "price": 119,
+          "photo_key": "piri-piri-fries"
+        }
+      ]
+    },
+    {
+      "name": "CRISPY CHICKEN",
+      "items": [
+        {
+          "name": "Crispy Chicken",
+          "variant": "4 Pieces",
+          "price": 340,
+          "photo_key": "fried-chicken"
+        },
+        {
+          "name": "Crispy Chicken",
+          "variant": "8 Pieces",
+          "price": 640,
+          "photo_key": "fried-chicken"
+        }
+      ]
+    },
+    {
+      "name": "HOT WINGS",
+      "items": [
+        {
+          "name": "Hot Wings",
+          "variant": "4 Pieces",
+          "price": 260,
+          "photo_key": "chicken-wings"
+        },
+        {
+          "name": "Hot Wings",
+          "variant": "8 Pieces",
+          "price": 470,
+          "photo_key": "chicken-wings"
+        },
+        {
+          "name": "Hot Wings",
+          "variant": "16 Pieces",
+          "price": 490,
+          "needs_verification": true,
+          "public_note": "Supplied menu marks this item “verify”.",
+          "photo_key": "chicken-wings"
+        }
+      ]
+    },
+    {
+      "name": "HOT CHICKEN POPCORN",
+      "items": [
+        {
+          "name": "Hot Chicken Popcorn",
+          "variant": "Regular",
+          "price": 109,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Hot Chicken Popcorn",
+          "variant": "Medium",
+          "price": 149,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Hot Chicken Popcorn",
+          "variant": "Large",
+          "price": 209,
+          "photo_key": "chicken-popcorn"
+        }
+      ]
+    },
+    {
+      "name": "SPICY CHICKEN POPCORN",
+      "items": [
+        {
+          "name": "Spicy Chicken Popcorn",
+          "variant": "Regular",
+          "price": 129,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Spicy Chicken Popcorn",
+          "variant": "Medium",
+          "price": 189,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Spicy Chicken Popcorn",
+          "variant": "Large",
+          "price": 239,
+          "photo_key": "chicken-popcorn"
+        }
+      ]
+    },
+    {
+      "name": "LEMON GARLIC POPCORN",
+      "items": [
+        {
+          "name": "Lemon Garlic Popcorn",
+          "variant": "Regular",
+          "price": 135,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Lemon Garlic Popcorn",
+          "variant": "Medium",
+          "price": 185,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Lemon Garlic Popcorn",
+          "variant": "Large",
+          "price": 245,
+          "photo_key": "chicken-popcorn"
+        }
+      ]
+    },
+    {
+      "name": "CRISPY BONELESS STRIPS",
+      "items": [
+        {
+          "name": "Crispy Boneless Strips",
+          "variant": "3 Pieces",
+          "price": 120,
+          "photo_key": "chicken-strips"
+        },
+        {
+          "name": "Crispy Boneless Strips",
+          "variant": "6 Pieces",
+          "price": 230,
+          "photo_key": "chicken-strips"
+        },
+        {
+          "name": "Crispy Boneless Strips",
+          "variant": "9 Pieces",
+          "price": 345,
+          "photo_key": "chicken-strips"
+        }
+      ]
+    },
+    {
+      "name": "SPICY BONELESS STRIPS",
+      "items": [
+        {
+          "name": "Spicy Boneless Strips",
+          "variant": "3 Pieces",
+          "price": 150,
+          "photo_key": "chicken-strips"
+        },
+        {
+          "name": "Spicy Boneless Strips",
+          "variant": "6 Pieces",
+          "price": 280,
+          "photo_key": "chicken-strips"
+        },
+        {
+          "name": "Spicy Boneless Strips",
+          "variant": "9 Pieces",
+          "price": 410,
+          "photo_key": "chicken-strips"
+        }
+      ]
+    },
+    {
+      "name": "DIPS BOX",
+      "items": [
+        {
+          "name": "Crispy Boneless Strips",
+          "price": 360,
+          "public_note": "Additional dips available.",
+          "photo_key": "chicken-strips"
+        },
+        {
+          "name": "Hot Chicken Popcorn",
+          "price": 380,
+          "public_note": "Additional dips available.",
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Mexican Dips",
+          "price": 630,
+          "needs_verification": true,
+          "public_note": "Supplied menu marks this item “verify”. Additional dips available.",
+          "photo_key": "dipping-sauce"
+        },
+        {
+          "name": "Plain Mayo Dips",
+          "price": 580,
+          "public_note": "Additional dips available.",
+          "photo_key": "mayo-dip"
+        }
+      ]
+    },
+    {
+      "name": "BOX DEALS",
+      "items": [
+        {
+          "name": "Box I",
+          "price": 270,
+          "photo_key": "fried-chicken-platter"
+        },
+        {
+          "name": "Box II",
+          "price": 540,
+          "photo_key": "fried-chicken-platter"
+        },
+        {
+          "name": "Box III",
+          "price": 390,
+          "photo_key": "fried-chicken-platter"
+        },
+        {
+          "name": "Box IV",
+          "price": 620,
+          "photo_key": "fried-chicken-platter"
+        },
+        {
+          "name": "Box V",
+          "price": 1030,
+          "photo_key": "fried-chicken-platter"
+        },
+        {
+          "name": "Box VI",
+          "price": 960,
+          "photo_key": "fried-chicken-platter"
+        }
+      ]
+    },
+    {
+      "name": "SHARE MEALS",
+      "items": [
+        {
+          "name": "Friendship Meal",
+          "price": 1150,
+          "photo_key": "fried-chicken-platter"
+        },
+        {
+          "name": "Mingling Meal",
+          "price": 600,
+          "photo_key": "fried-chicken-platter"
+        },
+        {
+          "name": "Single Meal",
+          "price": 320,
+          "photo_key": "fried-chicken-platter"
+        }
+      ]
+    },
+    {
+      "name": "LOADED SNACKS",
+      "items": [
+        {
+          "name": "Chicken Popcorn (Large)",
+          "price": 179,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Chicken Fries (Large)",
+          "price": 179,
+          "photo_key": "chicken-fries"
+        }
+      ]
+    },
+    {
+      "name": "SPICY MEALS",
+      "items": [
+        {
+          "name": "Single",
+          "price": 360,
+          "photo_key": "fried-chicken-platter"
+        }
+      ]
+    },
+    {
+      "name": "MILK SHAKES",
+      "items": [
+        {
+          "name": "Choco Peanut Crunch",
+          "price": 140,
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Choco & Chips",
+          "price": 140,
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Kola Koffee",
+          "price": 140,
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Choco Oreo Lash",
+          "price": 140,
+          "photo_key": "oreo-shake"
+        },
+        {
+          "name": "Choco Hazelnut",
+          "price": 140,
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Mango Feast",
+          "price": 140,
+          "photo_key": "mango-shake"
+        },
+        {
+          "name": "Strawberry Fruit Fruiti",
+          "price": 140,
+          "photo_key": "strawberry-shake"
+        },
+        {
+          "name": "Brownie Blast",
+          "price": 140,
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Blackberry Blast",
+          "price": 140,
+          "photo_key": "blueberry-shake"
+        },
+        {
+          "name": "Turkish Rose & Falooda",
+          "price": 140,
+          "photo_key": "falooda"
+        }
+      ]
+    },
+    {
+      "name": "MOCKTAILS",
+      "items": [
+        {
+          "name": "Virgin Mojito",
+          "price_status": "unclear",
+          "price_display": "Price not supplied",
+          "needs_verification": true,
+          "public_note": "No price was supplied for this item in the supplied menu.",
+          "photo_key": "virgin-mojito"
+        },
+        {
+          "name": "Green Apple",
+          "price_status": "unclear",
+          "price_display": "Price not supplied",
+          "needs_verification": true,
+          "public_note": "No price was supplied for this item in the supplied menu.",
+          "photo_key": "green-apple-mojito"
+        },
+        {
+          "name": "Vanilla Blue",
+          "price_status": "unclear",
+          "price_display": "Price not supplied",
+          "needs_verification": true,
+          "public_note": "No price was supplied for this item in the supplied menu.",
+          "photo_key": "blue-mocktail"
+        },
+        {
+          "name": "Watermelon",
+          "price_status": "unclear",
+          "price_display": "Price not supplied",
+          "needs_verification": true,
+          "public_note": "No price was supplied for this item in the supplied menu.",
+          "photo_key": "watermelon-mojito"
+        }
+      ]
+    },
+    {
+      "name": "HOT COFFEE",
+      "items": [
+        {
+          "name": "Cappuccino",
+          "price": 100,
+          "photo_key": "cappuccino"
+        },
+        {
+          "name": "Café Hazelnut",
+          "price": 110,
+          "photo_key": "hazelnut-coffee"
+        }
+      ]
+    },
+    {
+      "name": "ICE TEA",
+      "items": [
+        {
+          "name": "Ice Tea",
+          "variant": "Strawberry",
+          "price": 60,
+          "photo_key": "takeaway-iced-tea"
+        },
+        {
+          "name": "Ice Tea",
+          "variant": "Regular",
+          "price": 70,
+          "photo_key": "takeaway-iced-tea"
+        }
+      ]
+    },
+    {
+      "name": "ICE CREAM SUNDAE",
+      "items": [
+        {
+          "name": "Ice Cream Sundae",
+          "variant": "Mix",
+          "price": 130,
+          "photo_key": "ice-cream-sundae"
+        },
+        {
+          "name": "Ice Cream Sundae",
+          "variant": "Brownie",
+          "price": 150,
+          "photo_key": "ice-cream-sundae"
+        },
+        {
+          "name": "Choco Lava Cake",
+          "price": 90,
+          "photo_key": "choco-lava-cake"
+        }
+      ]
+    },
+    {
+      "name": "SOFT DRINKS",
+      "items": [
+        {
+          "name": "Soft drinks",
+          "price_status": "varies",
+          "price_display": "Price varies",
+          "public_note": "The supplied menu states that the price varies; no fixed amount was given.",
+          "photo_key": "soft-drinks"
+        }
+      ]
+    }
+  ]
+}

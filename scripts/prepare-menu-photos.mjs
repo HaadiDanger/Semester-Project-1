@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises"
 import { createHash } from "node:crypto"
+import { setTimeout as sleep } from "node:timers/promises"
 import assert from "node:assert/strict"
 import { ImageMagick, MagickFormat, MagickGeometry } from "@imagemagick/magick-wasm"
 import { normalizeImage } from "../supabase/functions/_shared/image-validator.mjs"
@@ -11,8 +12,7 @@ let locked = []
 try { locked = JSON.parse(await readFile(lockPath, "utf8")) } catch (error) { if (error.code !== "ENOENT") throw error }
 const keys = process.argv.slice(2)
 if (keys.some(key => !sources.some(photo => photo.key === key))) throw new Error("Unknown photo key. Use the keys in scripts/data/menu-photo-sources.json.")
-const directory = new URL("../public/images/menu/", import.meta.url)
-await mkdir(directory, { recursive: true })
+const localPath = source => source.path || `/images/menu/${source.key}.webp`
 const pending = []
 for (const source of sources.filter(photo => !keys.length || keys.includes(photo.key))) {
   if (source.crop) {
@@ -20,12 +20,13 @@ for (const source of sources.filter(photo => !keys.length || keys.includes(photo
     assert.ok([x, y, width, height].every(Number.isFinite) && x >= 0 && y >= 0 && width > 0 && height > 0
       && x + width <= 1 && y + height <= 1, `Invalid relative crop: ${source.key}`)
   }
+  if (!/^\/images\/(menu|[a-z0-9]+(-[a-z0-9]+)*)\/[a-z0-9]+(-[a-z0-9]+)*\.webp$/.test(localPath(source))) throw new Error(`Invalid local photo path: ${source.key}`)
   const prior = locked.find(photo => photo.key === source.key)
-  if (prior?.title === source.title && prior.alt === source.alt && JSON.stringify(prior.crop) === JSON.stringify(source.crop)
+  if (prior?.title === source.title && prior.alt === source.alt && prior.path === localPath(source) && JSON.stringify(prior.crop) === JSON.stringify(source.crop)
     && (!source.source_url || prior.source_url === source.source_url && prior.source_date === source.source_date)
     && (!source.author || prior.author === source.author) && (!source.license_url || prior.license_url === source.license_url)) {
     try {
-      const existing = await readFile(new URL(`${source.key}.webp`, directory))
+      const existing = await readFile(new URL(`../public${prior.path}`, import.meta.url))
       if (createHash("sha256").update(existing).digest("hex") === prior.sha256) continue
       throw new Error(`Existing ${source.key} was modified. Review it before replacing it.`)
     } catch (error) { if (error.code !== "ENOENT") throw error }
@@ -35,16 +36,21 @@ for (const source of sources.filter(photo => !keys.length || keys.includes(photo
 if (!pending.length) { console.log("All selected food photographs match their recorded SHA-256 hashes."); process.exit(0) }
 const headers = { "User-Agent": "IUSTOrbitMenu/1.0 (https://github.com/HaadiDanger/Semester-Project-1)" }
 const commons = pending.filter(photo => !photo.source_url)
-const params = new URLSearchParams({ action: "query", format: "json", titles: commons.map(photo => photo.title).join("|"),
-  prop: "imageinfo", iiprop: "url|extmetadata|size|sha1|timestamp", iiurlwidth: "800" })
 let pages = []
 if (commons.length) {
-  const metadata = await fetch(`https://commons.wikimedia.org/w/api.php?${params}`, { headers, signal: AbortSignal.timeout(30000) })
-  if (!metadata.ok) throw new Error(`Wikimedia metadata returned HTTP ${metadata.status}. Retry later; completed files are preserved.`)
-  pages = Object.values((await metadata.json()).query?.pages || {})
+  const titles = [...new Set(commons.map(photo => photo.title))]
+  for (let offset = 0; offset < titles.length; offset += 50) {
+    const params = new URLSearchParams({ action: "query", format: "json", titles: titles.slice(offset, offset + 50).join("|"),
+      prop: "imageinfo", iiprop: "url|extmetadata|size|sha1|timestamp", iiurlwidth: "1200" })
+    const metadata = await fetch(`https://commons.wikimedia.org/w/api.php?${params}`, { headers, signal: AbortSignal.timeout(30000) })
+    if (!metadata.ok) throw new Error(`Wikimedia metadata returned HTTP ${metadata.status}. Retry later; completed files are preserved.`)
+    const payload = await metadata.json()
+    if (payload.error) throw new Error(`Wikimedia metadata error: ${payload.error.code || payload.error.info || "unknown"}. Retry later; completed files are preserved.`)
+    pages.push(...Object.values(payload.query?.pages || {}))
+  }
 }
 const text = value => (value || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim()
-const cleanURL = value => { const url = new URL(value); url.protocol = "https:"; url.search = ""; return url.href }
+const cleanURL = value => { const url = new URL(value); url.protocol = "https:"; url.search = ""; if (url.hostname === "thumb.wikimedia.org") url.hostname = "upload.wikimedia.org"; return url.href }
 async function flickrInfo(source) {
   assert.match(source.source_url, /^https:\/\/www\.flickr\.com\/photos\/[a-zA-Z0-9@_-]+\/\d+\/$/, "Use the reviewed Flickr photograph page")
   assert.match(source.source_date, /^\d{4}-\d{2}-\d{2}$/, "Record the source page's taken date")
@@ -71,9 +77,16 @@ for (const source of pending) {
   const license = text(meta.LicenseShortName.value)
   if (!/^(CC BY(?:-SA)? [234]\.0|CC0|Public domain)$/.test(license)) throw new Error(`Review the licence for ${source.title}: ${license}`)
   const downloadURL = cleanURL(info.thumburl || info.url)
-  const response = await fetch(downloadURL, { headers, signal: AbortSignal.timeout(30000) })
+  let response
+  for (let attempt = 0; attempt < 5; attempt++) {
+    response = await fetch(downloadURL, { headers, signal: AbortSignal.timeout(30000) })
+    if (response.ok) break
+    if (response.status !== 429 && response.status < 500) break
+    await sleep(4000 + attempt * 3000)
+  }
   if (!response.ok) throw new Error(`Photo ${source.key} returned HTTP ${response.status}. Retry later; completed files are preserved.`)
   const input = new Uint8Array(await response.arrayBuffer())
+  await sleep(250)
   let image = await normalizeImage(input, () => readFile(new URL(import.meta.resolve("@imagemagick/magick-wasm/magick.wasm"))))
   if (source.crop) {
     const { x, y, width, height } = source.crop
@@ -84,7 +97,7 @@ for (const source of pending) {
     })
     image.sha256 = createHash("sha256").update(image.bytes).digest("hex")
   }
-  const record = { key: source.key, path: `/images/menu/${source.key}.webp`, alt: source.alt, title: source.title,
+  const record = { key: source.key, path: localPath(source), alt: source.alt, title: source.title,
     author: source.author || text(meta.Artist.value), source_url: cleanURL(info.descriptionurl),
     license, license_url: cleanURL(source.license_url || meta.LicenseUrl.value), source_date: text(meta.DateTimeOriginal?.value) || `Uploaded ${info.timestamp}`,
     source_description: text(meta.ImageDescription?.value), downloaded_from: downloadURL, original_url: info.url ? cleanURL(info.url) : null,
@@ -92,7 +105,9 @@ for (const source of pending) {
     retrieved_on: new Date().toISOString().slice(0, 10), crop: source.crop,
     transformations: `${source.crop ? "Crop to the recorded relative rectangle; " : ""}Auto-orient, strip metadata, convert to WebP; display cropped to fit`,
     width: image.width, height: image.height, sha256: image.sha256, byte_size: image.bytes.length }
-  await writeFile(new URL(`${source.key}.webp`, directory), image.bytes)
+  const output = new URL(`../public${localPath(source)}`, import.meta.url)
+  await mkdir(new URL(".", output), { recursive: true })
+  await writeFile(output, image.bytes)
   locked = [...locked.filter(photo => photo.key !== source.key), record].sort((a, b) => a.key.localeCompare(b.key))
   await writeFile(lockPath, JSON.stringify(locked, null, 2) + "\n")
   console.log(`${source.key}: ${image.width} × ${image.height}, ${Math.round(image.bytes.length / 1024)} KiB · ${license}`)
