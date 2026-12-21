@@ -233,10 +233,10 @@ fieldset { min-inline-size:0; } .field-input,.filter-select { min-width:0; max-w
 .cafe-facts strong { font-size:23px; font-weight:500; font-family:var(--font-serif); letter-spacing:-.025em; white-space:nowrap; }
 .cafe-facts span { font-size:10px; color:var(--muted); letter-spacing:.04em; }
 .cafe-facts .btn { margin-left:auto; font-size:12px; padding-inline:14px; }
-.cafe-cover { position:relative; min-width:0; min-height:320px; background:#283138; }
-.cafe-cover > img { width:100%; height:100%; max-height:470px; object-fit:cover; }
-.cafe-cover > figcaption { position:absolute; left:15px; right:15px; bottom:15px; border:1px solid #ffffff25; background:#0e151de8; padding:10px 13px; border-radius:8px; color:#d8dfdf; font-size:10px; }
-.cafe-cover .menu-photo-credit { margin-top:4px; }
+.cafe-cover { position:relative; display:flex; flex-direction:column; min-width:0; min-height:320px; background:#283138; }
+.cafe-cover > img { flex:1 1 auto; width:100%; min-height:320px; max-height:470px; object-fit:cover; }
+.cafe-cover > figcaption { padding:6px 14px 8px; border-top:1px solid #ffffff1f; background:#18242c; color:#c7d2d4; font-size:10px; }
+.cafe-cover .menu-photo-credit { margin-top:0; }
 .menu-provenance { display:flex; align-items:flex-start; gap:10px; padding:15px 2px; color:var(--muted); line-height:1.7; font-size:12px; }
 .menu-provenance svg { flex-shrink:0; color:#c9b69e; margin-top:2px; }
 .menu-provenance strong { font-weight:500; color:#d6dfdf; }
@@ -265,6 +265,9 @@ fieldset { min-inline-size:0; } .field-input,.filter-select { min-width:0; max-w
 .menu-card-body { padding:18px; }
 .menu-card-category { color:#aabdc1; font-size:9px; letter-spacing:.075em; text-transform:uppercase; line-height:1.6; }
 .menu-card-title { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-top:9px; }
+.menu-card-options { display:grid; gap:4px; margin:10px 0 0; padding:8px 0 0; border-top:1px dashed var(--line); list-style:none; }
+.menu-card-options li { display:flex; align-items:baseline; justify-content:space-between; gap:8px; font-size:12px; line-height:1.4; }
+.menu-card-option-label { min-width:0; } .menu-card-option-price { white-space:nowrap; }
 .menu-card-title h3 { font-size:16px; font-weight:500; line-height:1.45; }
 .menu-card-variant { display:block; width:fit-content; margin-top:7px; padding:3px 8px; border:1px solid #486166; border-radius:5px; background:var(--soft); color:var(--green); font-size:10px; font-weight:400; }
 .menu-card-price { color:var(--green); font-size:20px; font-weight:500; font-family:var(--font-serif); white-space:nowrap; }
@@ -284,17 +287,32 @@ fieldset { min-inline-size:0; } .field-input,.filter-select { min-width:0; max-w
 @media(max-width:760px) {
   .cafe-page-heading { align-items:flex-start; } .cafe-heading-icon { display:none; } .cafe-page-heading .section-description { font-size:13px; }
   .canteen-view-switch { gap:7px; margin-bottom:22px; } .canteen-view-switch a { flex:1; padding-inline:9px; font-size:12px; }
-  .cafe-hero { grid-template-columns:1fr; } .cafe-hero-body { padding:25px; } .cafe-hero h2 { font-size:39px; }
-  .cafe-cover { min-height:0; height:210px; } .cafe-cover > img { height:100%; } .cafe-description { margin-top:16px; font-size:13px; }
-  .cafe-facts { gap:18px 24px; margin-top:23px; } .cafe-facts strong { font-size:22px; }
-  .cafe-menu-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
-  .cafe-menu-tools { grid-template-columns:1fr 1fr; gap:12px; } .cafe-menu-tools .search-form { grid-column:1 / -1; }
-  .cafe-menu-tools .filter-label { flex-direction:column; align-items:stretch; gap:6px; } .cafe-menu-tools .filter-label > span { width:auto; }
-  .cafe-menu-tools .filter-select { min-height:47px; padding-block:12px; font-size:12px; }
-  .cafe-menu-heading { margin-top:18px; } .cafe-menu-heading h2 { font-size:29px; }
-  .menu-card-body { padding:14px; } .menu-card-title { gap:7px; } .menu-card-title h3 { font-size:14px; } .menu-card-price { font-size:18px; }
+  .cafe-hero { grid-template-columns:1fr; } .cafe-hero-body { padding:18px; } .cafe-hero h2 { font-size:32px; margin-top:12px; }
+  .cafe-kicker { padding:5px 9px; font-size:10px; }
+  .cafe-cover { min-height:0; } .cafe-cover > img { min-height:0; height:156px; } .cafe-cover > figcaption { padding:3px 12px 5px; } .cafe-description { margin-top:12px; font-size:13px; line-height:1.6; }
+  .cafe-facts { gap:12px 22px; margin-top:16px; } .cafe-facts strong { font-size:20px; } .cafe-facts .btn { min-height:40px; padding-block:8px; }
+  .cafe-profile-links { margin-top:12px; }
+  .menu-provenance { padding:10px 0; font-size:11px; line-height:1.55; }
+  .cafe-menu-heading { margin-top:12px; padding-top:14px; } .cafe-menu-heading h2 { margin-top:4px; font-size:26px; }
+  .menu-categories { padding:10px 0 8px; gap:6px; margin-inline:0; } .menu-categories button { min-height:38px; padding:7px 11px; font-size:11px; gap:6px; }
+  .cafe-menu-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+  .cafe-menu-tools { grid-template-columns:1fr 1fr; gap:8px; margin-top:4px; }
+  .cafe-menu-tools .search-form { min-height:46px; grid-column:1 / -1; }
+  .cafe-menu-tools .filter-label { gap:4px; } .cafe-menu-tools .filter-label > span { font-size:9px; }
+  .cafe-menu-tools .filter-select { min-height:42px; padding:9px 8px; font-size:12px; }
+  .menu-budget-picks { margin-top:8px; gap:6px; } .menu-budget-picks button { padding:5px 9px; font-size:10px; }
+  .results-meta { min-height:36px; margin-top:2px; font-size:11px; }
+  .menu-card-body { padding:8px 9px 10px; } .menu-card-title { gap:4px; margin-top:4px; flex-wrap:wrap; } .menu-card-title h3 { font-size:13px; line-height:1.25; } .menu-card-price { font-size:14px; }
+  .menu-card-category { font-size:8px; line-height:1.4; } .menu-card-cafe { font-size:8px; margin-bottom:2px; }
+  .menu-card-media { aspect-ratio:1.25; } .menu-illustration-label { left:5px; bottom:5px; padding:2px 4px; font-size:7px; }
+  .menu-photo-fallback { min-height:0; height:100%; gap:5px; padding:6px; font-size:9px; } .menu-photo-fallback svg { width:20px; height:20px; }
+  .menu-card-variant { margin-top:4px; padding:1px 5px; font-size:8px; } .menu-price-label { margin-top:3px; font-size:8px; line-height:1.35; }
+  .menu-card-options { margin-top:5px; padding-top:4px; } .menu-card-options li { font-size:10px; padding-block:2px; } .menu-card-options li span:first-child { font-size:10px; }
+  .menu-photo-credit { margin-top:5px; font-size:8px; line-height:1.4; } .menu-photo-credit summary { min-height:24px; gap:3px; padding-block:1px; } .menu-photo-credit summary svg { width:10px; height:10px; }
+  .menu-card-notes { margin-top:5px; padding-top:5px; } .menu-card-note { font-size:9px; line-height:1.35; margin-top:4px; } .menu-verify-badge { font-size:8px; padding:2px 4px; }
+  .menu-card-price.is-non-fixed { font-size:11px; max-width:62%; }
 }
-@media(max-width:480px) { .cafe-menu-grid { grid-template-columns:1fr; gap:18px; } .menu-card-body { padding:19px; } .menu-card-title h3 { font-size:18px; } .menu-card-price { font-size:23px; } .cafe-facts .btn { width:100%; } .menu-card-media { aspect-ratio:1.65; } }
+@media(max-width:480px) { .container { width:calc(100% - 28px); } .cafe-facts .btn { width:100%; } .menu-card-body { padding:8px 8px 9px; } }
 @media(min-width:1001px) { .auth-page { max-width:560px; padding:44px 0 65px; } }
 @media(max-width:1000px) { .canteen-tools { grid-template-columns:1fr; } .admin-stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:760px) {

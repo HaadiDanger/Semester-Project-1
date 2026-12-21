@@ -29,6 +29,11 @@ for (const width of [360, 768, 1024, 1440, 1920]) {
     await expect(page.getByRole("heading", { name: "NESCAFÉ IUST", exact: true })).toBeVisible()
     await expect(page.locator(".menu-card")).toHaveCount(30)
     await expect(page.locator(".menu-card").filter({ has: page.getByRole("heading", { name: "Chicken Burger", exact: true }) })).toContainText("₹80")
+    if (width === 360) {
+      const boxes = await page.locator(".menu-card").evaluateAll(cards => cards.slice(0, 2).map(card => { const box = card.getBoundingClientRect(); return { top: box.top, width: box.width } }))
+      expect(Math.abs(boxes[0].top - boxes[1].top)).toBeLessThan(1)
+      expect(boxes[0].width).toBeLessThan(170)
+    }
     await expect(page.locator(".menu-card").filter({ has: page.getByRole("heading", { name: "Tea", exact: true }) })).toContainText("₹15")
     for (const image of await page.locator(".menu-card img").all()) await image.scrollIntoViewIfNeeded()
     await expect.poll(() => page.locator(".menu-card img,.cafe-cover > img").evaluateAll(images => images.length === 31 && images.every(image => image.complete && image.naturalWidth > 0))).toBe(true)
@@ -43,7 +48,9 @@ for (const width of [360, 768, 1024, 1440, 1920]) {
     expect(new Set(drinkPaths).size).toBe(4)
     await expect(page.locator(".cafe-cover > img")).toHaveAttribute("src", "/images/nescafe-iust/storefront.webp")
     await expect(page.locator(".cafe-cover > img")).toHaveAttribute("alt", /NESCAFE IUST.*storefront/)
-    await expect(page.locator(".cafe-cover figcaption")).toContainText("Café photograph")
+    await expect(page.locator(".cafe-cover figcaption")).not.toContainText("Café photograph")
+    await expect(page.locator(".cafe-cover figcaption")).toHaveCSS("position", "static")
+    await expect(page.locator(".cafe-cover .menu-photo-credit")).toBeVisible()
     const mocha = page.getByRole("article", { name: "Cafe Mocha", exact: true })
     await mocha.locator("summary").click()
     await expect(mocha.locator(".menu-photo-credit a").first()).toHaveAttribute("href", "https://www.flickr.com/photos/lara604/3684264913/")

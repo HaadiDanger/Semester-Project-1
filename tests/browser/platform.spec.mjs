@@ -45,6 +45,8 @@ test("[mocked API] editorial typography is local, reading surfaces stay legible,
   await expect(page.locator("body")).toHaveCSS("color", "rgb(236, 231, 220)")
   await expect(page.locator(".site-header")).toHaveCSS("backdrop-filter", "none")
   expect(await page.locator("body").evaluate(node => getComputedStyle(node).fontFamily)).toContain("Archivo Variable")
+  await expect(page.locator(".site-header .brand-mark img")).toHaveAttribute("src", "/images/brand/iust-seal.webp")
+  await expect.poll(() => page.locator(".site-header .brand-mark img").evaluate(image => image.complete && image.naturalWidth > 0)).toBe(true)
   expect(await page.locator(".hero-title").evaluate(node => getComputedStyle(node).fontFamily)).toContain("Newsreader Variable")
   expect(fonts.size).toBe(3)
   expect([...fonts].every(url => new URL(url).origin === "http://127.0.0.1:4173" && url.endsWith(".woff2"))).toBe(true)
@@ -706,6 +708,14 @@ test("[mocked API] phone and touch landscape retain the full orbit animation and
         return { left: orbit.left - box.left, top: orbit.top - box.top, right: box.right - orbit.right, bottom: box.bottom - orbit.bottom }
       })
       expect(Math.min(fit.left, fit.top, fit.right, fit.bottom), "The full orbit stays inside the hero artwork").toBeGreaterThanOrEqual(8)
+      if (width <= 760) {
+        const compactOrbit = await page.locator(".hero-art").evaluate(art => {
+          const box = art.getBoundingClientRect(), orbit = art.querySelector(".hero-orbit").getBoundingClientRect()
+          return { ratio: orbit.width / box.width, shift: (orbit.left + orbit.width / 2) - (box.left + box.width / 2) }
+        })
+        expect(compactOrbit.ratio).toBeLessThanOrEqual(.62)
+        expect(compactOrbit.shift).toBeLessThan(0)
+      }
       const button = await page.locator(".search-submit").boundingBox()
       expect(button.width).toBeGreaterThanOrEqual(44); expect(button.height).toBeGreaterThanOrEqual(44)
       await noOverflow(page)
@@ -768,10 +778,11 @@ test("[mocked API] offscreen profile photos are deferred, blob URLs are released
     await page.getByRole("button", { name: "Open menu", exact: true }).click()
     await page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link", { name: "Campus cafés", exact: true }).click()
     await expect(page).toHaveURL(/\/canteen-prices$/)
+    await expect(page.locator(".canteen-page")).toBeVisible()
     await settled(page)
   }
   await cafes()
-  expect(await page.evaluate(url => window.__photoResources.revoked.includes(url), photo)).toBe(true)
+  await expect.poll(() => page.evaluate(url => window.__photoResources.revoked.includes(url), photo)).toBe(true)
   await page.getByRole("button", { name: "Open menu", exact: true }).click()
   await page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link", { name: "Home", exact: true }).click()
   await page.getByRole("searchbox", { name: "Search the campus directory" }).fill("Browser Privacy Member")
