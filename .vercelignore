@@ -1,0 +1,17 @@
+# Local-only material that is not needed to build or serve the app.
+presentations/
+dist/
+.env
+.env.*
+!.env.example
+supabase/
+tests/
+scripts/
+docs/
+playwright-report/
+test-results/
+.dev-seed/
+.profile-imports/
+coverage/
+node_modules/
+.git/

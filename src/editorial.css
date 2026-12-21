@@ -533,6 +533,10 @@ body {
 .menu-card-category { color: var(--green); font-family: ui-monospace, "Cascadia Mono", monospace; font-weight: 500; }
 .menu-card-title h3 { font-family: var(--font-serif); font-size: 21px; font-weight: 500; line-height: 1.25; }
 .menu-card-variant { border-color: #71876d; border-radius: 2px; background: var(--soft); color: var(--green); }
+.menu-card-options { border-top-color: var(--line); }
+.menu-card-option-label { color: var(--muted); }
+.menu-card-option-price { color: var(--rust); }
+.menu-card-option-price.is-non-fixed { color: var(--signal); }
 .menu-card-price { color: var(--rust); font-size: 24px; }
 .menu-photo-credit, .menu-price-label { color: var(--muted); }
 .menu-photo-credit a { color: var(--green); }
@@ -685,12 +689,11 @@ body {
   .btn:hover, .feature-card:hover .feature-photo .avatar-art, .menu-card:hover .menu-card-media > img { transform: none; }
 }
 
-/* Phones keep the two essential orbits; decorative loops/layers stay still. */
+/* Phones keep the full orbital motion; only the full-bleed sheen stays still to save paint work. */
 @media (max-width: 760px), (hover: none) and (pointer: coarse) {
-  .hero::before, .hero-orbit::before, .orbit-plane-cross, .orbit-runner-cross, .orbit-star, .hero-mini { animation: none; }
-  .hero-orbit::before { opacity: .65; }
-  .orbit-star { opacity: .5; }
-  .orbit-runner-cross { transform: rotate(70deg); }
+  .hero::before { animation: none; }
+  .hero-orbit { width: min(86%, 330px); top: 50%; }
+  .orbit-plane, .orbit-runner, .orbit-star, .hero-mini { backface-visibility: hidden; }
   .orbit-runner::before { box-shadow: 0 0 0 3px var(--orbit-faint), 0 0 10px var(--orbit-soft); }
   .hero-art { box-shadow: inset 0 1px 0 #e7ecdc0d; }
   .hero-mini { box-shadow: 0 8px 16px -4px #0c1c1866; }

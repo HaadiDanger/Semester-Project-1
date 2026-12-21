@@ -1,0 +1,189 @@
+{
+  "key": "ambrosia-photo-diversity-1",
+  "cafe_key": "ambrosia",
+  "cafe_name": "AMBROSIA",
+  "reason": "User request: replace repeated dish photographs and non-disposable drink cup photographs across Ambrosia menu variants with distinct openly licensed photographs (quarter 3 of 4, part 1).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Chicken Blast Pizza",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "ambrosia-chicken-blast-pizza-medium"
+    },
+    {
+      "name": "Chicken Blast Pizza",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "ambrosia-chicken-blast-pizza-large"
+    },
+    {
+      "name": "Roast Chicken Pizza",
+      "variant": "Small",
+      "from": "chicken-pizza",
+      "to": "ambrosia-roast-chicken-pizza-small"
+    },
+    {
+      "name": "Roast Chicken Pizza",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "ambrosia-roast-chicken-pizza-medium"
+    },
+    {
+      "name": "Roast Chicken Pizza",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "ambrosia-roast-chicken-pizza-large"
+    },
+    {
+      "name": "Butter Chicken Pizza",
+      "variant": "Small",
+      "from": "chicken-pizza",
+      "to": "ambrosia-butter-chicken-pizza-small"
+    },
+    {
+      "name": "Butter Chicken Pizza",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "ambrosia-butter-chicken-pizza-medium"
+    },
+    {
+      "name": "Butter Chicken Pizza",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "ambrosia-butter-chicken-pizza-large"
+    },
+    {
+      "name": "Plain Cheese Pizza",
+      "variant": "Medium",
+      "from": "cheese-pizza",
+      "to": "ambrosia-plain-cheese-pizza-medium"
+    },
+    {
+      "name": "Plain Cheese Pizza",
+      "variant": "Large",
+      "from": "cheese-pizza",
+      "to": "ambrosia-plain-cheese-pizza-large"
+    },
+    {
+      "name": "Mushroom Pizza",
+      "variant": "Medium",
+      "from": "mushroom-pizza",
+      "to": "ambrosia-mushroom-pizza-medium"
+    },
+    {
+      "name": "Mushroom Pizza",
+      "variant": "Large",
+      "from": "mushroom-pizza",
+      "to": "ambrosia-mushroom-pizza-large"
+    },
+    {
+      "name": "Paneer Blast Pizza",
+      "variant": "Medium",
+      "from": "paneer-pizza",
+      "to": "ambrosia-paneer-blast-pizza-medium"
+    },
+    {
+      "name": "Paneer Blast Pizza",
+      "variant": "Large",
+      "from": "paneer-pizza",
+      "to": "ambrosia-paneer-blast-pizza-large"
+    },
+    {
+      "name": "Tea",
+      "from": "tea",
+      "to": "ambrosia-tea"
+    },
+    {
+      "name": "Masala Tea",
+      "from": "masala-chai",
+      "to": "ambrosia-masala-tea"
+    },
+    {
+      "name": "Kehwa",
+      "from": "kahwa",
+      "to": "ambrosia-kehwa"
+    },
+    {
+      "name": "Cold Coffee",
+      "from": "cold-coffee",
+      "to": "ambrosia-cold-coffee"
+    },
+    {
+      "name": "Chicken Chowmein",
+      "variant": "Full",
+      "from": "chicken-chowmein",
+      "to": "ambrosia-chicken-chowmein-full"
+    },
+    {
+      "name": "Veg Chowmein",
+      "variant": "Full",
+      "from": "veg-chowmein",
+      "to": "ambrosia-veg-chowmein-full"
+    },
+    {
+      "name": "Mushroom Sandwich",
+      "from": "veg-sandwich",
+      "to": "ambrosia-mushroom-sandwich"
+    },
+    {
+      "name": "Veg Omelette",
+      "from": "omelette",
+      "to": "ambrosia-veg-omelette"
+    },
+    {
+      "name": "Chicken Masala",
+      "variant": "Full",
+      "from": "chicken-curry",
+      "to": "ambrosia-chicken-masala-full"
+    },
+    {
+      "name": "Chilli Chicken",
+      "variant": "Full",
+      "from": "chilli-chicken",
+      "to": "ambrosia-chilli-chicken-full"
+    },
+    {
+      "name": "Chilli Fish",
+      "variant": "Half",
+      "from": "fish-fry",
+      "to": "ambrosia-chilli-fish-half"
+    },
+    {
+      "name": "Chilli Fish",
+      "variant": "Full",
+      "from": "fish-fry",
+      "to": "ambrosia-chilli-fish-full"
+    },
+    {
+      "name": "Hot & Sour Soup",
+      "variant": "Veg",
+      "from": "hot-and-sour-soup",
+      "to": "ambrosia-hot-sour-soup-veg"
+    },
+    {
+      "name": "Tandoori Chicken",
+      "variant": "Full",
+      "from": "tandoori-chicken",
+      "to": "ambrosia-tandoori-chicken-full"
+    },
+    {
+      "name": "Butter Chicken",
+      "variant": "Full",
+      "from": "butter-chicken",
+      "to": "ambrosia-butter-chicken-full"
+    },
+    {
+      "name": "Chicken Curry",
+      "variant": "Half",
+      "from": "chicken-curry",
+      "to": "ambrosia-chicken-curry-half"
+    },
+    {
+      "name": "Chicken Curry",
+      "variant": "Full",
+      "from": "chicken-curry",
+      "to": "ambrosia-chicken-curry-full"
+    }
+  ]
+}

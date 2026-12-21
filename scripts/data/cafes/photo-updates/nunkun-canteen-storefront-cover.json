@@ -1,0 +1,11 @@
+{
+  "key": "nunkun-canteen-storefront-cover",
+  "cafe_key": "nunkun-canteen",
+  "cafe_name": "NUNKUN CANTEEN",
+  "reason": "User request of 21 December 2026: replace the illustrative cover with the supplied The Nunkun Canteen storefront photograph (IMG_0711.JPG.jpeg).",
+  "cover": {
+    "from": "non-veg-thali",
+    "to": "nunkun-canteen-storefront"
+  },
+  "items": []
+}

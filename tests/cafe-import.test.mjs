@@ -46,14 +46,17 @@ test("Brew and Brink preserves café-specific sections, text provenance and size
     const result = await rpc(db, null, "get_canteen_menu")
     assert.equal(result.canteen.name, "BREW AND BRINK")
     assert.equal(result.canteen.subtitle, "University Café – Food & Beverages Menu")
-    assert.equal(result.total, 29); assert.equal(result.canteens.length, 2)
+    assert.equal(result.total, 27); assert.equal(result.canteens.length, 2)
     assert.deepEqual(result.categories.map(row => [row.name, row.item_count]), [
-      ["Mojitos & Refreshers", 7], ["Shakes & Cold Beverages", 4], ["Tea & Hot Coffee", 6], ["Specials & Fast Food", 10], ["Momos", 2],
+      ["Mojitos & Refreshers", 7], ["Shakes & Cold Beverages", 4], ["Tea & Hot Coffee", 4], ["Specials & Fast Food", 10], ["Momos", 2],
     ])
     assert.ok(result.items.every(item => item.source_kind === "text" && item.source_observed_on === null && item.serving_quantity === null))
-    assert.deepEqual(result.items.filter(item => item.name === "Tea" || item.name === "Coffee").map(item => [item.name, item.variant, item.amount]), [
-      ["Tea", "Small", 15], ["Tea", "Large", 30], ["Coffee", "Small", 30], ["Coffee", "Large", 60],
-    ])
+    const tea = result.items.find(item => item.name === "Tea"), coffee = result.items.find(item => item.name === "Coffee")
+    assert.equal(result.items.filter(item => item.name === "Tea" || item.name === "Coffee").length, 2)
+    assert.equal(tea.amount, 15); assert.equal(tea.max_amount, 30)
+    assert.deepEqual(tea.options.map(option => [option.variant, option.amount]), [["Small", 15], ["Large", 30]])
+    assert.equal(coffee.amount, 30); assert.equal(coffee.max_amount, 60)
+    assert.deepEqual(coffee.options.map(option => [option.variant, option.amount]), [["Small", 30], ["Large", 60]])
     const coldCoffee = result.items.find(item => item.name === "Cold Coffee")
     assert.equal(coldCoffee.category, "Shakes & Cold Beverages"); assert.equal(coldCoffee.amount, 110)
     const shared = (await db.query("select count(*)::int as total from public.canteen_offerings a join public.canteen_offerings b on b.menu_item_id=a.menu_item_id where a.canteen_id=$1 and b.canteen_id=$2", [nescafe.canteen.id, result.canteen.id])).rows[0].total

@@ -1,0 +1,265 @@
+{
+  "key": "kooks-photo-diversity-2",
+  "cafe_key": "kooks-pizzeria",
+  "cafe_name": "KOOKS PIZZERIA",
+  "reason": "User request: replace remaining repeated dish photographs across Kooks Pizzeria menu variants with distinct openly licensed photographs (quarter 2 of 4, part 2).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Crispy Chicken",
+      "variant": "8 Pieces",
+      "from": "fried-chicken",
+      "to": "kooks-crispy-chicken-8-pieces"
+    },
+    {
+      "name": "Hot Wings",
+      "variant": "4 Pieces",
+      "from": "chicken-wings",
+      "to": "kooks-hot-wings-4-pieces"
+    },
+    {
+      "name": "Hot Wings",
+      "variant": "8 Pieces",
+      "from": "chicken-wings",
+      "to": "kooks-hot-wings-8-pieces"
+    },
+    {
+      "name": "Hot Wings",
+      "variant": "16 Pieces",
+      "from": "chicken-wings",
+      "to": "kooks-hot-wings-16-pieces"
+    },
+    {
+      "name": "Hot Chicken Popcorn",
+      "variant": "Regular",
+      "from": "chicken-popcorn",
+      "to": "kooks-hot-chicken-popcorn-regular"
+    },
+    {
+      "name": "Hot Chicken Popcorn",
+      "variant": "Medium",
+      "from": "chicken-popcorn",
+      "to": "kooks-hot-chicken-popcorn-medium"
+    },
+    {
+      "name": "Hot Chicken Popcorn",
+      "variant": "Large",
+      "from": "chicken-popcorn",
+      "to": "kooks-hot-chicken-popcorn-large"
+    },
+    {
+      "name": "Spicy Chicken Popcorn",
+      "variant": "Regular",
+      "from": "chicken-popcorn",
+      "to": "kooks-spicy-chicken-popcorn-regular"
+    },
+    {
+      "name": "Spicy Chicken Popcorn",
+      "variant": "Medium",
+      "from": "chicken-popcorn",
+      "to": "kooks-spicy-chicken-popcorn-medium"
+    },
+    {
+      "name": "Spicy Chicken Popcorn",
+      "variant": "Large",
+      "from": "chicken-popcorn",
+      "to": "kooks-spicy-chicken-popcorn-large"
+    },
+    {
+      "name": "Lemon Garlic Popcorn",
+      "variant": "Regular",
+      "from": "chicken-popcorn",
+      "to": "kooks-lemon-garlic-popcorn-regular"
+    },
+    {
+      "name": "Lemon Garlic Popcorn",
+      "variant": "Medium",
+      "from": "chicken-popcorn",
+      "to": "kooks-lemon-garlic-popcorn-medium"
+    },
+    {
+      "name": "Lemon Garlic Popcorn",
+      "variant": "Large",
+      "from": "chicken-popcorn",
+      "to": "kooks-lemon-garlic-popcorn-large"
+    },
+    {
+      "name": "Crispy Boneless Strips",
+      "variant": "3 Pieces",
+      "from": "chicken-strips",
+      "to": "kooks-crispy-boneless-strips-3-pieces"
+    },
+    {
+      "name": "Crispy Boneless Strips",
+      "variant": "6 Pieces",
+      "from": "chicken-strips",
+      "to": "kooks-crispy-boneless-strips-6-pieces"
+    },
+    {
+      "name": "Crispy Boneless Strips",
+      "variant": "9 Pieces",
+      "from": "chicken-strips",
+      "to": "kooks-crispy-boneless-strips-9-pieces"
+    },
+    {
+      "name": "Spicy Boneless Strips",
+      "variant": "3 Pieces",
+      "from": "chicken-strips",
+      "to": "kooks-spicy-boneless-strips-3-pieces"
+    },
+    {
+      "name": "Spicy Boneless Strips",
+      "variant": "6 Pieces",
+      "from": "chicken-strips",
+      "to": "kooks-spicy-boneless-strips-6-pieces"
+    },
+    {
+      "name": "Spicy Boneless Strips",
+      "variant": "9 Pieces",
+      "from": "chicken-strips",
+      "to": "kooks-spicy-boneless-strips-9-pieces"
+    },
+    {
+      "name": "Crispy Boneless Strips",
+      "from": "chicken-strips",
+      "to": "kooks-crispy-boneless-strips"
+    },
+    {
+      "name": "Hot Chicken Popcorn",
+      "from": "chicken-popcorn",
+      "to": "kooks-hot-chicken-popcorn"
+    },
+    {
+      "name": "Box II",
+      "from": "fried-chicken-platter",
+      "to": "kooks-box-ii"
+    },
+    {
+      "name": "Box III",
+      "from": "fried-chicken-platter",
+      "to": "kooks-box-iii"
+    },
+    {
+      "name": "Box IV",
+      "from": "fried-chicken-platter",
+      "to": "kooks-box-iv"
+    },
+    {
+      "name": "Box V",
+      "from": "fried-chicken-platter",
+      "to": "kooks-box-v"
+    },
+    {
+      "name": "Box VI",
+      "from": "fried-chicken-platter",
+      "to": "kooks-box-vi"
+    },
+    {
+      "name": "Friendship Meal",
+      "from": "fried-chicken-platter",
+      "to": "kooks-friendship-meal"
+    },
+    {
+      "name": "Mingling Meal",
+      "from": "fried-chicken-platter",
+      "to": "kooks-mingling-meal"
+    },
+    {
+      "name": "Single Meal",
+      "from": "fried-chicken-platter",
+      "to": "kooks-single-meal"
+    },
+    {
+      "name": "Chicken Popcorn (Large)",
+      "from": "chicken-popcorn",
+      "to": "kooks-chicken-popcorn-large"
+    },
+    {
+      "name": "Single",
+      "from": "fried-chicken-platter",
+      "to": "kooks-single"
+    },
+    {
+      "name": "Choco Peanut Crunch",
+      "from": "chocolate-shake",
+      "to": "kooks-choco-peanut-crunch"
+    },
+    {
+      "name": "Choco & Chips",
+      "from": "chocolate-shake",
+      "to": "kooks-choco-chips"
+    },
+    {
+      "name": "Kola Koffee",
+      "from": "chocolate-shake",
+      "to": "kooks-kola-koffee"
+    },
+    {
+      "name": "Choco Oreo Lash",
+      "from": "oreo-shake",
+      "to": "kooks-choco-oreo-lash"
+    },
+    {
+      "name": "Choco Hazelnut",
+      "from": "chocolate-shake",
+      "to": "kooks-choco-hazelnut"
+    },
+    {
+      "name": "Mango Feast",
+      "from": "mango-shake",
+      "to": "kooks-mango-feast"
+    },
+    {
+      "name": "Strawberry Fruit Fruiti",
+      "from": "strawberry-shake",
+      "to": "kooks-strawberry-fruit-fruiti"
+    },
+    {
+      "name": "Brownie Blast",
+      "from": "chocolate-shake",
+      "to": "kooks-brownie-blast"
+    },
+    {
+      "name": "Blackberry Blast",
+      "from": "blueberry-shake",
+      "to": "kooks-blackberry-blast"
+    },
+    {
+      "name": "Virgin Mojito",
+      "from": "virgin-mojito",
+      "to": "kooks-virgin-mojito"
+    },
+    {
+      "name": "Green Apple",
+      "from": "green-apple-mojito",
+      "to": "kooks-green-apple"
+    },
+    {
+      "name": "Watermelon",
+      "from": "watermelon-mojito",
+      "to": "kooks-watermelon"
+    },
+    {
+      "name": "Cappuccino",
+      "from": "cappuccino",
+      "to": "kooks-cappuccino"
+    },
+    {
+      "name": "Café Hazelnut",
+      "from": "hazelnut-coffee",
+      "to": "kooks-caf-hazelnut"
+    },
+    {
+      "name": "Ice Tea",
+      "variant": "Regular",
+      "from": "takeaway-iced-tea",
+      "to": "kooks-ice-tea-regular"
+    },
+    {
+      "name": "Ice Cream Sundae",
+      "variant": "Brownie",
+      "from": "ice-cream-sundae",
+      "to": "kooks-ice-cream-sundae-brownie"
+    }
+  ]
+}

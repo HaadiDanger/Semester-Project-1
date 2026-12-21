@@ -1,0 +1,147 @@
+{
+  "logo": {
+    "file": "iust-official-logo.png",
+    "source": "https://www.iust.ac.in/images/iustlogo.png",
+    "website": "https://www.iust.ac.in/",
+    "retrieved_on": "2026-11-16",
+    "sha256": "091a82b7eebf0b27b49e89990ef8a8472e0a4bc1437d4b43c0b55971c349a6a6",
+    "dimensions": [
+      3095,
+      766
+    ],
+    "use": "University identification on a classroom project cover; not an endorsement claim.",
+    "seal_extraction": {
+      "file": "iust-official-seal.png",
+      "crop_pixels": [
+        0,
+        0,
+        654,
+        738
+      ],
+      "change": "Crop only; official artwork and colours unchanged."
+    }
+  },
+  "learning_videos": [
+    {
+      "title": "JavaScript VARIABLES are easy!",
+      "author": "Bro Code",
+      "url": "https://youtu.be/nbX0MIV7-Ek"
+    },
+    {
+      "title": "Supabase Tutorial for Beginners 2026: How to Use Supabase",
+      "author": "Mikey Vibe Coding",
+      "url": "https://youtu.be/hVrSGKGU24g"
+    },
+    {
+      "title": "Static vs. Dynamic Website",
+      "author": "Verpex",
+      "url": "https://youtu.be/qSz7SDCR9e4"
+    },
+    {
+      "title": "Introduction to React Js + Installation | Complete React Course in Hindi #1",
+      "author": "CodeWithHarry",
+      "url": "https://youtu.be/-mJFZp84TIY"
+    }
+  ],
+  "video_verification": "Titles and authors verified with YouTube oEmbed on 2026-11-16; videos were supplied by the team.",
+  "design_references": [
+    {
+      "name": "Kinfolk",
+      "url": "https://www.kinfolk.com/",
+      "principle": "Editorial hierarchy, spacing and restrained layout."
+    },
+    {
+      "name": "Studio Freight",
+      "url": "https://studiofreight.com/",
+      "principle": "Purposeful motion and distinctive visual direction."
+    }
+  ],
+  "design_reference_evidence": "docs/implementation-report.md, Editorial refinement / Direction and references. Principles only; no copied templates or proprietary code.",
+  "ai_tools": {
+    "source": "Names and free-tier descriptions supplied by the project team; not independently verified.",
+    "names": [
+      "GPT 6.1",
+      "Astra",
+      "5.6",
+      "Cursor AI models",
+      "Grok 4.6 (free)",
+      "Claude Sonnet (free)",
+      "GPT (free)"
+    ],
+    "role": "Development assistance, not runtime integrations in the website."
+  },
+  "presentation_design_reference": {
+    "name": "Dr. Echo Rivera — Slide Design Service Case Study: Dr. Laura Portwood-Stacer",
+    "url": "https://www.echorivera.com/blog/slide-design-service-case-study-dr-laura-portwood-stacer",
+    "principles": "Large type, short text, contrast, visual evidence and varied custom layouts; no copied slide artwork."
+  },
+  "screenshots": {
+    "captured_on": "2026-11-16",
+    "viewport": "1440 × 1000 CSS pixels",
+    "source": "Real local Vite frontend with existing Supabase database; anonymous reads, no mock backend or writes.",
+    "motion": "Reduced-motion preference for stable still images; no content changes.",
+    "captures": [
+      {
+        "filename": "home.png",
+        "url": "http://127.0.0.1:5173/",
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 765
+        },
+        "sha256": "31e83a2eab4422e7c21b8ebde7f4aff0b26f3fc9af43f5f12c2d065740510c15"
+      },
+      {
+        "filename": "discover.png",
+        "clip": {
+          "x": 0,
+          "y": 67,
+          "width": 1440,
+          "height": 837
+        },
+        "url": "http://127.0.0.1:5173/discover",
+        "profile_count": 45,
+        "first_row_count": 4,
+        "sha256": "56e82dc66e50ee6e6776323948c3a3eaaf948b531d8828e9021eb8aa507d1969"
+      },
+      {
+        "filename": "cafe.png",
+        "clip": {
+          "x": 0,
+          "y": 1109,
+          "width": 1440,
+          "height": 756
+        },
+        "url": "http://127.0.0.1:5173/canteen-prices?canteen=45d020ef-be76-4cfa-a8bf-bb5cfe72f4f5",
+        "cafe": "NESCAFÉ IUST",
+        "menu_item_count": 30,
+        "sha256": "ad11b7a655dde64629524191f028bde3b9ed89e8c74be409ee679ccea3477f79"
+      },
+      {
+        "filename": "comparison.png",
+        "clip": {
+          "x": 0,
+          "y": 612,
+          "width": 1440,
+          "height": 755
+        },
+        "url": "http://127.0.0.1:5173/canteen-prices?view=compare",
+        "matched_item_count": 3,
+        "price_evidence": [
+          "COLD BEVERAGES\nCold Coffee\n\nServing quantity not supplied\n\nBREW AND BRINK\n\n₹110\n\n₹40 more\nView menu\nNESCAFÉ IUST\n\n₹70\n\nLower price\nView menu\nListed price difference: ₹40",
+          "BURGERS, SANDWICHES & SNACKS\nCheese Fries\n\nServing quantity not supplied\n\nBREW AND BRINK\n\n₹150\n\n₹60 more\nView menu\nNESCAFÉ IUST\n\n₹90\n\nLower price\nView menu\nListed price difference: ₹60",
+          "BURGERS, SANDWICHES & SNACKS\nChicken Popcorn\n\nServing quantity not supplied\n\nBREW AND BRINK\n\n₹130\n\n₹10 more\nView menu\nNESCAFÉ IUST\n\n₹120\n\nLower price\nView menu\nListed price difference: ₹10"
+        ],
+        "sha256": "a3a50c32f5986fb16102df149e869fec64259d1cf238461f4d8c08b61cb80c75"
+      }
+    ],
+    "page_errors": []
+  },
+  "deliverable": {
+    "file": "IUST-Orbit-Class-Presentation.pptx",
+    "slides": 7,
+    "format": "Editable 16:9 PowerPoint with native text/diagrams and presenter notes",
+    "sha256": "6be34e27336670ade0252fc83843e864222b1c396e6b2e423c44ef05f12f6ee1"
+  }
+}

@@ -1,6 +1,6 @@
 # IUST Orbit local setup and verification
 
-This guide describes the implemented application. The [implementation report](implementation-report.md) records which checks actually ran. As of **18 December 2026**, the real local Supabase stack has **eleven applied migrations**, **45 publicly listed sample profiles**, and **eight published café menus with 560 listings** — BREW AND BRINK (29), NESCAFÉ IUST (30) and the six supplied restaurants (501). Anas Tech has been removed from the public website; see [profile history and removal](profiles.md). See [café setup and maintenance](cafes.md) for the menu import workflow.
+This guide describes the implemented application. The [implementation report](implementation-report.md) records which checks actually ran. As of **21 December 2026**, the repository contains **twelve migrations**. The last inspected local Docker stack (20 December) has eleven applied migrations, **45 publicly listed sample profiles**, and **eight published café menus with 560 listing rows** — BREW AND BRINK (29), NESCAFÉ IUST (30) and the six supplied restaurants (501). The hosted project `ywsloiwdmverxkzrtpvp` has all twelve migrations and **nine published café menus (612 listing rows → 478 cards)** after adding WASTURWAN CAFE and grouped menu cards. Anas Tech has been removed from the public website; see [profile history and removal](profiles.md). See [café setup and maintenance](cafes.md) for the menu import workflow.
 
 ## 1. Prerequisites and application configuration
 
@@ -70,7 +70,7 @@ This helper verifies the local API and database instance, then writes only the i
 
 ### Migration inventory
 
-Apply all eleven files in order from `supabase/migrations/`:
+Apply all twelve files in order from `supabase/migrations/`:
 
 | File | Purpose |
 | --- | --- |
@@ -85,10 +85,11 @@ Apply all eleven files in order from `supabase/migrations/`:
 | `202611090001_cafe_menu_sources_and_sections.sql` | Text-menu provenance, café subtitles, café-specific sections and source-type publication controls. |
 | `202611100001_cafe_menu_comparisons.sql` | Published-menu comparisons for two cafés, matching identities, price differences, filters and pagination. |
 | `202612180001_expand_cafe_menus.sql` | All-café menu scope/search, public café slugs, non-fixed/unpriced listings and verification notes, duplicate-listing support, per-restaurant photo paths, comparison exclusion rules and admin unpriced handling. |
+| `202612210001_group_cafe_menu_cards.sql` | Grouped public menu cards: one card per dish per section with all size/portion/duplicate options, grouped price ranges, notes, verification flags and search/budget/sort behavior. `get_canteen_menu_comparisons` remains row-based. |
 
 Migrations insert no student fixtures, official academic catalogue or canteen prices. `private.instance_config` starts as `production`, `seed_enabled=false`, manual eligibility and a **30-day** freshness window. This is also the initial state on a local installation. Automatic SQL seeding is disabled.
 
-All eleven files replay successfully in disposable PGlite databases. The first six applied on fresh local **PostgreSQL 17.11** startup; the café migration applied on 6 November, the profile-import migration on 7 November, the menu-source/section and comparison migrations on 10 November, and the six-restaurant expansion migration was applied to the local Docker stack on 18 December. The Brew and Brink import retained the existing 49 Auth accounts, 46 profiles and NESCAFÉ menu. Migration history matches all eleven files. Real `db lint` completed on 10 November with **32 warnings and no errors**, concerning STABLE routines that call VOLATILE helpers and implicit text-to-JSONB initializers; the 18 December migration was replay-tested in PGlite and applied locally. Broader staged upgrades and restore drills remain unverified.
+All twelve files replay successfully in disposable PGlite databases. The first six applied on fresh local **PostgreSQL 17.11** startup; the café migration applied on 6 November, the profile-import migration on 7 November, the menu-source/section and comparison migrations on 10 November, and the six-restaurant expansion migration was applied to the local Docker stack on 18 December. The Brew and Brink import retained the existing 49 Auth accounts, 46 profiles and NESCAFÉ menu. The grouping migration and Wasturwan import were applied to the hosted database on 21 December (12 recorded migrations); run them on any existing local stack with `npx supabase migration up` followed by the Wasturwan import. Real `db lint` completed on 10 November with **32 warnings and no errors**, concerning STABLE routines that call VOLATILE helpers and implicit text-to-JSONB initializers; the later migrations were replay-tested in PGlite and applied to the hosted database. Broader staged upgrades and restore drills remain unverified.
 
 ### Import the café menus
 
@@ -104,9 +105,14 @@ npm run menu:import -- --cafe nunkun-canteen --instance YOUR_INSPECTED_INSTANCE_
 npm run menu:import -- --cafe tasty-delights --instance YOUR_INSPECTED_INSTANCE_UUID
 npm run menu:import -- --cafe food-lounge --instance YOUR_INSPECTED_INSTANCE_UUID
 npm run menu:import -- --cafe grub-tub --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --cafe wasturwan --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --photo-update nescafe-iust-storefront-cover --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --photo-update wasturwan-storefront-cover --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --photo-update nunkun-canteen-storefront-cover --instance YOUR_INSPECTED_INSTANCE_UUID
+npm run menu:import -- --photo-update brew-and-brink-storefront-cover --instance YOUR_INSPECTED_INSTANCE_UUID
 ```
 
-Each command loads the selected manifest and photographs into the configured local database and records one operator audit. The import is atomic; a matching rerun preserves existing records and staff changes. It is independent of development fixtures and administrator bootstrap. The original two imports, the four-drink photo update and the six new restaurant imports have completed in this checkout. The local database now stores **190 menu photos** and returns all **560 listings across eight cafés**; `private.menu_photos` holds the shared and per-restaurant WebP paths. Open **http://localhost:5173/cafes** for all-café search or an individual profile, **http://localhost:5173/canteen-prices** and use **Choose café**, or open **Compare prices** for two cafés' matching published items. See [café maintenance](cafes.md) for subsequent changes or SQL export.
+Each command loads the selected manifest and photographs into the configured local database and records one operator audit. The import is atomic; a matching rerun preserves existing records and staff changes. It is independent of development fixtures and administrator bootstrap. The original two imports, the four-drink photo update, the six new restaurant imports, Wasturwan and the four cover-only storefront updates have completed. The hosted database stores **562 menu photos** (including the 368 added by the 20 December photo-diversity refresh, Wasturwan’s reused photos, and four user-supplied storefront covers added on 21 December) and returns **478 cards from 612 listing rows across nine cafés**; `private.menu_photos` holds the shared and per-restaurant WebP paths. Run the same Wasturwan import and storefront cover updates against an existing local stack after applying the twelfth migration. Open **http://localhost:5173/cafes** for all-café search or an individual profile, **http://localhost:5173/canteen-prices** and use **Choose café**, or open **Compare prices** for two cafés' matching published items. See [café maintenance](cafes.md) for subsequent changes or SQL export.
 
 ## 3. Serve the image functions
 
@@ -279,6 +285,8 @@ These need no Supabase credentials or running database. The Node suites replay a
 On **10 November**, all **82 Node tests**, lint and the production build passed. All **33 Chromium scenarios** passed across the initial run and focused reruns, including side-by-side café comparisons at 360px/1440px, filters, café swapping, reloads, menu links and empty/retry states. See [the comparison verification record](implementation-report.md#café-comparison-fix-10-november-2026) for run details.
 
 On **18 December**, the six-restaurant addition was covered by the café PGlite suites including [`tests/cafe-all-menus.test.mjs`](../tests/cafe-all-menus.test.mjs): 501 imported listings with exact source hashes, duplicates, 13 non-fixed/unpriced listings, 25 flagged entries, 10 photo placeholders, all-café search/filter/profile data, comparison exclusions and the admin unpriced-publication flow. The full Node suite passed **97/97**, lint and the production build passed. The new Chromium spec [`tests/browser/all-cafes.spec.mjs`](../tests/browser/all-cafes.spec.mjs) passed **3/3**, covering `/cafes` search/filters at 360px and 1440px, restaurant profiles, duplicates, non-fixed wording, placeholders, the NESCAFÉ slug and HTTP loading of every local menu WebP; the broader Chromium run passed 47/48 existing scenarios, with one unrelated photo-cleanup timing assertion failing once and passing on focused reruns. Against the real local Docker-backed database, migration `202612180001_expand_cafe_menus.sql` applied successfully, the six imports completed atomically, `private.menu_photos` holds 190 records, and PostgREST `get_canteen_menu` returned **560 listings across eight cafés** including the duplicate, flagged and non-fixed records.
+
+On **21 December**, grouped menu cards and WASTURWAN CAFE were covered by the updated café suites and the new [`tests/cafe-wasturwan.test.mjs`](../tests/cafe-wasturwan.test.mjs): **99/99 Node tests** passed, lint passed, and the 23 focused Chromium scenarios for `all-cafes`, `brew-and-brink` and `cafe-menu` passed (covering 9 cafés / 478 cards, grouped Tea/Coffee/Veggie Town/Simple Fries/Chicken Kanti, Wasturwan profile, options, verification and placeholders). Hosted Supabase project `ywsloiwdmverxkzrtpvp` received the twelfth migration and Wasturwan import; PostgREST returned **612 rows → 478 cards across 9 cafés**, 19 flagged cards and 13 placeholder cards.
 
 Browser results and screenshots are in ignored `playwright-report/` and `test-results/`. Open the report with `npx playwright show-report`. The reduced-motion test intentionally produces Motion's development warning about reduced motion.
 

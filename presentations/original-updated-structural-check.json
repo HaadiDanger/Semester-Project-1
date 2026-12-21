@@ -1,0 +1,37 @@
+{
+  "slides": 9,
+  "slide_titles": [
+    "IUST Orbit",
+    "IUST Orbit homepage",
+    "Why we built it",
+    "How the website works",
+    "Discover the people around you",
+    "Browse the menu. Compare the price.",
+    "Project timeline",
+    "Learning, inspiration & next steps",
+    "Thank you"
+  ],
+  "slides_with_notes": 9,
+  "images": 5,
+  "out_of_bounds_shapes": [],
+  "original_source_preserved": true,
+  "original_other_slides_preserved_except_page_numbers": true,
+  "original_non_cover_slide_numbers_in_updated_deck": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "intro_cover_without_homepage": true,
+  "homepage_relocated_to_slide": 2,
+  "original_screenshot_bytes_preserved": true,
+  "native_editable_gantt_slide": 7,
+  "estimated_gantt_activities": 9,
+  "timeline_estimated": true,
+  "timeline_calendar_days": 32,
+  "timeline_start_basis": "15 October is an assumed mid-October date; the team confirmed October, not an exact start or pitch date.",
+  "original_colours_and_typography_preserved": true,
+  "closing_slide_text": "Thank you"
+}

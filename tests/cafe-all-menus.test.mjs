@@ -9,8 +9,17 @@ const normalized = value => (value || "").normalize("NFKC").replace(/\s+/g, " ")
 const menus = await Promise.all(cafeKeys.map(loadCafeMenu))
 const bySupplier = Object.fromEntries(menus.map(data => [data.menu.key, data]))
 const byKey = Object.fromEntries(menus.map(data => [normalized(data.menu.name), data]))
-const manifestTotals = Object.fromEntries(menus.map(({ menu }) => [menu.key, menu.sections.reduce((total, section) => total + section.items.length, 0)]))
-const allManifestItems = menus.flatMap(({ menu }) => menu.sections.flatMap(section => section.items.map(item => ({ ...item, cafe: menu.key, canteenKey: normalized(menu.name) }))))
+const manifestCards = Object.fromEntries(menus.map(({ menu }) => {
+  const groups = new Map()
+  for (const section of menu.sections) for (const item of section.items) {
+    const key = `${normalized(section.name)}|${normalized(item.name)}`
+    if (!groups.has(key)) groups.set(key, [])
+    groups.get(key).push(item)
+  }
+  return [menu.key, [...groups.values()]]
+}))
+const manifestCardTotal = menus.reduce((total, { menu }) => total + manifestCards[menu.key].length, 0)
+const allManifestItems = menus.flatMap(({ menu }) => menu.sections.flatMap(section => section.items.map(item => ({ ...item, section: section.name, cafe: menu.key, canteenKey: normalized(menu.name) }))))
 const allPhotos = new Map(menus.flatMap(({ photos }) => photos.map(photo => [photo.key, photo])))
 const identity = async db => (await db.query("select instance_id from private.instance_config")).rows[0].instance_id
 async function apply(db, sql) {
@@ -36,7 +45,7 @@ before(async () => {
 })
 after(async () => { await db?.close() })
 
-test("six supplied menus import as 501 separate database-backed listings with provenance and per-restaurant photographs", async () => {
+test("six supplied menus import as 501 separate database-backed listings grouped into 374 menu cards with provenance and per-restaurant photographs", async () => {
   const counts = (await db.query(`select
     (select count(*)::int from public.canteens) as canteens,
     (select count(*)::int from public.canteen_offerings) as offerings,
@@ -51,28 +60,31 @@ test("six supplied menus import as 501 separate database-backed listings with pr
   assert.equal(counts.imports, 6)
   assert.equal(counts.photos, allPhotos.size)
   assert.equal(allManifestItems.length, 501)
+  assert.equal(manifestCardTotal, 374)
 
   const all = await findAll(db, { scope: "all", page_size: 48 })
-  assert.equal(all.total, 501)
+  assert.equal(all.total, manifestCardTotal)
   assert.equal(all.canteens.length, 6)
   assert.equal(all.scope, "all")
   assert.equal(all.canteen, null)
   for (const summary of all.canteens) {
     const data = byKey[summary.key]
+    const cards = manifestCards[summary.slug]
     assert.equal(data.menu.key, summary.slug)
     assert.equal(summary.name, data.menu.name)
-    assert.equal(summary.item_count, manifestTotals[summary.slug])
-    assert.equal(summary.needs_verification_count, data.menu.sections.flatMap(section => section.items).filter(item => item.needs_verification).length)
+    assert.equal(summary.item_count, cards.length)
+    assert.equal(summary.needs_verification_count, cards.filter(card => card.some(item => item.needs_verification)).length)
     assert.ok(summary.subtitle && summary.location && summary.description)
   }
 
   const statuses = {}
-  let flagged = 0, placeholders = 0
+  let flagged = 0, placeholders = 0, options = 0
   for (const item of all.items) {
     statuses[item.price_status] = (statuses[item.price_status] || 0) + 1
     if (item.needs_verification) flagged++
     if (item.amount === null) assert.ok(["additional_charge", "unclear", "varies", "mrp", "market_rate", "offer"].includes(item.price_status) && item.price_display)
     else assert.equal(item.price_status, "fixed")
+    assert.ok(item.options.length >= 1); options += item.options.length
     if (item.photo === null) placeholders++
     else {
       const expected = allPhotos.get(item.photo.key)
@@ -84,11 +96,13 @@ test("six supplied menus import as 501 separate database-backed listings with pr
     assert.equal(item.source_observed_on, null)
     assert.ok(item.source_label.includes(dataLabel(item.canteen_key)))
   }
-  assert.deepEqual(statuses, { fixed: 488, additional_charge: 2, unclear: 7, varies: 1, mrp: 1, market_rate: 1, offer: 1 })
-  assert.equal(flagged, 25)
-  assert.equal(placeholders, 10)
+  assert.equal(options, 501)
+  assert.deepEqual(statuses, { fixed: 361, additional_charge: 2, unclear: 7, varies: 1, mrp: 1, market_rate: 1, offer: 1 })
+  assert.equal(flagged, 18)
+  assert.equal(placeholders, 8)
   for (const item of allManifestItems.filter(row => row.photo_key === null)) {
-    const found = all.items.find(row => row.canteen_key === item.canteenKey && row.name === item.name && (row.variant || "") === (item.variant || ""))
+    const found = all.items.find(row => row.canteen_key === item.canteenKey && normalized(row.category) === normalized(item.section)
+      && normalized(row.name) === normalized(item.name) && row.options.some(option => (option.variant || "") === (item.variant || "")))
     assert.ok(found && found.photo === null, `Expected placeholder for ${item.cafe} ${item.name}`)
   }
   function dataLabel(key) { return byKey[key].menu.source.label }
@@ -96,17 +110,26 @@ test("six supplied menus import as 501 separate database-backed listings with pr
 
 test("duplicate listings, non-fixed prices, public notes and uncropped uncertainty are preserved exactly", async () => {
   const kooks = await findAll(db, { cafe_key: "kooks-pizzeria", query: "Veggie Town" })
-  assert.equal(kooks.total, 6)
-  assert.deepEqual(kooks.items.map(item => [item.variant, item.amount]).sort(), [
+  assert.equal(kooks.total, 1)
+  const veggieTown = kooks.items[0]
+  assert.equal(veggieTown.name, "Veggie Town")
+  assert.equal(veggieTown.amount, 200); assert.equal(veggieTown.max_amount, 470)
+  assert.deepEqual(veggieTown.options.map(item => [item.variant, item.amount]).sort(), [
     ["Large", 400], ["Large", 470], ["Medium", 300], ["Medium", 370], ["Regular", 200], ["Regular", 270],
   ])
-  assert.ok(kooks.items.every(item => item.needs_verification && /more than once/.test(item.public_note)))
+  assert.ok(veggieTown.needs_verification && /more than once/.test(veggieTown.public_note))
+  assert.ok(veggieTown.options.every(item => item.needs_verification && /more than once/.test(item.public_note)))
   const doubleCheese = await findAll(db, { cafe_key: "kooks-pizzeria", query: "Double Cheese" })
   assert.deepEqual(doubleCheese.items.map(item => [item.category, item.amount]).sort(), [["BURGERS", 180], ["CLASSIC BURGERS", 160]])
 
   const fries = await findAll(db, { cafe_key: "grub-tub", query: "Simple Fries" })
-  assert.deepEqual(fries.items.map(item => item.amount).sort((a, b) => a - b), [99, 149])
-  assert.ok(fries.items.every(item => item.needs_verification && /more than once/.test(item.public_note)))
+  assert.equal(fries.total, 1)
+  assert.deepEqual(fries.items[0].options.map(item => item.amount).sort((a, b) => a - b), [99, 149])
+  assert.equal(fries.items[0].amount, 99); assert.equal(fries.items[0].max_amount, 149)
+  assert.ok(fries.items[0].needs_verification && /more than once/.test(fries.items[0].public_note))
+  const periPeri = await findAll(db, { cafe_key: "grub-tub", query: "Peri Peri Fries" })
+  assert.equal(periPeri.total, 1)
+  assert.deepEqual(periPeri.items[0].options.map(item => item.amount).sort((a, b) => a - b), [139, 159])
 
   const charges = await findAll(db, { scope: "all", query: "no amount was stated" })
   assert.equal(charges.total, 2)
@@ -127,7 +150,9 @@ test("duplicate listings, non-fixed prices, public notes and uncropped uncertain
   assert.equal(unclear.items.length, 1); assert.equal(unclear.items[0].price_status, "unclear"); assert.equal(unclear.items[0].price_display, "Price not visible; verify with restaurant")
 
   const placeholders = await findAll(db, { cafe_key: "ambrosia", query: "Kanti" })
-  assert.equal(placeholders.total, 3); assert.ok(placeholders.items.every(item => item.photo === null))
+  assert.equal(placeholders.total, 2); assert.ok(placeholders.items.every(item => item.photo === null))
+  const ambrosiaKanti = placeholders.items.find(item => item.name === "Chicken Kanti")
+  assert.deepEqual(ambrosiaKanti.options.map(option => [option.variant, option.amount]), [["Half", 350], ["Full", 650]])
   assert.equal((await findAll(db, { cafe_key: "nunkun-canteen", query: "Mutton Kanti" })).items[0].photo, null)
   assert.equal((await findAll(db, { cafe_key: "grub-tub", query: "Apple Shake" })).items[0].photo, null)
   assert.equal((await findAll(db, { cafe_key: "tasty-delights", query: "Black Current Shake" })).items[0].photo, null)
@@ -135,7 +160,7 @@ test("duplicate listings, non-fixed prices, public notes and uncropped uncertain
 
 test("all-café search, restaurant/category filters, budgets and individual profiles query every kitchen", async () => {
   const all = await findAll(db, { scope: "all" })
-  assert.equal(all.total, 501)
+  assert.equal(all.total, manifestCardTotal)
   const kanti = await findAll(db, { scope: "all", query: "Mutton Kanti" })
   assert.equal(kanti.total, 1)
   assert.equal(kanti.items[0].canteen_key, "nunkun canteen")
@@ -144,10 +169,10 @@ test("all-café search, restaurant/category filters, budgets and individual prof
 
   const kooks = all.canteens.find(cafe => cafe.slug === "kooks-pizzeria")
   const onlyKooks = await findAll(db, { scope: "all", canteen: kooks.id })
-  assert.equal(onlyKooks.total, 160)
+  assert.equal(onlyKooks.total, 98)
   assert.equal(onlyKooks.canteens.length, 6)
   assert.ok(onlyKooks.items.every(item => item.canteen_key === "kooks pizzeria"))
-  assert.equal(onlyKooks.categories.reduce((total, category) => total + category.item_count, 0), 160)
+  assert.equal(onlyKooks.categories.reduce((total, category) => total + category.item_count, 0), 98)
 
   const pizzas = all.categories.find(category => category.name === "PIZZAS")
   assert.ok(pizzas)
@@ -170,7 +195,7 @@ test("all-café search, restaurant/category filters, budgets and individual prof
   assert.equal(foodLounge.canteen.description, byKey["food lounge"].menu.description)
   assert.equal(foodLounge.canteen.cover_photo.key, "chicken-tikka")
   assert.equal(foodLounge.canteen.cover_photo.path, bySupplier["food-lounge"].photos.find(photo => photo.key === "chicken-tikka").path)
-  assert.equal(foodLounge.total, 88)
+  assert.equal(foodLounge.total, 67)
   assert.equal((await rpc(db, null, "get_canteen_menu", { p_filters: { cafe_key: "not-a-cafe" } })).canteen, null)
 })
 

@@ -665,7 +665,7 @@ test("[mocked API] reduced motion removes translation and sheen loops while keyb
   await attachMotion(page, testInfo)
 })
 
-test("[mocked API] phone and touch landscape retain two orbits and pause them offscreen or when hidden", async ({ browser }, testInfo) => {
+test("[mocked API] phone and touch landscape retain the full orbit animation and pause it offscreen or when hidden", async ({ browser }, testInfo) => {
   const context = await browser.newContext({ baseURL: "http://127.0.0.1:4173", viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, reducedMotion: "no-preference" })
   try {
     await backend.attach(context)
@@ -677,23 +677,41 @@ test("[mocked API] phone and touch landscape retain two orbits and pause them of
       await settled(page)
       await page.locator(".hero-art").scrollIntoViewIfNeeded()
       await expect(page.locator(".hero")).toHaveAttribute("data-motion", "active")
-      expect(await page.locator(".hero").evaluate(node => node.getAnimations({ subtree: true }).filter(animation => animation.effect.getTiming().iterations === Infinity).length)).toBe(2)
-      for (const selector of [".orbit-plane-cross", ".orbit-runner-cross", ".orbit-star", ".hero-mini"]) {
-        for (const node of await page.locator(selector).all()) await expect(node).toHaveCSS("animation-name", "none")
+      expect(await page.locator(".hero").evaluate(node => node.getAnimations({ subtree: true }).filter(animation => animation.effect.getTiming().iterations === Infinity).length)).toBe(10)
+      for (const [selector, animation, duration] of [[".orbit-plane-cross", "orbit-incline", "20s"], [".orbit-runner-outer", "orbit-turn", "16s"], [".orbit-runner-inner", "orbit-turn", "24s"], [".orbit-runner-cross", "orbit-turn", "32s"], [".orbit-star", "orbit-twinkle", "7s"], [".hero-mini", "campus-float", null]]) {
+        for (const node of await page.locator(selector).all()) {
+          await expect(node).toHaveCSS("animation-name", animation)
+          if (duration) await expect(node).toHaveCSS("animation-duration", duration)
+          await expect(node).toHaveCSS("animation-iteration-count", "infinite")
+        }
       }
-      for (const selector of [".hero", ".hero-orbit"]) expect(await page.locator(selector).evaluate(node => getComputedStyle(node, "::before").animationName)).toBe("none")
-      for (const selector of [".orbit-runner-outer", ".orbit-runner-inner"]) {
+      expect(await page.locator(".hero").evaluate(node => getComputedStyle(node, "::before").animationName)).toBe("none")
+      expect(await page.locator(".hero-orbit").evaluate(node => ({ name: getComputedStyle(node, "::before").animationName, duration: getComputedStyle(node, "::before").animationDuration }))).toEqual({ name: "orbit-breathe", duration: "10s" })
+      for (const selector of [".orbit-runner-outer", ".orbit-runner-inner", ".orbit-runner-cross"]) {
         const runner = page.locator(selector)
         await expect(runner).toHaveCSS("animation-name", "orbit-turn")
         const position = await runner.evaluate(node => getComputedStyle(node).transform)
         await expect.poll(() => runner.evaluate(node => getComputedStyle(node).transform)).not.toBe(position)
       }
+      for (const selector of [".orbit-plane-cross", ".orbit-star"]) {
+        const node = page.locator(selector).first()
+        const position = await node.evaluate(element => getComputedStyle(element).transform)
+        await expect.poll(() => node.evaluate(element => getComputedStyle(element).transform)).not.toBe(position)
+      }
+      const mini = page.locator(".hero-mini").first()
+      const floatPosition = await mini.evaluate(node => getComputedStyle(node).translate)
+      await expect.poll(() => mini.evaluate(node => getComputedStyle(node).translate)).not.toBe(floatPosition)
+      const fit = await page.locator(".hero-art").evaluate(art => {
+        const box = art.getBoundingClientRect(), orbit = art.querySelector(".hero-orbit").getBoundingClientRect()
+        return { left: orbit.left - box.left, top: orbit.top - box.top, right: box.right - orbit.right, bottom: box.bottom - orbit.bottom }
+      })
+      expect(Math.min(fit.left, fit.top, fit.right, fit.bottom), "The full orbit stays inside the hero artwork").toBeGreaterThanOrEqual(8)
       const button = await page.locator(".search-submit").boundingBox()
       expect(button.width).toBeGreaterThanOrEqual(44); expect(button.height).toBeGreaterThanOrEqual(44)
       await noOverflow(page)
       await page.screenshot({ path: testInfo.outputPath(`phone-orbits-${width}x${height}.png`) })
     }
-    const hero = page.locator(".hero"), runners = page.locator(".orbit-runner-outer,.orbit-runner-inner")
+    const hero = page.locator(".hero"), runners = page.locator(".orbit-runner-outer,.orbit-runner-inner,.orbit-runner-cross")
     const visibility = state => page.evaluate(state => {
       Object.defineProperty(document, "visibilityState", { configurable: true, value: state })
       document.dispatchEvent(new Event("visibilitychange"))

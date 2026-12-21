@@ -1,0 +1,11 @@
+{
+  "key": "brew-and-brink-storefront-cover",
+  "cafe_key": "brew-and-brink",
+  "cafe_name": "BREW AND BRINK",
+  "reason": "User request of 21 December 2026: replace the illustrative cover with the supplied Brew and Brink storefront photograph (image.png).",
+  "cover": {
+    "from": "takeaway-latte",
+    "to": "brew-and-brink-storefront"
+  },
+  "items": []
+}

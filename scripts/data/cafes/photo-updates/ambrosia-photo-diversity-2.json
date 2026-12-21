@@ -1,0 +1,87 @@
+{
+  "key": "ambrosia-photo-diversity-2",
+  "cafe_key": "ambrosia",
+  "cafe_name": "AMBROSIA",
+  "reason": "User request: replace remaining repeated dish photographs and non-disposable drink cup photographs across Ambrosia menu variants with distinct openly licensed photographs (quarter 4 of 4, part 2).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Chicken Shahi Korma",
+      "variant": "Full",
+      "from": "chicken-korma",
+      "to": "ambrosia-chicken-shahi-korma-full"
+    },
+    {
+      "name": "Chicken Mirchi Korma",
+      "variant": "Half",
+      "from": "chicken-korma",
+      "to": "ambrosia-chicken-mirchi-korma-half"
+    },
+    {
+      "name": "Chicken Mirchi Korma",
+      "variant": "Full",
+      "from": "chicken-korma",
+      "to": "ambrosia-chicken-mirchi-korma-full"
+    },
+    {
+      "name": "Handi Chicken",
+      "variant": "Half",
+      "from": "chicken-korma",
+      "to": "ambrosia-handi-chicken-half"
+    },
+    {
+      "name": "Handi Chicken",
+      "variant": "Full",
+      "from": "chicken-korma",
+      "to": "ambrosia-handi-chicken-full"
+    },
+    {
+      "name": "Kadai Chicken",
+      "variant": "Half",
+      "from": "chicken-korma",
+      "to": "ambrosia-kadai-chicken-half"
+    },
+    {
+      "name": "Kadai Chicken",
+      "variant": "Full",
+      "from": "chicken-korma",
+      "to": "ambrosia-kadai-chicken-full"
+    },
+    {
+      "name": "Garlic Chicken",
+      "variant": "Half",
+      "from": "chicken-curry",
+      "to": "ambrosia-garlic-chicken-half"
+    },
+    {
+      "name": "Garlic Chicken",
+      "variant": "Full",
+      "from": "chicken-curry",
+      "to": "ambrosia-garlic-chicken-full"
+    },
+    {
+      "name": "Biryani",
+      "variant": "Full",
+      "from": "chicken-biryani",
+      "to": "ambrosia-biryani-full"
+    },
+    {
+      "name": "Veg Biryani",
+      "variant": "Full",
+      "from": "veg-biryani",
+      "to": "ambrosia-veg-biryani-full"
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "variant": "Full",
+      "from": "chicken-fried-rice",
+      "to": "ambrosia-chicken-fried-rice-full"
+    },
+    {
+      "name": "Veg Fried Rice",
+      "variant": "Full",
+      "from": "veg-fried-rice",
+      "to": "ambrosia-veg-fried-rice-full"
+    }
+  ]
+}

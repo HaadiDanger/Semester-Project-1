@@ -1,0 +1,534 @@
+{
+  "key": "kooks-photo-diversity-1",
+  "cafe_key": "kooks-pizzeria",
+  "cafe_name": "KOOKS PIZZERIA",
+  "reason": "User request: replace repeated dish photographs across Kooks Pizzeria menu variants with distinct openly licensed photographs (quarter 1 of 4).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Chicken Burger",
+      "from": "chicken-burger",
+      "to": "kooks-chicken-burger"
+    },
+    {
+      "name": "Mexican Burger",
+      "from": "chicken-burger",
+      "to": "kooks-mexican-burger"
+    },
+    {
+      "name": "Peri Peri Chicken",
+      "from": "chicken-burger",
+      "to": "kooks-peri-peri-chicken"
+    },
+    {
+      "name": "Double Cheese",
+      "from": "double-burger",
+      "to": "kooks-double-cheese"
+    },
+    {
+      "name": "Chicken Krisper",
+      "from": "kfc-style-burger",
+      "to": "kooks-chicken-krisper"
+    },
+    {
+      "name": "Cheezy Chicken",
+      "from": "chicken-burger",
+      "to": "kooks-cheezy-chicken"
+    },
+    {
+      "name": "Tandoori Krisper",
+      "from": "kfc-style-burger",
+      "to": "kooks-tandoori-krisper"
+    },
+    {
+      "name": "Veg Deluxe",
+      "from": "chicken-burger",
+      "to": "kooks-veg-deluxe"
+    },
+    {
+      "name": "Veg Zinger",
+      "from": "kfc-style-burger",
+      "to": "kooks-veg-zinger"
+    },
+    {
+      "name": "Cheezy Veg",
+      "from": "veg-burger",
+      "to": "kooks-cheezy-veg"
+    },
+    {
+      "name": "Mexican Chicken",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-mexican-chicken-regular"
+    },
+    {
+      "name": "Mexican Chicken",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-mexican-chicken-medium"
+    },
+    {
+      "name": "Mexican Chicken",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-mexican-chicken-large"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-tikka-regular"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-tikka-medium"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-tikka-large"
+    },
+    {
+      "name": "Chicken Blast",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-blast-regular"
+    },
+    {
+      "name": "Chicken Blast",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-blast-medium"
+    },
+    {
+      "name": "Chicken Blast",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-blast-large"
+    },
+    {
+      "name": "Peri Peri Chicken",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-peri-peri-chicken-regular"
+    },
+    {
+      "name": "Peri Peri Chicken",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-peri-peri-chicken-medium"
+    },
+    {
+      "name": "Peri Peri Chicken",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-peri-peri-chicken-large"
+    },
+    {
+      "name": "Afghani Tikka",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-afghani-tikka-regular"
+    },
+    {
+      "name": "Afghani Tikka",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-afghani-tikka-medium"
+    },
+    {
+      "name": "Afghani Tikka",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-afghani-tikka-large"
+    },
+    {
+      "name": "Chicken Kebab",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-kebab-regular"
+    },
+    {
+      "name": "Chicken Kebab",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-kebab-medium"
+    },
+    {
+      "name": "Chicken Kebab",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-kebab-large"
+    },
+    {
+      "name": "Chicken Feast",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-feast-regular"
+    },
+    {
+      "name": "Chicken Feast",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-feast-medium"
+    },
+    {
+      "name": "Chicken Feast",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-feast-large"
+    },
+    {
+      "name": "Chicken Dominator",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-dominator-regular"
+    },
+    {
+      "name": "Chicken Dominator",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-dominator-medium"
+    },
+    {
+      "name": "Chicken Dominator",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-chicken-dominator-large"
+    },
+    {
+      "name": "Garlic Chicken",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-garlic-chicken-regular"
+    },
+    {
+      "name": "Garlic Chicken",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-garlic-chicken-medium"
+    },
+    {
+      "name": "Garlic Chicken",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-garlic-chicken-large"
+    },
+    {
+      "name": "Chilly Chicken",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-chilly-chicken-regular"
+    },
+    {
+      "name": "Chilly Chicken",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-chilly-chicken-medium"
+    },
+    {
+      "name": "Chilly Chicken",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-chilly-chicken-large"
+    },
+    {
+      "name": "Butter Chicken",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-butter-chicken-regular"
+    },
+    {
+      "name": "Butter Chicken",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-butter-chicken-medium"
+    },
+    {
+      "name": "Butter Chicken",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-butter-chicken-large"
+    },
+    {
+      "name": "Spicy Grill Chicken",
+      "variant": "Regular",
+      "from": "chicken-pizza",
+      "to": "kooks-spicy-grill-chicken-regular"
+    },
+    {
+      "name": "Spicy Grill Chicken",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "kooks-spicy-grill-chicken-medium"
+    },
+    {
+      "name": "Spicy Grill Chicken",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "kooks-spicy-grill-chicken-large"
+    },
+    {
+      "name": "Veggie Blast",
+      "variant": "Regular",
+      "from": "veg-pizza",
+      "to": "kooks-veggie-blast-regular"
+    },
+    {
+      "name": "Veggie Blast",
+      "variant": "Medium",
+      "from": "veg-pizza",
+      "to": "kooks-veggie-blast-medium"
+    },
+    {
+      "name": "Veggie Blast",
+      "variant": "Large",
+      "from": "veg-pizza",
+      "to": "kooks-veggie-blast-large"
+    },
+    {
+      "name": "Cheese Corn",
+      "variant": "Medium",
+      "from": "corn-pizza",
+      "to": "kooks-cheese-corn-medium"
+    },
+    {
+      "name": "Cheese Corn",
+      "variant": "Large",
+      "from": "corn-pizza",
+      "to": "kooks-cheese-corn-large"
+    },
+    {
+      "name": "Veggie Town",
+      "variant": "Regular",
+      "from": "veg-pizza",
+      "to": "kooks-veggie-town-regular"
+    },
+    {
+      "name": "Veggie Town",
+      "variant": "Medium",
+      "from": "veg-pizza",
+      "to": "kooks-veggie-town-medium"
+    },
+    {
+      "name": "Veggie Town",
+      "variant": "Large",
+      "from": "veg-pizza",
+      "to": "kooks-veggie-town-large"
+    },
+    {
+      "name": "Spicy Pepper",
+      "variant": "Regular",
+      "from": "veg-pizza",
+      "to": "kooks-spicy-pepper-regular"
+    },
+    {
+      "name": "Spicy Pepper",
+      "variant": "Medium",
+      "from": "veg-pizza",
+      "to": "kooks-spicy-pepper-medium"
+    },
+    {
+      "name": "Spicy Pepper",
+      "variant": "Large",
+      "from": "veg-pizza",
+      "to": "kooks-spicy-pepper-large"
+    },
+    {
+      "name": "Tandoori Paneer",
+      "variant": "Regular",
+      "from": "paneer-pizza",
+      "to": "kooks-tandoori-paneer-regular"
+    },
+    {
+      "name": "Tandoori Paneer",
+      "variant": "Medium",
+      "from": "paneer-pizza",
+      "to": "kooks-tandoori-paneer-medium"
+    },
+    {
+      "name": "Tandoori Paneer",
+      "variant": "Large",
+      "from": "paneer-pizza",
+      "to": "kooks-tandoori-paneer-large"
+    },
+    {
+      "name": "Butter Paneer",
+      "variant": "Regular",
+      "from": "paneer-pizza",
+      "to": "kooks-butter-paneer-regular"
+    },
+    {
+      "name": "Butter Paneer",
+      "variant": "Medium",
+      "from": "paneer-pizza",
+      "to": "kooks-butter-paneer-medium"
+    },
+    {
+      "name": "Butter Paneer",
+      "variant": "Large",
+      "from": "paneer-pizza",
+      "to": "kooks-butter-paneer-large"
+    },
+    {
+      "name": "Classic Veg",
+      "variant": "Regular",
+      "from": "veg-pizza",
+      "to": "kooks-classic-veg-regular"
+    },
+    {
+      "name": "Classic Veg",
+      "variant": "Medium",
+      "from": "veg-pizza",
+      "to": "kooks-classic-veg-medium"
+    },
+    {
+      "name": "Classic Veg",
+      "variant": "Large",
+      "from": "veg-pizza",
+      "to": "kooks-classic-veg-large"
+    },
+    {
+      "name": "Indian Peri Peri",
+      "variant": "Regular",
+      "from": "veg-pizza",
+      "to": "kooks-indian-peri-peri-regular"
+    },
+    {
+      "name": "Indian Peri Peri",
+      "variant": "Medium",
+      "from": "veg-pizza",
+      "to": "kooks-indian-peri-peri-medium"
+    },
+    {
+      "name": "Indian Peri Peri",
+      "variant": "Large",
+      "from": "veg-pizza",
+      "to": "kooks-indian-peri-peri-large"
+    },
+    {
+      "name": "Peri Peri",
+      "from": "chizza",
+      "to": "kooks-peri-peri"
+    },
+    {
+      "name": "Extra Toppings",
+      "from": "chizza",
+      "to": "kooks-extra-toppings"
+    },
+    {
+      "name": "Extra Cheese",
+      "from": "chizza",
+      "to": "kooks-extra-cheese"
+    },
+    {
+      "name": "Chicken Roll",
+      "from": "chicken-roll",
+      "to": "kooks-chicken-roll"
+    },
+    {
+      "name": "Tandoori Roll",
+      "from": "chicken-roll",
+      "to": "kooks-tandoori-roll"
+    },
+    {
+      "name": "Peri Peri Roll",
+      "from": "chicken-roll",
+      "to": "kooks-peri-peri-roll"
+    },
+    {
+      "name": "Hot & Spicy Roll",
+      "from": "chicken-roll",
+      "to": "kooks-hot-spicy-roll"
+    },
+    {
+      "name": "Chicken Kebab Roll",
+      "from": "chicken-roll",
+      "to": "kooks-chicken-kebab-roll"
+    },
+    {
+      "name": "Cheesy Crunch",
+      "from": "veg-roll",
+      "to": "kooks-cheesy-crunch"
+    },
+    {
+      "name": "Veg Hunger",
+      "from": "veg-burger",
+      "to": "kooks-veg-hunger"
+    },
+    {
+      "name": "Tandoori Zinger",
+      "from": "kfc-style-burger",
+      "to": "kooks-tandoori-zinger"
+    },
+    {
+      "name": "Krispy Potato",
+      "from": "veg-burger",
+      "to": "kooks-krispy-potato"
+    },
+    {
+      "name": "Chicken Hunger",
+      "from": "chicken-burger",
+      "to": "kooks-chicken-hunger"
+    },
+    {
+      "name": "Tandoori Zinger Chicken",
+      "from": "kfc-style-burger",
+      "to": "kooks-tandoori-zinger-chicken"
+    },
+    {
+      "name": "Special Chicken",
+      "from": "chicken-burger",
+      "to": "kooks-special-chicken"
+    },
+    {
+      "name": "Spicy Chicken",
+      "from": "chicken-burger",
+      "to": "kooks-spicy-chicken"
+    },
+    {
+      "name": "Krunchy Chicken Biryani",
+      "from": "chicken-biryani",
+      "to": "kooks-krunchy-chicken-biryani"
+    },
+    {
+      "name": "French Fries",
+      "variant": "Regular",
+      "from": "french-fries",
+      "to": "kooks-french-fries-regular"
+    },
+    {
+      "name": "French Fries",
+      "variant": "Medium",
+      "from": "french-fries",
+      "to": "kooks-french-fries-medium"
+    },
+    {
+      "name": "French Fries",
+      "variant": "Large",
+      "from": "french-fries",
+      "to": "kooks-french-fries-large"
+    },
+    {
+      "name": "Peri Peri French Fries",
+      "variant": "Regular",
+      "from": "piri-piri-fries",
+      "to": "kooks-peri-peri-french-fries-regular"
+    },
+    {
+      "name": "Peri Peri French Fries",
+      "variant": "Medium",
+      "from": "piri-piri-fries",
+      "to": "kooks-peri-peri-french-fries-medium"
+    },
+    {
+      "name": "Peri Peri French Fries",
+      "variant": "Large",
+      "from": "piri-piri-fries",
+      "to": "kooks-peri-peri-french-fries-large"
+    }
+  ]
+}

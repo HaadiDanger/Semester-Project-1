@@ -1,0 +1,1332 @@
+﻿[
+    {
+        "slide":  1,
+        "shape":  "Project heading",
+        "text":  "IUST Orbit",
+        "box_height_pt":  78.48,
+        "text_height_pt":  66,
+        "box_width_pt":  866.4,
+        "text_width_pt":  312,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 3",
+        "text":  "Department: DYOD",
+        "box_height_pt":  28.8,
+        "text_height_pt":  24,
+        "box_width_pt":  866.4,
+        "text_width_pt":  178.75,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 5",
+        "text":  "PROJECT TEAM",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  604.8,
+        "text_width_pt":  89.38,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 6",
+        "text":  "Mohammad Haadi",
+        "box_height_pt":  25.92,
+        "text_height_pt":  20.6,
+        "box_width_pt":  226.8,
+        "text_width_pt":  152,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 7",
+        "text":  "Roll No. 23",
+        "box_height_pt":  18,
+        "text_height_pt":  15,
+        "box_width_pt":  226.8,
+        "text_width_pt":  65.5,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 8",
+        "text":  "Asawira",
+        "box_height_pt":  25.92,
+        "text_height_pt":  20.6,
+        "box_width_pt":  118.8,
+        "text_width_pt":  69,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 9",
+        "text":  "Roll No. 14",
+        "box_height_pt":  18,
+        "text_height_pt":  15,
+        "box_width_pt":  118.8,
+        "text_width_pt":  65.5,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 10",
+        "text":  "Mohammad Dawar",
+        "box_height_pt":  25.92,
+        "text_height_pt":  20.6,
+        "box_width_pt":  223.2,
+        "text_width_pt":  157,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 11",
+        "text":  "Roll No. 20",
+        "box_height_pt":  18,
+        "text_height_pt":  15,
+        "box_width_pt":  223.2,
+        "text_width_pt":  65.5,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 13",
+        "text":  "MENTOR",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  187.2,
+        "text_width_pt":  50.75,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 14",
+        "text":  "Ms. Anam Iqball",
+        "box_height_pt":  25.92,
+        "text_height_pt":  20.6,
+        "box_width_pt":  189.36,
+        "text_width_pt":  133.01,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 15",
+        "text":  "2026",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  39.6,
+        "text_width_pt":  26.38,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Slide title",
+        "text":  "IUST Orbit homepage",
+        "box_height_pt":  54,
+        "text_height_pt":  39,
+        "box_width_pt":  866.4,
+        "text_width_pt":  348.63,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Text 3",
+        "text":  "Home interface  •  Local demo",
+        "box_height_pt":  18,
+        "text_height_pt":  15,
+        "box_width_pt":  866.4,
+        "text_width_pt":  171.75,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Text 5",
+        "text":  "IUST Orbit  /  Web project",
+        "box_height_pt":  14.4,
+        "text_height_pt":  12,
+        "box_width_pt":  756,
+        "text_width_pt":  119.63,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Text 6",
+        "text":  "2 / 9",
+        "box_height_pt":  18.72,
+        "text_height_pt":  13,
+        "box_width_pt":  39.6,
+        "text_width_pt":  24.25,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Slide title",
+        "text":  "Why we built it",
+        "box_height_pt":  54,
+        "text_height_pt":  39,
+        "box_width_pt":  572.4,
+        "text_width_pt":  242.88,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 3",
+        "text":  "PROBLEM STATEMENT",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  360,
+        "text_width_pt":  128.63,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 4",
+        "text":  "Useful campus information\rshould be easier to find.",
+        "box_height_pt":  73.44,
+        "text_height_pt":  65.99,
+        "box_width_pt":  557.28,
+        "text_width_pt":  344.75,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 5",
+        "text":  "01",
+        "box_height_pt":  25.92,
+        "text_height_pt":  21,
+        "box_width_pt":  33.12,
+        "text_width_pt":  25,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 6",
+        "text":  "Finding skills \u0026 student services",
+        "box_height_pt":  30.96,
+        "text_height_pt":  25,
+        "box_width_pt":  505.44,
+        "text_width_pt":  332.75,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 7",
+        "text":  "Word of mouth makes it hard to find the right person.",
+        "box_height_pt":  39.6,
+        "text_height_pt":  18.71,
+        "box_width_pt":  502.56,
+        "text_width_pt":  385.33,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 8",
+        "text":  "02",
+        "box_height_pt":  25.92,
+        "text_height_pt":  21,
+        "box_width_pt":  33.12,
+        "text_width_pt":  25,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 9",
+        "text":  "Making student work visible",
+        "box_height_pt":  30.96,
+        "text_height_pt":  25,
+        "box_width_pt":  505.44,
+        "text_width_pt":  286.13,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 10",
+        "text":  "Projects, interests and portfolios need a place beyond the classroom.",
+        "box_height_pt":  39.6,
+        "text_height_pt":  18.71,
+        "box_width_pt":  502.56,
+        "text_width_pt":  503.75,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 11",
+        "text":  "03",
+        "box_height_pt":  25.92,
+        "text_height_pt":  21,
+        "box_width_pt":  33.12,
+        "text_width_pt":  25,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 12",
+        "text":  "Choosing food on a budget",
+        "box_height_pt":  30.96,
+        "text_height_pt":  25,
+        "box_width_pt":  505.44,
+        "text_width_pt":  279.5,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 13",
+        "text":  "Menus and prices should be in one searchable place.",
+        "box_height_pt":  39.6,
+        "text_height_pt":  18.71,
+        "box_width_pt":  502.56,
+        "text_width_pt":  390.75,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 14",
+        "text":  "Our response: one searchable campus platform.",
+        "box_height_pt":  25.2,
+        "text_height_pt":  19.62,
+        "box_width_pt":  557.28,
+        "text_width_pt":  396.63,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 15",
+        "text":  "BUILD TOOLS",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  252,
+        "text_width_pt":  77.63,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 16",
+        "text":  "How we built it",
+        "box_height_pt":  37.44,
+        "text_height_pt":  28,
+        "box_width_pt":  264.96,
+        "text_width_pt":  174.25,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 17",
+        "text":  "React + Vite\rTailwind CSS + Framer Motion\rSupabase + PostgreSQL",
+        "box_height_pt":  74.88,
+        "text_height_pt":  69.76,
+        "box_width_pt":  255.6,
+        "text_width_pt":  227.55,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 19",
+        "text":  "AI SUPPORT (TEAM-REPORTED)",
+        "box_height_pt":  18,
+        "text_height_pt":  12.14,
+        "box_width_pt":  255.6,
+        "text_width_pt":  168.5,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 20",
+        "text":  "GPT 6.1  ·  Astra  ·  5.6\rCursor AI models\rGrok 4.6 (free)\rClaude Sonnet (free)\rGPT (free)",
+        "box_height_pt":  140.4,
+        "text_height_pt":  122.42,
+        "box_width_pt":  250.56,
+        "text_width_pt":  170.32,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 21",
+        "text":  "Used to assist development,\rnot integrated into the running app.",
+        "box_height_pt":  43.92,
+        "text_height_pt":  32.6,
+        "box_width_pt":  252,
+        "text_width_pt":  198.5,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 23",
+        "text":  "IUST Orbit  /  Web project",
+        "box_height_pt":  14.4,
+        "text_height_pt":  12,
+        "box_width_pt":  756,
+        "text_width_pt":  119.63,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 24",
+        "text":  "3 / 9",
+        "box_height_pt":  18.72,
+        "text_height_pt":  13,
+        "box_width_pt":  39.6,
+        "text_width_pt":  24.25,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Slide title",
+        "text":  "How the website works",
+        "box_height_pt":  54,
+        "text_height_pt":  39,
+        "box_width_pt":  865.44,
+        "text_width_pt":  366,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 2",
+        "text":  "A click becomes a request, a database query, and an updated screen.",
+        "box_height_pt":  32.4,
+        "text_height_pt":  22.44,
+        "box_width_pt":  865.44,
+        "text_width_pt":  608.11,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 3",
+        "text":  "01 / FRONTEND",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  255.6,
+        "text_width_pt":  85.63,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 4",
+        "text":  "React in the browser",
+        "box_height_pt":  48.96,
+        "text_height_pt":  28,
+        "box_width_pt":  259.2,
+        "text_width_pt":  226.5,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 6",
+        "text":  "JavaScript + JSX\rHTML + CSS",
+        "box_height_pt":  54.72,
+        "text_height_pt":  47.85,
+        "box_width_pt":  259.2,
+        "text_width_pt":  150.5,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 7",
+        "text":  "Components build the page.\rState updates the interface.\rCSS and Motion handle styling\rand animations.",
+        "box_height_pt":  90.72,
+        "text_height_pt":  82.32,
+        "box_width_pt":  255.6,
+        "text_width_pt":  219.63,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 8",
+        "text":  "02 / BACKEND",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  255.6,
+        "text_width_pt":  79.63,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 9",
+        "text":  "Supabase backend",
+        "box_height_pt":  48.96,
+        "text_height_pt":  28,
+        "box_width_pt":  259.2,
+        "text_width_pt":  203.63,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 11",
+        "text":  "APIs + SQL functions\rJavaScript / Deno functions",
+        "box_height_pt":  54.72,
+        "text_height_pt":  47.85,
+        "box_width_pt":  259.2,
+        "text_width_pt":  242,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 12",
+        "text":  "Auth checks who you are.\rSQL functions filter and validate.\rStorage holds uploads;\rEdge Functions process images.",
+        "box_height_pt":  90.72,
+        "text_height_pt":  82.32,
+        "box_width_pt":  255.6,
+        "text_width_pt":  232.75,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 13",
+        "text":  "03 / DATABASE",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  255.6,
+        "text_width_pt":  85.75,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 14",
+        "text":  "PostgreSQL database",
+        "box_height_pt":  48.96,
+        "text_height_pt":  28,
+        "box_width_pt":  259.2,
+        "text_width_pt":  234.13,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 16",
+        "text":  "SQL / PL/pgSQL\rPermanent, related tables",
+        "box_height_pt":  54.72,
+        "text_height_pt":  47.85,
+        "box_width_pt":  259.2,
+        "text_width_pt":  224,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 17",
+        "text":  "A database is organised storage.\rIt keeps profiles, skills, menus\rand prices after a page closes.\rIDs connect related records.",
+        "box_height_pt":  90.72,
+        "text_height_pt":  82.32,
+        "box_width_pt":  255.6,
+        "text_width_pt":  233.64,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 21",
+        "text":  "SEARCH EXAMPLE",
+        "box_height_pt":  18,
+        "text_height_pt":  12,
+        "box_width_pt":  129.6,
+        "text_width_pt":  99.5,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 22",
+        "text":  "Enter a skill → API request → SQL finds allowed matches → React shows cards",
+        "box_height_pt":  26.64,
+        "text_height_pt":  19,
+        "box_width_pt":  705.6,
+        "text_width_pt":  573.15,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 23",
+        "text":  "Profile workflow: sign in → save draft → eligibility \u0026 content review → publish with consent.",
+        "box_height_pt":  21.6,
+        "text_height_pt":  17,
+        "box_width_pt":  864.72,
+        "text_width_pt":  589.75,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 25",
+        "text":  "IUST Orbit  /  Web project",
+        "box_height_pt":  14.4,
+        "text_height_pt":  12,
+        "box_width_pt":  756,
+        "text_width_pt":  119.63,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 26",
+        "text":  "4 / 9",
+        "box_height_pt":  18.72,
+        "text_height_pt":  13,
+        "box_width_pt":  39.6,
+        "text_width_pt":  24.25,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Slide title",
+        "text":  "Discover the people around you",
+        "box_height_pt":  54,
+        "text_height_pt":  39,
+        "box_width_pt":  865.44,
+        "text_width_pt":  497.5,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 2",
+        "text":  "A campus directory built around skills, interests and shared work.",
+        "box_height_pt":  30.96,
+        "text_height_pt":  20.6,
+        "box_width_pt":  865.44,
+        "text_width_pt":  522.01,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 3",
+        "text":  "Search",
+        "box_height_pt":  36,
+        "text_height_pt":  28,
+        "box_width_pt":  217.44,
+        "text_width_pt":  77.75,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 4",
+        "text":  "Find a person, skill\ror category.",
+        "box_height_pt":  47.52,
+        "text_height_pt":  40.3,
+        "box_width_pt":  232.56,
+        "text_width_pt":  134.25,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 5",
+        "text":  "Filter",
+        "box_height_pt":  36,
+        "text_height_pt":  28,
+        "box_width_pt":  217.44,
+        "text_width_pt":  63.75,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 6",
+        "text":  "Narrow results by department,\rprogramme or member type.",
+        "box_height_pt":  47.52,
+        "text_height_pt":  40.3,
+        "box_width_pt":  232.56,
+        "text_width_pt":  213.13,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 7",
+        "text":  "Explore",
+        "box_height_pt":  36,
+        "text_height_pt":  28,
+        "box_width_pt":  217.44,
+        "text_width_pt":  88.63,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 8",
+        "text":  "See skills, shared portfolios\rand optional contact links.",
+        "box_height_pt":  47.52,
+        "text_height_pt":  40.3,
+        "box_width_pt":  232.56,
+        "text_width_pt":  194,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 10",
+        "text":  "Local demo: labelled sample profiles.",
+        "box_height_pt":  20.88,
+        "text_height_pt":  13,
+        "box_width_pt":  250.56,
+        "text_width_pt":  181,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 12",
+        "text":  "IUST Orbit  /  Web project",
+        "box_height_pt":  14.4,
+        "text_height_pt":  12,
+        "box_width_pt":  756,
+        "text_width_pt":  119.63,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 13",
+        "text":  "5 / 9",
+        "box_height_pt":  18.72,
+        "text_height_pt":  13,
+        "box_width_pt":  39.6,
+        "text_width_pt":  24.25,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Slide title",
+        "text":  "Browse the menu. Compare the price.",
+        "box_height_pt":  54,
+        "text_height_pt":  37,
+        "box_width_pt":  865.44,
+        "text_width_pt":  572.38,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 2",
+        "text":  "BREW AND BRINK + NESCAFÉ IUST  •  searchable menus and matching listed prices",
+        "box_height_pt":  31.68,
+        "text_height_pt":  19.65,
+        "box_width_pt":  865.44,
+        "text_width_pt":  663.12,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 3",
+        "text":  "CAFÉ MENU / NESCAFÉ IUST",
+        "box_height_pt":  18,
+        "text_height_pt":  12.21,
+        "box_width_pt":  420.48,
+        "text_width_pt":  155.38,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 4",
+        "text":  "PRICE COMPARISON / TWO CAFÉS",
+        "box_height_pt":  18,
+        "text_height_pt":  12.21,
+        "box_width_pt":  422.64,
+        "text_width_pt":  187.13,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 7",
+        "text":  "Search, sort \u0026 stay on budget.",
+        "box_height_pt":  37.44,
+        "text_height_pt":  26,
+        "box_width_pt":  421.2,
+        "text_width_pt":  293.88,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 8",
+        "text":  "Categories, quick budgets and prices in INR.",
+        "box_height_pt":  28.08,
+        "text_height_pt":  18.67,
+        "box_width_pt":  421.2,
+        "text_width_pt":  324.13,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 9",
+        "text":  "Cheese Fries: ₹150 vs ₹90",
+        "box_height_pt":  36,
+        "text_height_pt":  26,
+        "box_width_pt":  421.2,
+        "text_width_pt":  258.13,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 10",
+        "text":  "₹60 listed-price difference",
+        "box_height_pt":  28.8,
+        "text_height_pt":  25,
+        "box_width_pt":  421.2,
+        "text_width_pt":  264.75,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 11",
+        "text":  "Matched by name and size; portions and availability may differ. Food photos are illustrative.",
+        "box_height_pt":  17.28,
+        "text_height_pt":  13,
+        "box_width_pt":  866.88,
+        "text_width_pt":  457.5,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 13",
+        "text":  "IUST Orbit  /  Web project",
+        "box_height_pt":  14.4,
+        "text_height_pt":  12,
+        "box_width_pt":  756,
+        "text_width_pt":  119.63,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 14",
+        "text":  "6 / 9",
+        "box_height_pt":  18.72,
+        "text_height_pt":  13,
+        "box_width_pt":  39.6,
+        "text_width_pt":  24.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Slide title",
+        "text":  "Project timeline",
+        "box_height_pt":  54,
+        "text_height_pt":  37,
+        "box_width_pt":  866.4,
+        "text_width_pt":  247.38,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 2",
+        "text":  "Estimated activity days · 15 October–15 November 2026 · 32 calendar days",
+        "box_height_pt":  28.8,
+        "text_height_pt":  21,
+        "box_width_pt":  866.4,
+        "text_width_pt":  593.38,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 3",
+        "text":  "ACTIVITY",
+        "box_height_pt":  22.32,
+        "text_height_pt":  17.78,
+        "box_width_pt":  300.24,
+        "text_width_pt":  75,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 4",
+        "text":  "DAYS",
+        "box_height_pt":  22.32,
+        "text_height_pt":  17.78,
+        "box_width_pt":  44.64,
+        "text_width_pt":  46.08,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 5",
+        "text":  "OCTOBER",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  250.54,
+        "text_width_pt":  67.64,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 6",
+        "text":  "NOVEMBER",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  221.06,
+        "text_width_pt":  77.87,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 7",
+        "text":  "15 Oct",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  34.75,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 8",
+        "text":  "22 Oct",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  34.75,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 9",
+        "text":  "29 Oct",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  34.75,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 10",
+        "text":  "5 Nov",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  31.12,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 11",
+        "text":  "12 Nov",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  37.12,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 12",
+        "text":  "15 Nov",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  37.12,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 48",
+        "text":  "Understanding React",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  164.88,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 49",
+        "text":  "5",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 53",
+        "text":  "Understanding Supabase",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  197.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 54",
+        "text":  "4",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 58",
+        "text":  "Understanding SQL",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  154.5,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 59",
+        "text":  "3",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 63",
+        "text":  "Requirements \u0026 skill planning",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  229.13,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 64",
+        "text":  "2",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 68",
+        "text":  "Frontend (AI-assisted)",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  173.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 69",
+        "text":  "7",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 73",
+        "text":  "Backend \u0026 database",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  162.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 74",
+        "text":  "5",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 78",
+        "text":  "Café menus \u0026 comparison",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  205.5,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 79",
+        "text":  "2",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 83",
+        "text":  "Testing \u0026 responsive fixes",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  201.74,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 84",
+        "text":  "3",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 88",
+        "text":  "Presentation planning",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  169.75,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 89",
+        "text":  "1",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 93",
+        "text":  "Estimated, overlapping activities; 15 October is an assumed start—not a verified pitch date.",
+        "box_height_pt":  18,
+        "text_height_pt":  13.12,
+        "box_width_pt":  835.2,
+        "text_width_pt":  467.75,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 95",
+        "text":  "IUST Orbit  /  Web project",
+        "box_height_pt":  14.4,
+        "text_height_pt":  12,
+        "box_width_pt":  756,
+        "text_width_pt":  119.63,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 96",
+        "text":  "7 / 9",
+        "box_height_pt":  18.72,
+        "text_height_pt":  13,
+        "box_width_pt":  39.6,
+        "text_width_pt":  24.25,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Slide title",
+        "text":  "Learning, inspiration \u0026 next steps",
+        "box_height_pt":  54,
+        "text_height_pt":  37,
+        "box_width_pt":  865.44,
+        "text_width_pt":  517.88,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 2",
+        "text":  "WHAT WE LEARNED FROM",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  433.44,
+        "text_width_pt":  148.75,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 3",
+        "text":  "JavaScript variables — Bro Code",
+        "box_height_pt":  30.24,
+        "text_height_pt":  21.53,
+        "box_width_pt":  432,
+        "text_width_pt":  301.88,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 4",
+        "text":  "youtu.be/nbX0MIV7-Ek",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  432,
+        "text_width_pt":  137.5,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 5",
+        "text":  "React introduction — CodeWithHarry",
+        "box_height_pt":  30.24,
+        "text_height_pt":  21.53,
+        "box_width_pt":  432,
+        "text_width_pt":  338.09,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 6",
+        "text":  "youtu.be/-mJFZp84TIY",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  432,
+        "text_width_pt":  137,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 7",
+        "text":  "Supabase basics — Mikey Vibe Coding",
+        "box_height_pt":  30.24,
+        "text_height_pt":  21.53,
+        "box_width_pt":  432,
+        "text_width_pt":  354.66,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 8",
+        "text":  "youtu.be/hVrSGKGU24g",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  432,
+        "text_width_pt":  145.65,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 9",
+        "text":  "Static vs. dynamic websites — Verpex",
+        "box_height_pt":  30.24,
+        "text_height_pt":  21.53,
+        "box_width_pt":  432,
+        "text_width_pt":  345.72,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 10",
+        "text":  "youtu.be/qSz7SDCR9e4",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  432,
+        "text_width_pt":  145.38,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 12",
+        "text":  "DESIGN \u0026 MOTION",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  374.4,
+        "text_width_pt":  103.13,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 13",
+        "text":  "Kinfolk",
+        "box_height_pt":  30.96,
+        "text_height_pt":  26,
+        "box_width_pt":  370.8,
+        "text_width_pt":  77,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 14",
+        "text":  "Editorial typography and whitespace.",
+        "box_height_pt":  25.2,
+        "text_height_pt":  18.69,
+        "box_width_pt":  370.8,
+        "text_width_pt":  269.25,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 15",
+        "text":  "kinfolk.com",
+        "box_height_pt":  18.72,
+        "text_height_pt":  15,
+        "box_width_pt":  370.8,
+        "text_width_pt":  66.13,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 16",
+        "text":  "Studio Freight",
+        "box_height_pt":  30.96,
+        "text_height_pt":  26,
+        "box_width_pt":  370.8,
+        "text_width_pt":  145,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 17",
+        "text":  "Purposeful motion and visual direction.",
+        "box_height_pt":  25.2,
+        "text_height_pt":  18.69,
+        "box_width_pt":  370.8,
+        "text_width_pt":  282.75,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 18",
+        "text":  "studiofreight.com",
+        "box_height_pt":  18.72,
+        "text_height_pt":  15,
+        "box_width_pt":  370.8,
+        "text_width_pt":  99,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 19",
+        "text":  "NEXT STEPS",
+        "box_height_pt":  18,
+        "text_height_pt":  13,
+        "box_width_pt":  370.8,
+        "text_width_pt":  71.75,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 20",
+        "text":  "Genuine campus reference data.\rEmail delivery and public hosting.\rMore cafés from supplied menus.",
+        "box_height_pt":  65.52,
+        "text_height_pt":  61.35,
+        "box_width_pt":  370.8,
+        "text_width_pt":  238,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 22",
+        "text":  "IUST Orbit  /  Sources are clickable in PowerPoint",
+        "box_height_pt":  14.4,
+        "text_height_pt":  12,
+        "box_width_pt":  756,
+        "text_width_pt":  227.5,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 23",
+        "text":  "8 / 9",
+        "box_height_pt":  18.72,
+        "text_height_pt":  13,
+        "box_width_pt":  39.6,
+        "text_width_pt":  24.25,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Thank you",
+        "text":  "Thank you",
+        "box_height_pt":  108,
+        "text_height_pt":  67,
+        "box_width_pt":  866.4,
+        "text_width_pt":  275.75,
+        "overflow":  false
+    }
+]

@@ -12,6 +12,7 @@ test.beforeAll(async () => {
   const instanceId = (await backend.db.query("select instance_id from private.instance_config")).rows[0].instance_id
   await backend.db.exec(createCafeMenuImportSQL({ ...await loadCafeMenu(), instanceId }))
   await backend.db.exec(createCafePhotoUpdateSQL({ ...await loadCafePhotoUpdate("nescafe-hot-drink-cups"), instanceId }))
+  await backend.db.exec(createCafePhotoUpdateSQL({ ...await loadCafePhotoUpdate("nescafe-iust-storefront-cover"), instanceId }))
 })
 test.afterAll(async () => { await backend?.close() })
 test.beforeEach(async ({ context, page }) => {
@@ -40,7 +41,9 @@ for (const width of [360, 768, 1024, 1440, 1920]) {
       drinkPaths.push(await drink.locator("img").getAttribute("src"))
     }
     expect(new Set(drinkPaths).size).toBe(4)
-    await expect(page.locator(".cafe-cover > img")).toHaveAttribute("src", "/images/menu/takeaway-cappuccino.webp")
+    await expect(page.locator(".cafe-cover > img")).toHaveAttribute("src", "/images/nescafe-iust/storefront.webp")
+    await expect(page.locator(".cafe-cover > img")).toHaveAttribute("alt", /NESCAFE IUST.*storefront/)
+    await expect(page.locator(".cafe-cover figcaption")).toContainText("Café photograph")
     const mocha = page.getByRole("article", { name: "Cafe Mocha", exact: true })
     await mocha.locator("summary").click()
     await expect(mocha.locator(".menu-photo-credit a").first()).toHaveAttribute("href", "https://www.flickr.com/photos/lara604/3684264913/")

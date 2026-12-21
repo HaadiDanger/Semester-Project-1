@@ -1,0 +1,44 @@
+{
+  "team": [
+    {"name": "Mohammad Haadi", "roll_number": "23"},
+    {"name": "Asawira", "roll_number": "14"},
+    {"name": "Mohammad Dawar", "roll_number": "20"}
+  ],
+  "mentor": "Ms. Anam Iqball",
+  "department": "DYOD",
+  "cover_year": "2026",
+  "cover_source": "Names and mentor spelling from the team's earlier instructions; Ms., roll numbers in member order, and DYOD supplied during this revision. The existing year is moved to the bottom of the cover.",
+  "development_handover": {
+    "started": "October 2026",
+    "tools": ["Cursor AI", "Claude", "OpenCode (GPT 6.1)"],
+    "source": "The team stated that the project started in October and was moved from Cursor AI to Claude, then to this assistant. Exact handover dates and specific platform failures were not supplied."
+  },
+  "timeline": {
+    "start": "2026-10-15",
+    "end": "2026-11-15",
+    "estimated": true,
+    "start_date_assumed": true,
+    "pitch_date_confirmed": false,
+    "start_basis": "15 October is an assumed mid-October date; the team confirmed October, not an exact start or pitch date.",
+    "basis": "The team stated that work began in October. An assumed mid-October start, 15 October 2026, is used only for this estimated chart. First repository commit is dated 3 November 2026. End is yesterday relative to the 16 November request. The team requested guessed activity days; durations and placement are estimates, not a timesheet or a verified pitch-to-completion history. Activities overlap and no individual ownership is inferred.",
+    "recorded_milestones": [
+      {"date": "2026-11-03", "event": "Initial commit and architecture audit"},
+      {"date": "2026-11-06", "event": "Orbit platform and NESCAFE campus menu"},
+      {"date": "2026-11-07", "event": "Supplied student profile and portrait"},
+      {"date": "2026-11-10", "event": "Brew and Brink menu, email setup tooling, and published-menu comparison"},
+      {"date": "2026-11-12", "event": "Dark-theme refinement and drink photographs"},
+      {"date": "2026-11-13", "event": "Mobile optimization and read-only phone preview"}
+    ],
+    "activities": [
+      {"name": "Understanding React", "start": "2026-10-15", "days": 5},
+      {"name": "Understanding Supabase", "start": "2026-10-20", "days": 4},
+      {"name": "Understanding SQL", "start": "2026-10-24", "days": 3},
+      {"name": "Requirements & skill planning", "start": "2026-10-27", "days": 2},
+      {"name": "Frontend (AI-assisted)", "start": "2026-10-29", "days": 7},
+      {"name": "Backend & database", "start": "2026-11-05", "days": 5},
+      {"name": "Café menus & comparison", "start": "2026-11-09", "days": 2},
+      {"name": "Testing & responsive fixes", "start": "2026-11-11", "days": 3},
+      {"name": "Presentation planning", "start": "2026-11-15", "days": 1}
+    ]
+  }
+}

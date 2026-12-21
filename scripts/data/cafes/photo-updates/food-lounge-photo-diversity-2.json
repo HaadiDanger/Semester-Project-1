@@ -1,0 +1,98 @@
+{
+  "key": "food-lounge-photo-diversity-2",
+  "cafe_key": "food-lounge",
+  "cafe_name": "FOOD LOUNGE",
+  "reason": "User request: replace remaining repeated dish photographs across Food Lounge menu variants with distinct openly licensed photographs (quarter 3 of 4, part 2).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Classic Cheese",
+      "variant": "Small",
+      "from": "cheese-pizza",
+      "to": "food-lounge-classic-cheese-small"
+    },
+    {
+      "name": "Classic Cheese",
+      "variant": "Medium",
+      "from": "cheese-pizza",
+      "to": "food-lounge-classic-cheese-medium"
+    },
+    {
+      "name": "Classic Cheese",
+      "variant": "Large",
+      "from": "cheese-pizza",
+      "to": "food-lounge-classic-cheese-large"
+    },
+    {
+      "name": "Fresh Veggie",
+      "variant": "Medium",
+      "from": "veg-pizza",
+      "to": "food-lounge-fresh-veggie-medium"
+    },
+    {
+      "name": "Fresh Veggie",
+      "variant": "Large",
+      "from": "veg-pizza",
+      "to": "food-lounge-fresh-veggie-large"
+    },
+    {
+      "name": "Mix Veg",
+      "variant": "Small",
+      "from": "veg-pizza",
+      "to": "food-lounge-mix-veg-small"
+    },
+    {
+      "name": "Mix Veg",
+      "variant": "Medium",
+      "from": "veg-pizza",
+      "to": "food-lounge-mix-veg-medium"
+    },
+    {
+      "name": "Mix Veg",
+      "variant": "Large",
+      "from": "veg-pizza",
+      "to": "food-lounge-mix-veg-large"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Small",
+      "from": "chicken-pizza",
+      "to": "food-lounge-chicken-tikka-small"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "food-lounge-chicken-tikka-medium"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "food-lounge-chicken-tikka-large"
+    },
+    {
+      "name": "Chicken Blast",
+      "variant": "Small",
+      "from": "chicken-pizza",
+      "to": "food-lounge-chicken-blast-small"
+    },
+    {
+      "name": "Chicken Blast",
+      "variant": "Medium",
+      "from": "chicken-pizza",
+      "to": "food-lounge-chicken-blast-medium"
+    },
+    {
+      "name": "Chicken Blast",
+      "variant": "Large",
+      "from": "chicken-pizza",
+      "to": "food-lounge-chicken-blast-large"
+    },
+    {
+      "name": "Free Peri Peri Fries",
+      "from": "piri-piri-fries",
+      "to": "food-lounge-free-peri-peri-fries"
+    }
+  ]
+}

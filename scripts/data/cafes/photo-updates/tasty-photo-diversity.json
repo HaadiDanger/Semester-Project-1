@@ -1,0 +1,131 @@
+{
+  "key": "tasty-photo-diversity",
+  "cafe_key": "tasty-delights",
+  "cafe_name": "TASTY DELIGHTS",
+  "reason": "User request: replace repeated dish photographs and non-disposable drink cup photographs across Tasty Delights menu variants with distinct openly licensed photographs (quarter 4 of 4).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Scoop Cup",
+      "from": "ice-cream-cup",
+      "to": "tasty-scoop-cup"
+    },
+    {
+      "name": "Mango Shake",
+      "from": "mango-shake",
+      "to": "tasty-mango-shake"
+    },
+    {
+      "name": "Strawberry Shake",
+      "from": "strawberry-shake",
+      "to": "tasty-strawberry-shake"
+    },
+    {
+      "name": "Chocolate Shake",
+      "from": "chocolate-shake",
+      "to": "tasty-chocolate-shake"
+    },
+    {
+      "name": "Oreo Shake",
+      "from": "oreo-shake",
+      "to": "tasty-oreo-shake"
+    },
+    {
+      "name": "Banana Shake",
+      "from": "banana-shake",
+      "to": "tasty-banana-shake"
+    },
+    {
+      "name": "Cold Coffee",
+      "from": "cold-coffee",
+      "to": "tasty-cold-coffee"
+    },
+    {
+      "name": "Cold Choco Shake",
+      "from": "cold-chocolate",
+      "to": "tasty-cold-choco-shake"
+    },
+    {
+      "name": "Coffee",
+      "variant": "Large",
+      "from": "takeaway-coffee",
+      "to": "tasty-coffee-large"
+    },
+    {
+      "name": "Coffee",
+      "variant": "Small",
+      "from": "takeaway-coffee",
+      "to": "tasty-coffee-small"
+    },
+    {
+      "name": "Chai",
+      "from": "tea",
+      "to": "tasty-chai"
+    },
+    {
+      "name": "Lemon Tea",
+      "from": "takeaway-lemon-tea",
+      "to": "tasty-lemon-tea"
+    },
+    {
+      "name": "Hot Chocolate",
+      "from": "hot-chocolate",
+      "to": "tasty-hot-chocolate"
+    },
+    {
+      "name": "Hazelnut with Ice Cream",
+      "from": "brownie-ice-cream",
+      "to": "tasty-hazelnut-with-ice-cream"
+    },
+    {
+      "name": "Oreo with Ice Cream",
+      "from": "brownie-ice-cream",
+      "to": "tasty-oreo-with-ice-cream"
+    },
+    {
+      "name": "Biscoff with Ice Cream",
+      "from": "lotus-biscoff",
+      "to": "tasty-biscoff-with-ice-cream"
+    },
+    {
+      "name": "Biscoff",
+      "from": "lotus-biscoff",
+      "to": "tasty-biscoff"
+    },
+    {
+      "name": "Red Velvet with Ice Cream",
+      "from": "red-velvet-cake",
+      "to": "tasty-red-velvet-with-ice-cream"
+    },
+    {
+      "name": "Red Velvet",
+      "from": "red-velvet-cake",
+      "to": "tasty-red-velvet"
+    },
+    {
+      "name": "Chicken Sandwich",
+      "from": "chicken-sandwich",
+      "to": "tasty-chicken-sandwich"
+    },
+    {
+      "name": "Samosa",
+      "from": "samosa",
+      "to": "tasty-samosa"
+    },
+    {
+      "name": "Veg Momos",
+      "from": "veg-momos",
+      "to": "tasty-veg-momos"
+    },
+    {
+      "name": "Non-Veg Momos (10 pieces)",
+      "from": "chicken-momos",
+      "to": "tasty-non-veg-momos-10-pieces"
+    },
+    {
+      "name": "Cake Lava",
+      "from": "choco-lava-cake",
+      "to": "tasty-cake-lava"
+    }
+  ]
+}

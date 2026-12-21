@@ -1,0 +1,321 @@
+{
+  "key": "wasturwan",
+  "name": "WASTURWAN CAFE",
+  "subtitle": "Breakfast, shakes & lunch counter",
+  "location": "IUST Awantipora, Kashmir",
+  "description": "Wasturwan Cafe at IUST Awantipora serves breakfast, shakes and lunch, with Kashmiri Wazwan available on order.",
+  "cover_photo_key": "breakfast-platter",
+  "currency": "INR",
+  "source": {
+    "kind": "photograph",
+    "label": "User-supplied menu-board photograph — WASTURWAN CAFE, IUST AWANTIPORA",
+    "received_on": "2026-12-21",
+    "observed_on": null,
+    "photo_sha256": "9618c4fceaf901fc587f0fcab29e34699d75130c4d388ea916ac0db052ba8630",
+    "note": "Transcribed from the supplied WASTURWAN CAFE menu-board photograph. Handwritten corrections and additions are recorded as fixed prices with public notes; the handwritten Chicken Kanti prices are flagged for verification. Effective date, hours and availability were not supplied. 'Kashmiri Wazwan on order available' is noted in the café description."
+  },
+  "sections": [
+    {
+      "name": "BREAK FAST",
+      "items": [
+        {
+          "name": "Chai",
+          "price": 15,
+          "public_note": "Printed price was whited out; ₹15 was handwritten.",
+          "photo_key": "masala-chai"
+        },
+        {
+          "name": "Samosa",
+          "price": 15,
+          "public_note": "Printed price was whited out; ₹15 was handwritten.",
+          "photo_key": "samosa"
+        },
+        {
+          "name": "Biscuit",
+          "price": 10,
+          "photo_key": null
+        },
+        {
+          "name": "Plain Bread",
+          "price": 10,
+          "photo_key": null
+        },
+        {
+          "name": "Tawa Roti",
+          "price": 10,
+          "photo_key": "roti"
+        },
+        {
+          "name": "Butter Toast",
+          "price": 20,
+          "photo_key": "butter-toast"
+        },
+        {
+          "name": "Lemon Tea",
+          "price": 20,
+          "photo_key": "takeaway-lemon-tea"
+        },
+        {
+          "name": "Coffee",
+          "variant": "Small",
+          "price": 30,
+          "photo_key": "takeaway-coffee"
+        },
+        {
+          "name": "Coffee",
+          "variant": "Big",
+          "price": 50,
+          "public_note": "'SMALL' and 'BIG 50' were handwritten around the printed Coffee Rs.30 line (Small ₹30, Big ₹50).",
+          "photo_key": "takeaway-coffee"
+        },
+        {
+          "name": "Black Coffee",
+          "price": 20,
+          "photo_key": "takeaway-black-coffee"
+        },
+        {
+          "name": "Aloo Paratha",
+          "price": 50,
+          "photo_key": "aloo-paratha"
+        },
+        {
+          "name": "Bread Omlate",
+          "price": 40,
+          "photo_key": "omelette"
+        },
+        {
+          "name": "Chola Puri",
+          "price": 60,
+          "photo_key": "chole-bhature"
+        },
+        {
+          "name": "Lassi",
+          "price": 30,
+          "photo_key": "lassi"
+        },
+        {
+          "name": "Chicken Patty",
+          "price": 40,
+          "photo_key": "chicken-pattie"
+        },
+        {
+          "name": "Mutton Patty",
+          "price": 50,
+          "photo_key": null
+        }
+      ]
+    },
+    {
+      "name": "SHAKES",
+      "items": [
+        {
+          "name": "Mango Shake",
+          "price": 90,
+          "public_note": "Handwritten: with ice cream +₹10.",
+          "photo_key": "mango-shake"
+        },
+        {
+          "name": "Strawberry Shake",
+          "price": 90,
+          "public_note": "Handwritten: with ice cream +₹10.",
+          "photo_key": "strawberry-shake"
+        },
+        {
+          "name": "Chocolate Shake",
+          "price": 90,
+          "public_note": "Handwritten: with ice cream +₹10.",
+          "photo_key": "chocolate-shake"
+        },
+        {
+          "name": "Green Apple",
+          "price": 90,
+          "photo_key": "green-apple-mojito"
+        },
+        {
+          "name": "Virgin Mojito",
+          "price": 90,
+          "photo_key": "virgin-mojito"
+        },
+        {
+          "name": "Fresh Lemon Soda",
+          "price": 90,
+          "photo_key": "fresh-lime-soda"
+        },
+        {
+          "name": "Cold Coffee",
+          "price": 90,
+          "photo_key": "cold-coffee"
+        },
+        {
+          "name": "Strawberry Mojito",
+          "price": 90,
+          "public_note": "Handwritten addition at the bottom of the menu board.",
+          "photo_key": "strawberry-mojito"
+        }
+      ]
+    },
+    {
+      "name": "LUNCH",
+      "items": [
+        {
+          "name": "Chicken Kanti",
+          "variant": "Full",
+          "price": 249,
+          "needs_verification": true,
+          "public_note": "Handwritten Full price over the whited-out print; read as ₹249 — confirm at the counter.",
+          "photo_key": null
+        },
+        {
+          "name": "Chicken Kanti",
+          "variant": "Half",
+          "price": 149,
+          "needs_verification": true,
+          "public_note": "Handwritten Half price over the whited-out print; read as ₹149 — confirm at the counter.",
+          "photo_key": null
+        },
+        {
+          "name": "Chicken 65",
+          "price": 130,
+          "photo_key": "chicken-popcorn"
+        },
+        {
+          "name": "Chilly Chicken",
+          "price": 250,
+          "photo_key": "chilli-chicken"
+        },
+        {
+          "name": "Garlic Chicken",
+          "price": 250,
+          "photo_key": "chicken-curry"
+        },
+        {
+          "name": "Chicken Noodles",
+          "price": 90,
+          "photo_key": "chicken-chowmein"
+        },
+        {
+          "name": "Honey Chilli Potato",
+          "price": 150,
+          "photo_key": "chilli-potato"
+        },
+        {
+          "name": "Chicken Fried Rice",
+          "price": 130,
+          "public_note": "Printed line read 'Fried Rice' with the amount whited out; 'CHICKEN' and ₹130 were handwritten.",
+          "photo_key": "chicken-fried-rice"
+        },
+        {
+          "name": "Chicken Biryani",
+          "price": 160,
+          "public_note": "Printed line read 'Biryani' with the amount whited out; 'chicken' and ₹160 were handwritten.",
+          "photo_key": "chicken-biryani"
+        },
+        {
+          "name": "Veg Fried Rice",
+          "price": 80,
+          "photo_key": "veg-fried-rice"
+        },
+        {
+          "name": "Veg Biryani",
+          "price": 70,
+          "photo_key": "veg-biryani"
+        },
+        {
+          "name": "Fish Fry",
+          "price": 100,
+          "photo_key": "fish-fry"
+        },
+        {
+          "name": "Fried Chicken",
+          "price": 100,
+          "photo_key": "fried-chicken"
+        },
+        {
+          "name": "Chicken Roll",
+          "variant": "Full",
+          "price": 180,
+          "public_note": "Handwritten ₹180 replaces the printed ₹120 for Full; Half remains ₹90.",
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Chicken Roll",
+          "variant": "Half",
+          "price": 90,
+          "photo_key": "chicken-roll"
+        },
+        {
+          "name": "Chicken Sandwich",
+          "price": 70,
+          "photo_key": "chicken-sandwich"
+        },
+        {
+          "name": "Veg Sandwich",
+          "price": 45,
+          "photo_key": "veg-sandwich"
+        },
+        {
+          "name": "Fries",
+          "variant": "Full",
+          "price": 110,
+          "public_note": "Handwritten ₹110 replaces the whited-out printed Full price; Half is ₹60.",
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "Fries",
+          "variant": "Half",
+          "price": 60,
+          "photo_key": "french-fries"
+        },
+        {
+          "name": "Peri Peri Fries",
+          "price": 100,
+          "photo_key": "piri-piri-fries"
+        },
+        {
+          "name": "Momos",
+          "variant": "Fried",
+          "price": 120,
+          "photo_key": "fried-momos"
+        },
+        {
+          "name": "Momos",
+          "variant": "Steam",
+          "price": 100,
+          "photo_key": "momos-platter"
+        },
+        {
+          "name": "Kabab Kanti",
+          "price": 180,
+          "photo_key": "seekh-kebab"
+        },
+        {
+          "name": "Salad",
+          "price": 30,
+          "public_note": "Handwritten ₹30 replaces the crossed-out printed ₹40.",
+          "photo_key": "green-salad"
+        },
+        {
+          "name": "Mutton Kanti",
+          "variant": "Full",
+          "price": 270,
+          "photo_key": null
+        },
+        {
+          "name": "Matar Mushroom With Rice",
+          "price": 130,
+          "photo_key": "food-lounge-mutter-mushroom"
+        },
+        {
+          "name": "Rajma With Rice",
+          "price": 90,
+          "photo_key": "dal-rice"
+        },
+        {
+          "name": "Mixed Veg. With Rice",
+          "price": 90,
+          "photo_key": "mix-veg"
+        }
+      ]
+    }
+  ]
+}

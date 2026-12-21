@@ -1,0 +1,11 @@
+{
+  "key": "nescafe-iust-storefront-cover",
+  "cafe_key": "nescafe-iust",
+  "cafe_name": "NESCAFÉ IUST",
+  "reason": "User request of 21 December 2026: replace the illustrative cover with the supplied NESCAFE IUST storefront photograph (IMG_0701.JPG.jpeg).",
+  "cover": {
+    "from": "takeaway-cappuccino",
+    "to": "nescafe-iust-storefront"
+  },
+  "items": []
+}

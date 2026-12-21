@@ -1,0 +1,253 @@
+{
+  "key": "food-lounge-photo-diversity-1",
+  "cafe_key": "food-lounge",
+  "cafe_name": "FOOD LOUNGE",
+  "reason": "User request: replace repeated dish photographs across Food Lounge menu variants with distinct openly licensed photographs (quarter 2 of 4, part 1).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Gilafi Kabab",
+      "from": "seekh-kebab",
+      "to": "food-lounge-gilafi-kabab"
+    },
+    {
+      "name": "Plain Naan",
+      "from": "plain-naan",
+      "to": "food-lounge-plain-naan"
+    },
+    {
+      "name": "Butter Naan",
+      "from": "butter-naan",
+      "to": "food-lounge-butter-naan"
+    },
+    {
+      "name": "Plain Rice",
+      "from": "steamed-rice",
+      "to": "food-lounge-plain-rice"
+    },
+    {
+      "name": "Zeera Rice",
+      "from": "jeera-rice",
+      "to": "food-lounge-zeera-rice"
+    },
+    {
+      "name": "Afghani Chicken",
+      "variant": "Full",
+      "from": "afghani-chicken",
+      "to": "food-lounge-afghani-chicken-full"
+    },
+    {
+      "name": "Tandoori Chicken",
+      "variant": "Half",
+      "from": "tandoori-chicken",
+      "to": "food-lounge-tandoori-chicken-half"
+    },
+    {
+      "name": "Tandoori Chicken",
+      "variant": "Full",
+      "from": "tandoori-chicken",
+      "to": "food-lounge-tandoori-chicken-full"
+    },
+    {
+      "name": "Butter Chicken",
+      "variant": "Half",
+      "from": "butter-chicken",
+      "to": "food-lounge-butter-chicken-half"
+    },
+    {
+      "name": "Butter Chicken",
+      "variant": "Full",
+      "from": "butter-chicken",
+      "to": "food-lounge-butter-chicken-full"
+    },
+    {
+      "name": "Butter Chicken (Boneless)",
+      "variant": "Half",
+      "from": "butter-chicken",
+      "to": "food-lounge-butter-chicken-boneless-half"
+    },
+    {
+      "name": "Butter Chicken (Boneless)",
+      "variant": "Full",
+      "from": "butter-chicken",
+      "to": "food-lounge-butter-chicken-boneless-full"
+    },
+    {
+      "name": "Raara Chicken",
+      "variant": "Half",
+      "from": "chicken-curry",
+      "to": "food-lounge-raara-chicken-half"
+    },
+    {
+      "name": "Raara Chicken",
+      "variant": "Full",
+      "from": "chicken-curry",
+      "to": "food-lounge-raara-chicken-full"
+    },
+    {
+      "name": "Masala Chicken",
+      "variant": "Half",
+      "from": "chicken-curry",
+      "to": "food-lounge-masala-chicken-half"
+    },
+    {
+      "name": "Masala Chicken",
+      "variant": "Full",
+      "from": "chicken-curry",
+      "to": "food-lounge-masala-chicken-full"
+    },
+    {
+      "name": "Lahori Chicken",
+      "variant": "Half",
+      "from": "chicken-curry",
+      "to": "food-lounge-lahori-chicken-half"
+    },
+    {
+      "name": "Lahori Chicken",
+      "variant": "Full",
+      "from": "chicken-curry",
+      "to": "food-lounge-lahori-chicken-full"
+    },
+    {
+      "name": "Handi Chicken",
+      "variant": "Half",
+      "from": "chicken-korma",
+      "to": "food-lounge-handi-chicken-half"
+    },
+    {
+      "name": "Handi Chicken",
+      "variant": "Full",
+      "from": "chicken-korma",
+      "to": "food-lounge-handi-chicken-full"
+    },
+    {
+      "name": "Chilli Chicken",
+      "variant": "Half",
+      "from": "chilli-chicken",
+      "to": "food-lounge-chilli-chicken-half"
+    },
+    {
+      "name": "Chilli Chicken",
+      "variant": "Full",
+      "from": "chilli-chicken",
+      "to": "food-lounge-chilli-chicken-full"
+    },
+    {
+      "name": "Kadai Chicken",
+      "variant": "Half",
+      "from": "chicken-korma",
+      "to": "food-lounge-kadai-chicken-half"
+    },
+    {
+      "name": "Kadai Chicken",
+      "variant": "Full",
+      "from": "chicken-korma",
+      "to": "food-lounge-kadai-chicken-full"
+    },
+    {
+      "name": "Mutter Mushroom",
+      "from": "mushroom-masala",
+      "to": "food-lounge-mutter-mushroom"
+    },
+    {
+      "name": "Paneer Butter Masala",
+      "from": "paneer-butter-masala",
+      "to": "food-lounge-paneer-butter-masala"
+    },
+    {
+      "name": "Tomato Paneer",
+      "from": "tomato-paneer",
+      "to": "food-lounge-tomato-paneer"
+    },
+    {
+      "name": "Mushroom Masala",
+      "from": "mushroom-masala",
+      "to": "food-lounge-mushroom-masala"
+    },
+    {
+      "name": "Hot & Sour Soup",
+      "from": "hot-and-sour-soup",
+      "to": "food-lounge-hot-sour-soup"
+    },
+    {
+      "name": "Chicken Hot & Sour Soup",
+      "from": "hot-and-sour-soup",
+      "to": "food-lounge-chicken-hot-sour-soup"
+    },
+    {
+      "name": "Steamed Momos",
+      "from": "momos-platter",
+      "to": "food-lounge-steamed-momos"
+    },
+    {
+      "name": "Fried Momos",
+      "from": "fried-momos",
+      "to": "food-lounge-fried-momos"
+    },
+    {
+      "name": "Veg Chowmein",
+      "from": "veg-chowmein",
+      "to": "food-lounge-veg-chowmein"
+    },
+    {
+      "name": "Chicken Chowmein",
+      "from": "chicken-chowmein",
+      "to": "food-lounge-chicken-chowmein"
+    },
+    {
+      "name": "Red Sauce Pasta",
+      "from": "tomato-pasta",
+      "to": "food-lounge-red-sauce-pasta"
+    },
+    {
+      "name": "Chicken White Sauce",
+      "from": "white-sauce-pasta",
+      "to": "food-lounge-chicken-white-sauce"
+    },
+    {
+      "name": "Chicken Strips",
+      "from": "chicken-strips",
+      "to": "food-lounge-chicken-strips"
+    },
+    {
+      "name": "Schezwan Chicken Lollipop",
+      "from": "chicken-lollipop",
+      "to": "food-lounge-schezwan-chicken-lollipop"
+    },
+    {
+      "name": "Salted Fries",
+      "from": "french-fries",
+      "to": "food-lounge-salted-fries"
+    },
+    {
+      "name": "Peri Peri Fries",
+      "from": "piri-piri-fries",
+      "to": "food-lounge-peri-peri-fries"
+    },
+    {
+      "name": "Cheese Fries",
+      "from": "cheese-fries",
+      "to": "food-lounge-cheese-fries"
+    },
+    {
+      "name": "Honey Chilli Potato",
+      "from": "chilli-potato",
+      "to": "food-lounge-honey-chilli-potato"
+    },
+    {
+      "name": "Chicken Cheese",
+      "from": "chicken-sandwich",
+      "to": "food-lounge-chicken-cheese"
+    },
+    {
+      "name": "Veg Sandwiches",
+      "from": "veg-sandwich",
+      "to": "food-lounge-veg-sandwiches"
+    },
+    {
+      "name": "Chicken Sandwiches (Plain / Grilled)",
+      "from": "chicken-sandwich",
+      "to": "food-lounge-chicken-sandwiches-plain-grilled"
+    }
+  ]
+}

@@ -1,0 +1,1232 @@
+﻿[
+    {
+        "slide":  1,
+        "shape":  "Project title",
+        "text":  "IUST Orbit",
+        "box_height_pt":  78.48,
+        "text_height_pt":  66,
+        "box_width_pt":  866.4,
+        "text_width_pt":  312,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 4",
+        "text":  "Mohammad Haadi  |  Roll No. 23",
+        "box_height_pt":  27.36,
+        "text_height_pt":  24,
+        "box_width_pt":  772.8,
+        "text_width_pt":  295.13,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 5",
+        "text":  "Asawira  |  Roll No. 14",
+        "box_height_pt":  27.36,
+        "text_height_pt":  24,
+        "box_width_pt":  772.8,
+        "text_width_pt":  203,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 6",
+        "text":  "Mohammad Dawar  |  Roll No. 20",
+        "box_height_pt":  27.36,
+        "text_height_pt":  24,
+        "box_width_pt":  772.8,
+        "text_width_pt":  300.63,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 7",
+        "text":  "Mentor: Ms. Anam Iqball",
+        "box_height_pt":  28.08,
+        "text_height_pt":  20.6,
+        "box_width_pt":  772.8,
+        "text_width_pt":  199.01,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 8",
+        "text":  "Department: DYOD",
+        "box_height_pt":  26.64,
+        "text_height_pt":  19.62,
+        "box_width_pt":  772.8,
+        "text_width_pt":  152.38,
+        "overflow":  false
+    },
+    {
+        "slide":  1,
+        "shape":  "Text 9",
+        "text":  "2026",
+        "box_height_pt":  16.56,
+        "text_height_pt":  14,
+        "box_width_pt":  866.4,
+        "text_width_pt":  29.87,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Slide heading",
+        "text":  "WHY WE BUILT IT",
+        "box_height_pt":  56.16,
+        "text_height_pt":  37,
+        "box_width_pt":  866.4,
+        "text_width_pt":  289.25,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Text 3",
+        "text":  "Finding skilled students relies on asking around.",
+        "box_height_pt":  62.64,
+        "text_height_pt":  28.95,
+        "box_width_pt":  770.4,
+        "text_width_pt":  538.75,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Text 5",
+        "text":  "Student portfolios are scattered.",
+        "box_height_pt":  62.64,
+        "text_height_pt":  28.95,
+        "box_width_pt":  770.4,
+        "text_width_pt":  361.5,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Text 7",
+        "text":  "Café prices are difficult to compare in one place.",
+        "box_height_pt":  62.64,
+        "text_height_pt":  28.95,
+        "box_width_pt":  770.4,
+        "text_width_pt":  541.55,
+        "overflow":  false
+    },
+    {
+        "slide":  2,
+        "shape":  "Text 8",
+        "text":  "2 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Slide heading",
+        "text":  "HOW WE BUILT IT",
+        "box_height_pt":  56.16,
+        "text_height_pt":  37,
+        "box_width_pt":  403.2,
+        "text_width_pt":  293.38,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 3",
+        "text":  "WEBSITE TOOLS",
+        "box_height_pt":  25.2,
+        "text_height_pt":  19,
+        "box_width_pt":  381.6,
+        "text_width_pt":  136.59,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 4",
+        "text":  "AI ASSISTANCE",
+        "box_height_pt":  25.2,
+        "text_height_pt":  19,
+        "box_width_pt":  381.6,
+        "text_width_pt":  125.97,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 5",
+        "text":  "React + Vite",
+        "box_height_pt":  47.52,
+        "text_height_pt":  26.24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  131.71,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 6",
+        "text":  "Tailwind CSS + Framer Motion",
+        "box_height_pt":  47.52,
+        "text_height_pt":  26.24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  317.08,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 7",
+        "text":  "Supabase + PostgreSQL",
+        "box_height_pt":  47.52,
+        "text_height_pt":  26.24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  261,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 8",
+        "text":  "GPT 6.1 · Astra · 5.6",
+        "box_height_pt":  31.68,
+        "text_height_pt":  24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  188.04,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 9",
+        "text":  "Cursor AI models",
+        "box_height_pt":  31.68,
+        "text_height_pt":  24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  158.77,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 10",
+        "text":  "Grok 4.6 (free)",
+        "box_height_pt":  31.68,
+        "text_height_pt":  24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  135.13,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 11",
+        "text":  "Claude Sonnet (free)",
+        "box_height_pt":  31.68,
+        "text_height_pt":  24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  191,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 12",
+        "text":  "GPT (free)",
+        "box_height_pt":  31.68,
+        "text_height_pt":  24,
+        "box_width_pt":  383.76,
+        "text_width_pt":  99.39,
+        "overflow":  false
+    },
+    {
+        "slide":  3,
+        "shape":  "Text 13",
+        "text":  "3 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Slide heading",
+        "text":  "HOW THE WEBSITE WORKS (METHODOLOGY)",
+        "box_height_pt":  56.16,
+        "text_height_pt":  33,
+        "box_width_pt":  866.4,
+        "text_width_pt":  658.75,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 3",
+        "text":  "FRONTEND",
+        "box_height_pt":  25.92,
+        "text_height_pt":  20,
+        "box_width_pt":  231.12,
+        "text_width_pt":  99.13,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 4",
+        "text":  "React",
+        "box_height_pt":  39.6,
+        "text_height_pt":  29,
+        "box_width_pt":  231.12,
+        "text_width_pt":  68.25,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 5",
+        "text":  "JavaScript + JSX\rHTML + CSS",
+        "box_height_pt":  59.04,
+        "text_height_pt":  51.69,
+        "box_width_pt":  231.12,
+        "text_width_pt":  154.38,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 7",
+        "text":  "BACKEND",
+        "box_height_pt":  25.92,
+        "text_height_pt":  20,
+        "box_width_pt":  231.12,
+        "text_width_pt":  89.63,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 8",
+        "text":  "Supabase",
+        "box_height_pt":  39.6,
+        "text_height_pt":  29,
+        "box_width_pt":  231.12,
+        "text_width_pt":  110.75,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 9",
+        "text":  "APIs + Edge Functions\rJavaScript / Deno",
+        "box_height_pt":  59.04,
+        "text_height_pt":  51.69,
+        "box_width_pt":  231.12,
+        "text_width_pt":  204.25,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 11",
+        "text":  "DATABASE",
+        "box_height_pt":  25.92,
+        "text_height_pt":  20,
+        "box_width_pt":  231.12,
+        "text_width_pt":  96.61,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 12",
+        "text":  "PostgreSQL",
+        "box_height_pt":  39.6,
+        "text_height_pt":  29,
+        "box_width_pt":  231.12,
+        "text_width_pt":  137,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 13",
+        "text":  "SQL / PL/pgSQL",
+        "box_height_pt":  59.04,
+        "text_height_pt":  24.69,
+        "box_width_pt":  231.12,
+        "text_width_pt":  149.78,
+        "overflow":  false
+    },
+    {
+        "slide":  4,
+        "shape":  "Text 16",
+        "text":  "4 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Slide heading",
+        "text":  "SEARCH WORKFLOW",
+        "box_height_pt":  56.16,
+        "text_height_pt":  37,
+        "box_width_pt":  866.4,
+        "text_width_pt":  338.5,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 2",
+        "text":  "Example: Programming",
+        "box_height_pt":  30.24,
+        "text_height_pt":  25,
+        "box_width_pt":  866.4,
+        "text_width_pt":  224.88,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 4",
+        "text":  "1",
+        "box_height_pt":  25.92,
+        "text_height_pt":  25,
+        "box_width_pt":  163.44,
+        "text_width_pt":  17.5,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 5",
+        "text":  "Enter a skill",
+        "box_height_pt":  37.44,
+        "text_height_pt":  25,
+        "box_width_pt":  169.2,
+        "text_width_pt":  123.75,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 6",
+        "text":  "Browser",
+        "box_height_pt":  23.04,
+        "text_height_pt":  19,
+        "box_width_pt":  169.2,
+        "text_width_pt":  63.13,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 8",
+        "text":  "2",
+        "box_height_pt":  25.92,
+        "text_height_pt":  25,
+        "box_width_pt":  163.44,
+        "text_width_pt":  17.5,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 9",
+        "text":  "API request",
+        "box_height_pt":  37.44,
+        "text_height_pt":  25,
+        "box_width_pt":  169.2,
+        "text_width_pt":  122.5,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 10",
+        "text":  "Supabase",
+        "box_height_pt":  23.04,
+        "text_height_pt":  19,
+        "box_width_pt":  169.2,
+        "text_width_pt":  76.37,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 12",
+        "text":  "3",
+        "box_height_pt":  25.92,
+        "text_height_pt":  25,
+        "box_width_pt":  163.44,
+        "text_width_pt":  17.5,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 13",
+        "text":  "Find matches",
+        "box_height_pt":  37.44,
+        "text_height_pt":  25,
+        "box_width_pt":  169.2,
+        "text_width_pt":  141.25,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 14",
+        "text":  "PostgreSQL",
+        "box_height_pt":  23.04,
+        "text_height_pt":  19,
+        "box_width_pt":  169.2,
+        "text_width_pt":  91.63,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 16",
+        "text":  "4",
+        "box_height_pt":  25.92,
+        "text_height_pt":  25,
+        "box_width_pt":  163.44,
+        "text_width_pt":  17.5,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 17",
+        "text":  "Show profiles",
+        "box_height_pt":  37.44,
+        "text_height_pt":  25,
+        "box_width_pt":  169.2,
+        "text_width_pt":  143.75,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 18",
+        "text":  "React",
+        "box_height_pt":  23.04,
+        "text_height_pt":  19,
+        "box_width_pt":  169.2,
+        "text_width_pt":  46.25,
+        "overflow":  false
+    },
+    {
+        "slide":  5,
+        "shape":  "Text 22",
+        "text":  "5 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Slide heading",
+        "text":  "CAMPUS DIRECTORY: SEARCH, FILTER, EXPLORE",
+        "box_height_pt":  56.16,
+        "text_height_pt":  32,
+        "box_width_pt":  866.4,
+        "text_width_pt":  681,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Figure 1 caption",
+        "text":  "Figure 1: Screenshot of the Discover page.",
+        "box_height_pt":  22.32,
+        "text_height_pt":  15.94,
+        "box_width_pt":  844.8,
+        "text_width_pt":  269.13,
+        "overflow":  false
+    },
+    {
+        "slide":  6,
+        "shape":  "Text 4",
+        "text":  "6 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Slide heading",
+        "text":  "CAMPUS CAFÉ MENU",
+        "box_height_pt":  56.16,
+        "text_height_pt":  37,
+        "box_width_pt":  866.4,
+        "text_width_pt":  337.88,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Figure 2 caption",
+        "text":  "Figure 2: Café Menu, NESCAFÉ IUST.",
+        "box_height_pt":  22.32,
+        "text_height_pt":  15.94,
+        "box_width_pt":  844.8,
+        "text_width_pt":  243.07,
+        "overflow":  false
+    },
+    {
+        "slide":  7,
+        "shape":  "Text 4",
+        "text":  "7 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Slide heading",
+        "text":  "CAFÉ PRICE COMPARISON",
+        "box_height_pt":  56.16,
+        "text_height_pt":  37,
+        "box_width_pt":  866.4,
+        "text_width_pt":  417.5,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Figure 3 caption",
+        "text":  "Figure 3: Price Comparison, Two Cafés.",
+        "box_height_pt":  22.32,
+        "text_height_pt":  15.94,
+        "box_width_pt":  844.8,
+        "text_width_pt":  251.1,
+        "overflow":  false
+    },
+    {
+        "slide":  8,
+        "shape":  "Text 4",
+        "text":  "8 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Slide heading",
+        "text":  "PROBLEMS FACED",
+        "box_height_pt":  56.16,
+        "text_height_pt":  37,
+        "box_width_pt":  866.4,
+        "text_width_pt":  296.13,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 2",
+        "text":  "Started in October",
+        "box_height_pt":  30.24,
+        "text_height_pt":  25,
+        "box_width_pt":  866.4,
+        "text_width_pt":  176.13,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 4",
+        "text":  "CURSOR AI",
+        "box_height_pt":  36,
+        "text_height_pt":  27,
+        "box_width_pt":  235.44,
+        "text_width_pt":  134.65,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 5",
+        "text":  "Initial development",
+        "box_height_pt":  25.2,
+        "text_height_pt":  19,
+        "box_width_pt":  235.44,
+        "text_width_pt":  137.75,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 7",
+        "text":  "CLAUDE",
+        "box_height_pt":  36,
+        "text_height_pt":  27,
+        "box_width_pt":  235.44,
+        "text_width_pt":  102.25,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 8",
+        "text":  "Continued development",
+        "box_height_pt":  25.2,
+        "text_height_pt":  19,
+        "box_width_pt":  235.44,
+        "text_width_pt":  173.25,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 10",
+        "text":  "OPENCODE",
+        "box_height_pt":  36,
+        "text_height_pt":  27,
+        "box_width_pt":  235.44,
+        "text_width_pt":  138.13,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 11",
+        "text":  "GPT 6.1",
+        "box_height_pt":  25.2,
+        "text_height_pt":  19,
+        "box_width_pt":  235.44,
+        "text_width_pt":  63.84,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 14",
+        "text":  "Project handover across tools",
+        "box_height_pt":  32.4,
+        "text_height_pt":  25.26,
+        "box_width_pt":  828,
+        "text_width_pt":  296.25,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 15",
+        "text":  "Reviewing earlier code before continuing",
+        "box_height_pt":  32.4,
+        "text_height_pt":  25.26,
+        "box_width_pt":  828,
+        "text_width_pt":  404,
+        "overflow":  false
+    },
+    {
+        "slide":  9,
+        "shape":  "Text 16",
+        "text":  "9 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  29.13,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Slide heading",
+        "text":  "PROJECT TIMELINE (GANTT CHART)",
+        "box_height_pt":  56.16,
+        "text_height_pt":  35,
+        "box_width_pt":  866.4,
+        "text_width_pt":  541.5,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 2",
+        "text":  "Estimated activity days · 15 October–15 November 2026 · 32 calendar days",
+        "box_height_pt":  28.8,
+        "text_height_pt":  21,
+        "box_width_pt":  866.4,
+        "text_width_pt":  593.38,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 3",
+        "text":  "ACTIVITY",
+        "box_height_pt":  22.32,
+        "text_height_pt":  17.78,
+        "box_width_pt":  300.24,
+        "text_width_pt":  75,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 4",
+        "text":  "DAYS",
+        "box_height_pt":  22.32,
+        "text_height_pt":  17.78,
+        "box_width_pt":  44.64,
+        "text_width_pt":  46.08,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 5",
+        "text":  "OCTOBER",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  250.54,
+        "text_width_pt":  67.64,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 6",
+        "text":  "NOVEMBER",
+        "box_height_pt":  20.16,
+        "text_height_pt":  14.96,
+        "box_width_pt":  221.06,
+        "text_width_pt":  77.87,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 7",
+        "text":  "15 Oct",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  34.75,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 8",
+        "text":  "22 Oct",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  34.75,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 9",
+        "text":  "29 Oct",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  34.75,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 10",
+        "text":  "5 Nov",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  31.12,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 11",
+        "text":  "12 Nov",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  37.12,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 12",
+        "text":  "15 Nov",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12.21,
+        "box_width_pt":  50.4,
+        "text_width_pt":  37.12,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 48",
+        "text":  "Understanding React",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  164.88,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 49",
+        "text":  "5",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 53",
+        "text":  "Understanding Supabase",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  197.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 54",
+        "text":  "4",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 58",
+        "text":  "Understanding SQL",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  154.5,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 59",
+        "text":  "3",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 63",
+        "text":  "Requirements \u0026 skill planning",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  229.13,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 64",
+        "text":  "2",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 68",
+        "text":  "Frontend (AI-assisted)",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  173.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 69",
+        "text":  "7",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 73",
+        "text":  "Backend \u0026 database",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  162.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 74",
+        "text":  "5",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 78",
+        "text":  "Café menus \u0026 comparison",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  205.5,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 79",
+        "text":  "2",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 83",
+        "text":  "Testing \u0026 responsive fixes",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  201.74,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 84",
+        "text":  "3",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 88",
+        "text":  "Presentation planning",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  300.96,
+        "text_width_pt":  169.75,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 89",
+        "text":  "1",
+        "box_height_pt":  24.48,
+        "text_height_pt":  20,
+        "box_width_pt":  44.64,
+        "text_width_pt":  14.25,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 93",
+        "text":  "Estimated, overlapping activities; 15 October is an assumed start—not a verified pitch date.",
+        "box_height_pt":  19.44,
+        "text_height_pt":  13.12,
+        "box_width_pt":  835.2,
+        "text_width_pt":  467.75,
+        "overflow":  false
+    },
+    {
+        "slide":  10,
+        "shape":  "Text 94",
+        "text":  "10 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  35,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Slide heading",
+        "text":  "REFERENCES",
+        "box_height_pt":  56.16,
+        "text_height_pt":  37,
+        "box_width_pt":  866.4,
+        "text_width_pt":  218.38,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 2",
+        "text":  "1.",
+        "box_height_pt":  26.64,
+        "text_height_pt":  21.58,
+        "box_width_pt":  29.52,
+        "text_width_pt":  21.13,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 3",
+        "text":  "YouTube — Bro Code",
+        "box_height_pt":  27.36,
+        "text_height_pt":  21.58,
+        "box_width_pt":  354.24,
+        "text_width_pt":  190.18,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 4",
+        "text":  "https://youtu.be/nbX0MIV7-Ek",
+        "box_height_pt":  25.2,
+        "text_height_pt":  21,
+        "box_width_pt":  446.4,
+        "text_width_pt":  237.63,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 5",
+        "text":  "2.",
+        "box_height_pt":  26.64,
+        "text_height_pt":  21.58,
+        "box_width_pt":  29.52,
+        "text_width_pt":  21.13,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 6",
+        "text":  "YouTube — Mikey Vibe Coding",
+        "box_height_pt":  27.36,
+        "text_height_pt":  21.58,
+        "box_width_pt":  354.24,
+        "text_width_pt":  268.21,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 7",
+        "text":  "https://youtu.be/hVrSGKGU24g",
+        "box_height_pt":  25.2,
+        "text_height_pt":  21,
+        "box_width_pt":  446.4,
+        "text_width_pt":  248.6,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 8",
+        "text":  "3.",
+        "box_height_pt":  26.64,
+        "text_height_pt":  21.58,
+        "box_width_pt":  29.52,
+        "text_width_pt":  21.13,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 9",
+        "text":  "YouTube — Verpex",
+        "box_height_pt":  27.36,
+        "text_height_pt":  21.58,
+        "box_width_pt":  354.24,
+        "text_width_pt":  169,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 10",
+        "text":  "https://youtu.be/qSz7SDCR9e4",
+        "box_height_pt":  25.2,
+        "text_height_pt":  21,
+        "box_width_pt":  446.4,
+        "text_width_pt":  248.25,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 11",
+        "text":  "4.",
+        "box_height_pt":  26.64,
+        "text_height_pt":  21.58,
+        "box_width_pt":  29.52,
+        "text_width_pt":  21.13,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 12",
+        "text":  "YouTube — CodeWithHarry",
+        "box_height_pt":  27.36,
+        "text_height_pt":  21.58,
+        "box_width_pt":  354.24,
+        "text_width_pt":  239.93,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 13",
+        "text":  "https://youtu.be/-mJFZp84TIY",
+        "box_height_pt":  25.2,
+        "text_height_pt":  21,
+        "box_width_pt":  446.4,
+        "text_width_pt":  236.88,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 14",
+        "text":  "5.",
+        "box_height_pt":  26.64,
+        "text_height_pt":  21.58,
+        "box_width_pt":  29.52,
+        "text_width_pt":  21.13,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 15",
+        "text":  "Kinfolk",
+        "box_height_pt":  27.36,
+        "text_height_pt":  21.58,
+        "box_width_pt":  354.24,
+        "text_width_pt":  62.38,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 16",
+        "text":  "https://www.kinfolk.com/",
+        "box_height_pt":  25.2,
+        "text_height_pt":  21,
+        "box_width_pt":  446.4,
+        "text_width_pt":  191.79,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 17",
+        "text":  "6.",
+        "box_height_pt":  26.64,
+        "text_height_pt":  21.58,
+        "box_width_pt":  29.52,
+        "text_width_pt":  21.13,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 18",
+        "text":  "Studio Freight",
+        "box_height_pt":  27.36,
+        "text_height_pt":  21.58,
+        "box_width_pt":  354.24,
+        "text_width_pt":  123.88,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 19",
+        "text":  "https://studiofreight.com/",
+        "box_height_pt":  25.2,
+        "text_height_pt":  21,
+        "box_width_pt":  446.4,
+        "text_width_pt":  195.88,
+        "overflow":  false
+    },
+    {
+        "slide":  11,
+        "shape":  "Text 20",
+        "text":  "11 / 12",
+        "box_height_pt":  16.56,
+        "text_height_pt":  12,
+        "box_width_pt":  46.8,
+        "text_width_pt":  35,
+        "overflow":  false
+    },
+    {
+        "slide":  12,
+        "shape":  "Thank you",
+        "text":  "Thank you",
+        "box_height_pt":  108,
+        "text_height_pt":  67,
+        "box_width_pt":  866.4,
+        "text_width_pt":  275.75,
+        "overflow":  false
+    }
+]

@@ -1,0 +1,254 @@
+{
+  "key": "grub-tub-photo-diversity",
+  "cafe_key": "grub-tub",
+  "cafe_name": "GRUB TUB",
+  "reason": "User request: replace repeated dish photographs and non-disposable drink cup photographs across Grub Tub menu variants with distinct openly licensed photographs (quarter 3 of 4).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Double Beef Smash Burger",
+      "from": "double-burger",
+      "to": "grub-tub-double-beef-smash-burger"
+    },
+    {
+      "name": "Smoked Beef Burger",
+      "from": "beef-burger",
+      "to": "grub-tub-smoked-beef-burger"
+    },
+    {
+      "name": "Double Chicken Smash Burger",
+      "from": "double-burger",
+      "to": "grub-tub-double-chicken-smash-burger"
+    },
+    {
+      "name": "Smoked Chicken Smash Burger",
+      "from": "chicken-burger",
+      "to": "grub-tub-smoked-chicken-smash-burger"
+    },
+    {
+      "name": "Alfredo White Sauce Pasta (Chicken)",
+      "from": "alfredo-pasta",
+      "to": "grub-tub-alfredo-white-sauce-pasta-chicken"
+    },
+    {
+      "name": "Chef Special Alfredo Pasta",
+      "from": "alfredo-pasta",
+      "to": "grub-tub-chef-special-alfredo-pasta"
+    },
+    {
+      "name": "Simple Fries",
+      "from": "french-fries",
+      "to": "grub-tub-simple-fries"
+    },
+    {
+      "name": "Peri Peri Fries",
+      "from": "piri-piri-fries",
+      "to": "grub-tub-peri-peri-fries"
+    },
+    {
+      "name": "Hyderabadi Dum Biryani",
+      "variant": "Half",
+      "from": "chicken-biryani",
+      "to": "grub-tub-hyderabadi-dum-biryani-half"
+    },
+    {
+      "name": "Hyderabadi Dum Biryani",
+      "variant": "Full",
+      "from": "chicken-biryani",
+      "to": "grub-tub-hyderabadi-dum-biryani-full"
+    },
+    {
+      "name": "Butter Chicken",
+      "from": "butter-chicken",
+      "to": "grub-tub-butter-chicken"
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "from": "chicken-fried-rice",
+      "to": "grub-tub-chicken-fried-rice"
+    },
+    {
+      "name": "Schezwan Fried Rice",
+      "from": "schezwan-rice",
+      "to": "grub-tub-schezwan-fried-rice"
+    },
+    {
+      "name": "Chicken Hakka Noodles",
+      "from": "chicken-chowmein",
+      "to": "grub-tub-chicken-hakka-noodles"
+    },
+    {
+      "name": "Veg Hakka Noodles",
+      "from": "veg-chowmein",
+      "to": "grub-tub-veg-hakka-noodles"
+    },
+    {
+      "name": "Steam Momos",
+      "variant": "Half",
+      "from": "momos-platter",
+      "to": "grub-tub-steam-momos-half"
+    },
+    {
+      "name": "Steam Momos",
+      "variant": "Full",
+      "from": "momos-platter",
+      "to": "grub-tub-steam-momos-full"
+    },
+    {
+      "name": "Afghani Momos",
+      "variant": "Full",
+      "from": "afghani-momos",
+      "to": "grub-tub-afghani-momos-full"
+    },
+    {
+      "name": "Pan Fried Momos",
+      "variant": "Full",
+      "from": "pan-fried-momos",
+      "to": "grub-tub-pan-fried-momos-full"
+    },
+    {
+      "name": "Cheesy Momos",
+      "variant": "Full",
+      "from": "cheesy-momos",
+      "to": "grub-tub-cheesy-momos-full"
+    },
+    {
+      "name": "Grilled Sandwich",
+      "from": "grilled-cheese-sandwich",
+      "to": "grub-tub-grilled-sandwich"
+    },
+    {
+      "name": "Tandoori Chicken",
+      "variant": "Half",
+      "from": "tandoori-chicken",
+      "to": "grub-tub-tandoori-chicken-half"
+    },
+    {
+      "name": "Tandoori Chicken",
+      "variant": "Full",
+      "from": "tandoori-chicken",
+      "to": "grub-tub-tandoori-chicken-full"
+    },
+    {
+      "name": "Special Tandoori Chicken",
+      "variant": "Half",
+      "from": "tandoori-chicken",
+      "to": "grub-tub-special-tandoori-chicken-half"
+    },
+    {
+      "name": "Special Tandoori Chicken",
+      "variant": "Full",
+      "from": "tandoori-chicken",
+      "to": "grub-tub-special-tandoori-chicken-full"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Half",
+      "from": "chicken-tikka",
+      "to": "grub-tub-chicken-tikka-half"
+    },
+    {
+      "name": "Chicken Tikka",
+      "variant": "Full",
+      "from": "chicken-tikka",
+      "to": "grub-tub-chicken-tikka-full"
+    },
+    {
+      "name": "Malai Tikka",
+      "variant": "Half",
+      "from": "malai-tikka",
+      "to": "grub-tub-malai-tikka-half"
+    },
+    {
+      "name": "Malai Tikka",
+      "variant": "Full",
+      "from": "malai-tikka",
+      "to": "grub-tub-malai-tikka-full"
+    },
+    {
+      "name": "Afghani Chicken",
+      "from": "afghani-chicken",
+      "to": "grub-tub-afghani-chicken"
+    },
+    {
+      "name": "Espresso",
+      "from": "espresso",
+      "to": "grub-tub-espresso"
+    },
+    {
+      "name": "Americano",
+      "from": "americano",
+      "to": "grub-tub-americano"
+    },
+    {
+      "name": "Cappuccino",
+      "from": "cappuccino",
+      "to": "grub-tub-cappuccino"
+    },
+    {
+      "name": "Latte",
+      "from": "cafe-latte",
+      "to": "grub-tub-latte"
+    },
+    {
+      "name": "Classic Cold Coffee",
+      "from": "cold-coffee",
+      "to": "grub-tub-classic-cold-coffee"
+    },
+    {
+      "name": "Mango Shake",
+      "from": "mango-shake",
+      "to": "grub-tub-mango-shake"
+    },
+    {
+      "name": "Choco Shake",
+      "from": "chocolate-shake",
+      "to": "grub-tub-choco-shake"
+    },
+    {
+      "name": "Virgin Mojito",
+      "from": "virgin-mojito",
+      "to": "grub-tub-virgin-mojito"
+    },
+    {
+      "name": "Green Apple Mojito",
+      "from": "green-apple-mojito",
+      "to": "grub-tub-green-apple-mojito"
+    },
+    {
+      "name": "Watermelon Mojito",
+      "from": "watermelon-mojito",
+      "to": "grub-tub-watermelon-mojito"
+    },
+    {
+      "name": "Peach Iced Tea",
+      "from": "peach-iced-tea",
+      "to": "grub-tub-peach-iced-tea"
+    },
+    {
+      "name": "Hazelnut Waffle",
+      "from": "chocolate-waffle",
+      "to": "grub-tub-hazelnut-waffle"
+    },
+    {
+      "name": "Cookie & Cream Waffle",
+      "from": "chocolate-waffle",
+      "to": "grub-tub-cookie-cream-waffle"
+    },
+    {
+      "name": "Nutella Waffle",
+      "from": "chocolate-waffle",
+      "to": "grub-tub-nutella-waffle"
+    },
+    {
+      "name": "Biscoff Waffle",
+      "from": "waffle",
+      "to": "grub-tub-biscoff-waffle"
+    },
+    {
+      "name": "Add Ice Cream",
+      "from": "vanilla-ice-cream",
+      "to": "grub-tub-add-ice-cream"
+    }
+  ]
+}

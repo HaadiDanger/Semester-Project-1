@@ -1,0 +1,171 @@
+{
+  "key": "nunkun-photo-diversity",
+  "cafe_key": "nunkun-canteen",
+  "cafe_name": "NUNKUN CANTEEN",
+  "reason": "User request: replace repeated dish photographs and non-disposable drink cup photographs across Nunkun Canteen menu variants with distinct openly licensed photographs (quarter 4 of 4).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Non-Veg Thali – Mutton 1 pc of 70g or Chicken 100g + Rice 200g + Dahi + Salad / Pickle / Chutney",
+      "from": "non-veg-thali",
+      "to": "nunkun-non-veg-thali-mutton-1-pc-of-70g-or-chicken-100g-rice-200g-dahi-s"
+    },
+    {
+      "name": "Vegetable Biryani (200g cooked mutton)",
+      "from": "veg-biryani",
+      "to": "nunkun-vegetable-biryani-200g-cooked-mutton"
+    },
+    {
+      "name": "Chicken Biryani (250g with one piece of chicken)",
+      "from": "chicken-biryani",
+      "to": "nunkun-chicken-biryani-250g-with-one-piece-of-chicken"
+    },
+    {
+      "name": "Tandoori Chicken",
+      "variant": "Full",
+      "from": "tandoori-chicken",
+      "to": "nunkun-tandoori-chicken-full"
+    },
+    {
+      "name": "Tandoori Chicken",
+      "variant": "Half",
+      "from": "tandoori-chicken",
+      "to": "nunkun-tandoori-chicken-half"
+    },
+    {
+      "name": "Seekh Kabab (150g mutton)",
+      "from": "seekh-kebab",
+      "to": "nunkun-seekh-kabab-150g-mutton"
+    },
+    {
+      "name": "Chicken Roll (75g)",
+      "from": "chicken-roll",
+      "to": "nunkun-chicken-roll-75g"
+    },
+    {
+      "name": "Stuffed / Aloo Paratha with Chutni or Dahi",
+      "from": "aloo-paratha",
+      "to": "nunkun-stuffed-aloo-paratha-with-chutni-or-dahi"
+    },
+    {
+      "name": "Omelet (1 egg) with 2 slices",
+      "from": "omelette",
+      "to": "nunkun-omelet-1-egg-with-2-slices"
+    },
+    {
+      "name": "Omelet (2 eggs) with 2 slices",
+      "from": "omelette",
+      "to": "nunkun-omelet-2-eggs-with-2-slices"
+    },
+    {
+      "name": "Fruit / Plain Cake per Cake (5 pieces)",
+      "from": "cake-slices",
+      "to": "nunkun-fruit-plain-cake-per-cake-5-pieces"
+    },
+    {
+      "name": "Naan Plain",
+      "from": "plain-naan",
+      "to": "nunkun-naan-plain"
+    },
+    {
+      "name": "Butter Naan",
+      "from": "butter-naan",
+      "to": "nunkun-butter-naan"
+    },
+    {
+      "name": "Burger Veg",
+      "from": "veg-burger",
+      "to": "nunkun-burger-veg"
+    },
+    {
+      "name": "Chapati (75g)",
+      "from": "roti",
+      "to": "nunkun-chapati-75g"
+    },
+    {
+      "name": "Kashmiri Roti",
+      "from": "roti",
+      "to": "nunkun-kashmiri-roti"
+    },
+    {
+      "name": "French Fries (150g)",
+      "from": "french-fries",
+      "to": "nunkun-french-fries-150g"
+    },
+    {
+      "name": "Vegetable Salad (200g)",
+      "from": "green-salad",
+      "to": "nunkun-vegetable-salad-200g"
+    },
+    {
+      "name": "Maggi Plain (Rs. 10 packet)",
+      "from": "plain-maggi",
+      "to": "nunkun-maggi-plain-rs-10-packet"
+    },
+    {
+      "name": "Chicken Sandwich",
+      "from": "chicken-sandwich",
+      "to": "nunkun-chicken-sandwich"
+    },
+    {
+      "name": "Pasta",
+      "from": "masala-pasta",
+      "to": "nunkun-pasta"
+    },
+    {
+      "name": "Veg Sandwich",
+      "from": "veg-sandwich",
+      "to": "nunkun-veg-sandwich"
+    },
+    {
+      "name": "Lipton Tea (150ml)",
+      "from": "takeaway-tea",
+      "to": "nunkun-lipton-tea-150ml"
+    },
+    {
+      "name": "Namkeen Tea",
+      "from": "tea",
+      "to": "nunkun-namkeen-tea"
+    },
+    {
+      "name": "Coffee (125ml)",
+      "from": "takeaway-coffee",
+      "to": "nunkun-coffee-125ml"
+    },
+    {
+      "name": "Green Tea (125ml)",
+      "from": "green-tea",
+      "to": "nunkun-green-tea-125ml"
+    },
+    {
+      "name": "Iced Tea (250ml)",
+      "from": "iced-tea-lemon",
+      "to": "nunkun-iced-tea-250ml"
+    },
+    {
+      "name": "Kehwa (125ml) with Sheermal",
+      "from": "kahwa",
+      "to": "nunkun-kehwa-125ml-with-sheermal"
+    },
+    {
+      "name": "Cold Coffee (250ml)",
+      "from": "cold-coffee",
+      "to": "nunkun-cold-coffee-250ml"
+    },
+    {
+      "name": "Banana / Mango Shake (250ml) / Chocolate",
+      "from": "banana-shake",
+      "to": "nunkun-banana-mango-shake-250ml-chocolate"
+    },
+    {
+      "name": "Fresh Lemon Juice (250ml), sugar / salted",
+      "from": "fresh-lime-soda",
+      "to": "nunkun-fresh-lemon-juice-250ml-sugar-salted"
+    },
+    {
+      "name": "Lemon Tea (125ml)",
+      "from": "takeaway-lemon-tea",
+      "to": "nunkun-lemon-tea-125ml"
+    }
+  ]
+}

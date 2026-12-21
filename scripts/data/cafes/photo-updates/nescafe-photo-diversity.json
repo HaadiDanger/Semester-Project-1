@@ -1,0 +1,84 @@
+{
+  "key": "nescafe-photo-diversity",
+  "cafe_key": "nescafe-iust",
+  "cafe_name": "NESCAFÉ IUST",
+  "reason": "User request: replace repeated dish photographs and non-disposable drink cup photographs across NESCAF? IUST menu variants with distinct openly licensed photographs (quarter 4 of 4).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Chicken Burger",
+      "from": "chicken-burger",
+      "to": "nescafe-chicken-burger"
+    },
+    {
+      "name": "Veg. Burger",
+      "from": "veg-burger",
+      "to": "nescafe-veg-burger"
+    },
+    {
+      "name": "Veg. Sandwich",
+      "from": "veg-sandwich",
+      "to": "nescafe-veg-sandwich"
+    },
+    {
+      "name": "Chicken Sandwich",
+      "from": "chicken-sandwich",
+      "to": "nescafe-chicken-sandwich"
+    },
+    {
+      "name": "Chicken Popcorn",
+      "from": "chicken-popcorn",
+      "to": "nescafe-chicken-popcorn"
+    },
+    {
+      "name": "Veg. Momos",
+      "from": "veg-momos",
+      "to": "nescafe-veg-momos"
+    },
+    {
+      "name": "Piri Piri Fries",
+      "from": "piri-piri-fries",
+      "to": "nescafe-piri-piri-fries"
+    },
+    {
+      "name": "Cheese Fries",
+      "from": "cheese-fries",
+      "to": "nescafe-cheese-fries"
+    },
+    {
+      "name": "K.F.C Style Burger",
+      "from": "kfc-style-burger",
+      "to": "nescafe-k-f-c-style-burger"
+    },
+    {
+      "name": "Cold Coffee",
+      "from": "cold-coffee",
+      "to": "nescafe-cold-coffee"
+    },
+    {
+      "name": "Iced Tea Lemon",
+      "from": "iced-tea-lemon",
+      "to": "nescafe-iced-tea-lemon"
+    },
+    {
+      "name": "Cafe Latte",
+      "from": "takeaway-latte",
+      "to": "nescafe-cafe-latte"
+    },
+    {
+      "name": "Tea",
+      "from": "tea",
+      "to": "nescafe-tea"
+    },
+    {
+      "name": "Plain Maggi",
+      "from": "plain-maggi",
+      "to": "nescafe-plain-maggi"
+    },
+    {
+      "name": "Tomato Pasta",
+      "from": "tomato-pasta",
+      "to": "nescafe-tomato-pasta"
+    }
+  ]
+}

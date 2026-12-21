@@ -98,6 +98,52 @@ test("completed photo updates and original imports are idempotent and preserve l
   } finally { await db.close() }
 })
 
+test("a cover-less photo update updates every duplicate listing atomically and rejects partially stale duplicates", async () => {
+  const db = await createDatabase()
+  try {
+    const instanceId = await identity(db)
+    const kooks = await loadCafeMenu("kooks-pizzeria")
+    await apply(db, createCafeMenuImportSQL({ ...kooks, instanceId }))
+    const before = await snapshot(db)
+    const photo = data.photos.find(item => item.key === "takeaway-mocha")
+    const update = { key: "test-no-cover-duplicates", cafe_key: "kooks-pizzeria", cafe_name: "KOOKS PIZZERIA",
+      reason: "Test duplicate listing updates without a cover change.", cover: null,
+      items: [{ name: "Double Cheese", from: "double-burger", to: "takeaway-mocha" }] }
+    const sql = createCafePhotoUpdateSQL({ update, photos: [photo], instanceId })
+    await apply(db, sql)
+    const after = await snapshot(db)
+    const cafe = before["public.canteens"].find(row => row.key === "kooks pizzeria")
+    assert.equal(after["public.canteens"].find(row => row.id === cafe.id).menu_cover_photo_key, cafe.menu_cover_photo_key)
+    let changed = 0
+    for (const row of after["private.canteen_menu_entries"]) {
+      const previous = before["private.canteen_menu_entries"].find(item => item.offering_id === row.offering_id)
+      const offering = before["public.canteen_offerings"].find(item => item.id === row.offering_id)
+      const item = before["public.menu_items"].find(item => item.id === offering.menu_item_id)
+      if (item.name === "Double Cheese") {
+        changed++
+        assert.deepEqual(row, { ...previous, photo_key: "takeaway-mocha", version: previous.version + 1, updated_at: row.updated_at })
+      } else assert.deepEqual(row, previous)
+    }
+    assert.equal(changed, 2)
+    const receipt = after["private.admin_audit_log"].find(row => row.action === "menu.photos.update" && row.target_key === update.key)
+    assert.equal(receipt.details.item_count, 1)
+    assert.equal(after["private.canteen_menu_entries"].filter(row => row.photo_key === "takeaway-mocha").length, 2)
+
+    const duplicateOffering = (await db.query(`select e.offering_id from private.canteen_menu_entries e
+      join public.canteen_offerings o on o.id=e.offering_id join public.menu_items m on m.id=o.menu_item_id
+      where m.name='Double Cheese' order by e.offering_id limit 1`)).rows[0].offering_id
+    await db.query("update private.canteen_menu_entries set photo_key='double-burger' where offering_id=$1", [duplicateOffering])
+    const partialPlan = structuredClone(update); partialPlan.key = "test-no-cover-duplicates-partial"
+    await assert.rejects(apply(db, createCafePhotoUpdateSQL({ update: partialPlan, photos: [photo], instanceId })), /listing photograph changed/)
+    const pointerCounts = (await db.query(`select photo_key,count(*)::int as count from private.canteen_menu_entries
+      where offering_id in (select e.offering_id from private.canteen_menu_entries e
+        join public.canteen_offerings o on o.id=e.offering_id join public.menu_items m on m.id=o.menu_item_id
+        where m.name='Double Cheese') group by photo_key order by photo_key`)).rows
+    assert.deepEqual(pointerCounts, [{ photo_key: "double-burger", count: 1 }, { photo_key: "takeaway-mocha", count: 1 }])
+    assert.equal((await snapshot(db))["private.admin_audit_log"].filter(row => row.target_key === partialPlan.key).length, 0)
+  } finally { await db.close() }
+})
+
 test("wrong instances, missing cafés, late stale pointers/covers and existing photo-metadata conflicts reject atomically", async () => {
   const db = await createDatabase()
   try {

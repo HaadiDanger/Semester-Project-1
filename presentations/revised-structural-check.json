@@ -1,0 +1,62 @@
+{
+  "slides": 12,
+  "slide_titles": [
+    "IUST Orbit",
+    "WHY WE BUILT IT",
+    "HOW WE BUILT IT",
+    "HOW THE WEBSITE WORKS (METHODOLOGY)",
+    "SEARCH WORKFLOW",
+    "CAMPUS DIRECTORY: SEARCH, FILTER, EXPLORE",
+    "CAMPUS CAFÉ MENU",
+    "CAFÉ PRICE COMPARISON",
+    "PROBLEMS FACED",
+    "PROJECT TIMELINE (GANTT CHART)",
+    "REFERENCES",
+    "Thank you"
+  ],
+  "slides_with_notes": 12,
+  "images": 4,
+  "out_of_bounds_shapes": [],
+  "required_content_present": true,
+  "minimal_cover": true,
+  "roll_numbers_present": true,
+  "department": "DYOD",
+  "headings_uppercase": true,
+  "original_colour_and_typography_restored": true,
+  "palette": {
+    "paper": "F4F1E9",
+    "ink": "1D2927",
+    "body": "43534B",
+    "rule": "CBD2C3",
+    "sage": "BBCBB8",
+    "copper": "A45E43",
+    "copper_light": "DFA58B"
+  },
+  "fonts": {
+    "headings": "Georgia",
+    "body": "Arial"
+  },
+  "cover_title_style": "IUST Orbit; copper italic Orbit",
+  "screenshot_background": "F4F1E9",
+  "screenshot_captions": 3,
+  "references": 6,
+  "timeline_estimated": true,
+  "timeline_calendar_days": 32,
+  "timeline_start_basis": "15 October is an assumed mid-October date; the team confirmed October, not an exact start or pitch date.",
+  "reported_october_start_and_tool_handover": true,
+  "word_counts_in_editable_slide_text": [
+    26,
+    27,
+    39,
+    30,
+    24,
+    15,
+    12,
+    12,
+    27,
+    82,
+    34,
+    2
+  ],
+  "closing_slide_text": "Thank you"
+}

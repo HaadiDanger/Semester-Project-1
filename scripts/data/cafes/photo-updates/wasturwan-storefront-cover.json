@@ -1,0 +1,11 @@
+{
+  "key": "wasturwan-storefront-cover",
+  "cafe_key": "wasturwan",
+  "cafe_name": "WASTURWAN CAFE",
+  "reason": "User request of 21 December 2026: replace the illustrative cover with the supplied WASTURWAN CAFE storefront photograph (IMG_0709.JPG.jpeg).",
+  "cover": {
+    "from": "breakfast-platter",
+    "to": "wasturwan-storefront"
+  },
+  "items": []
+}

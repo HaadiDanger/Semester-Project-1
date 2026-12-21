@@ -78,11 +78,11 @@ The development banner and per-record sample labels reflect the protected backen
 
 ## Canteen catalogue and price history
 
-The current local catalogue contains **BREW AND BRINK’s 29 published text-menu listings**, imported on 10 November, and **NESCAFÉ IUST’s 30 menu-board listings**, imported on 6 November. Both use the user-supplied menus and credited illustrative photographs. Development fixtures remain profiles-only; genuine café records are independent of that batch. See [café imports and maintenance](cafes.md) for manifests, source records, SQL export and photo attribution.
+The current catalogue contains **nine published café menus**. In the hosted project `ywsloiwdmverxkzrtpvp` there are **612 listing rows returned as 478 menu cards** after the 21 December Wasturwan import and grouped-card migration: BREW AND BRINK (29 → 27 cards), NESCAFÉ IUST (30 → 30), KOOKS PIZZERIA (160 → 98), AMBROSIA (91 → 60), NUNKUN CANTEEN (55 → 54), TASTY DELIGHTS (36 → 35), FOOD LOUNGE (88 → 67), GRUB TUB (71 → 60) and WASTURWAN CAFE (52 → 47). All use the user-supplied menus and credited photographs; the NESCAFÉ IUST, WASTURWAN CAFE, NUNKUN CANTEEN and BREW AND BRINK covers use the user-supplied café storefront photographs added on 21 December 2026. Development fixtures remain profiles-only; genuine café records are independent of that batch. See [café imports and maintenance](cafes.md) for manifests, source records, SQL export and photo attribution.
 
 ### Published café menus
 
-`/canteen-prices` reads `get_canteen_menu`, which returns published genuine listings with café-specific sections, source types/labels, size variants and photo credits. `/canteen-prices?view=compare` reads `get_canteen_menu_comparisons` for two selected cafés. Supplied size labels are retained, and unknown serving quantities are identified in the comparison cards.
+`/canteen-prices` reads `get_canteen_menu`, which returns published genuine menu cards with café-specific sections, source types/labels, photo credits and an `options` array holding every size, portion or duplicate listing for that dish in the section. The card's top-level price/flag fields summarize its options; the frontend renders a range and an option list when a card has multiple options. `/canteen-prices?view=compare` reads `get_canteen_menu_comparisons`, which remains row-based. Supplied size labels are retained, and unknown serving quantities are identified in the comparison cards. Dishes with the same name in different sections stay separate cards, and duplicate/variant rows remain in the database with all their notes.
 
 In `/admin` → **Canteen prices** → **Manage price**, genuine administrators can set the public source label/type, known source date, curated photo, display order and publication state. Each save requires the current listing version and a reason. A replacement price hides the prior listing until the current amount is explicitly published. Withdrawal, verification revocation, catalogue retirement and unpublication also remove it from menus and menu comparisons. These public views report documented menu amounts; the exact-portion verification API below applies its own freshness and availability checks.
 
@@ -245,7 +245,7 @@ Application rollback and database rollback are separate. Restore a compatible fr
 
 ## Approved hosted deployment
 
-No hosted project was positively identified or authorized for writes during this implementation. No remote migrations, Auth users, Storage objects or functions were changed.
+The hosted production project `ywsloiwdmverxkzrtpvp` (`https://ywsloiwdmverxkzrtpvp.supabase.co`, database instance `9e4a69ac-a11f-47cd-b94a-16dd84ebed76`) was deployed separately from local development. As of **21 December 2026** it has **12 recorded migrations**, **9 genuine café menus (612 listing rows → 478 cards)**, **562 menu-photo metadata records** (including four supplied café storefront covers) and **45 approved public demo profiles**; the public site is `https://iust-orbit.vercel.app`. The frontend is deployed manually from the working tree with the Vercel CLI, so a GitHub push alone does not update the site. New hosted changes still require read-only inspection, owner approval, instance-checked SQL and smoke verification before deployment.
 
 For each later staging/production change:
 

@@ -1,0 +1,52 @@
+{
+  "key": "brew-photo-diversity",
+  "cafe_key": "brew-and-brink",
+  "cafe_name": "BREW AND BRINK",
+  "reason": "User request: replace repeated dish photographs and non-disposable drink cup photographs across Brew and Brink menu variants with distinct openly licensed photographs (quarter 4 of 4).",
+  "cover": null,
+  "items": [
+    {
+      "name": "Tea",
+      "variant": "Large",
+      "from": "takeaway-tea",
+      "to": "brew-tea-large"
+    },
+    {
+      "name": "Coffee",
+      "variant": "Large",
+      "from": "takeaway-latte",
+      "to": "brew-coffee-large"
+    },
+    {
+      "name": "Lemon Tea",
+      "variant": "Small",
+      "from": "takeaway-lemon-tea",
+      "to": "brew-lemon-tea-small"
+    },
+    {
+      "name": "French Fries",
+      "from": "french-fries",
+      "to": "brew-french-fries"
+    },
+    {
+      "name": "Chicken Roll",
+      "from": "chicken-roll",
+      "to": "brew-chicken-roll"
+    },
+    {
+      "name": "Cheese Maggi",
+      "from": "plain-maggi",
+      "to": "brew-cheese-maggi"
+    },
+    {
+      "name": "Sandwich",
+      "from": "veg-sandwich",
+      "to": "brew-sandwich"
+    },
+    {
+      "name": "Chicken Popcorn",
+      "from": "chicken-popcorn",
+      "to": "brew-chicken-popcorn"
+    }
+  ]
+}
